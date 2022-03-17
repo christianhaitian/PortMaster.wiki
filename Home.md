@@ -11,8 +11,7 @@ Instructions: Data files are already included and ready to go.  Just start Marat
 Notes: Thanks to the [Aleph-One-Marathon Team](https://github.com/Aleph-One-Marathon/alephone) for creating this opensource engine.  Also thanks to romadu for the porting work for the rk3326 platform.
 
 ### AM2R (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
-Instructions: AM2R files are already included and ready to go.  Just start AM2R from Ports in the emulationstation menu. \
-Note: **For the PortMaster version, it's using an updated version that requires the android apk.  You'll need to source your own am2r android apk and place it into the ports/am2r/gamedata folder.  Make sure it is named am2r.apk.  If need be, just rename the am2r apk you source to am2r.apk.  The name is case sensitive!** \
+Instructions: You'll need to source your own am2r android apk and place it into the ports/am2r/gamedata folder.  Make sure it is named am2r.apk.  If need be, just rename the am2r apk you source to am2r.apk.  **The name is case sensitive!** \
 Notes: Thanks to JohnnyonFlame for the [droidports](https://github.com/JohnnyonFlame/droidports) loader that makes this possible. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
@@ -107,35 +106,6 @@ Note: This game can take a minute or two to initially load. \
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for gl4es and the the necessary packaging to allow this game to run on ArkOS. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
-
-### Half-Life 1 (RG351P/M Only) 
-Instructions: Only works with the full version of Half life 1.
-
-1. Copy the valve folder from your steam game folder or other source into /roms/ports/Half-Life.
-2. Then unzip the contents of the **Copy Contents into valve folder.zip** into your valve folder.
-3. Now launch Half-Life from the ports menu in emulationstation.  
-4. The first launch of the game may take up to 2 minutes to complete.  Subsequent launches will be quicker.  
-
-Note: The analog controls are reversed in menu only.  Just use the Dpad to navigate the menu.  Once in game, they work correctly.  
-
-Default keys while in games: \
-L2: Quick save \
-L1: Quick load \
-Select: Exit \
-Start: Pause \
-Dpad and left control stick: move \
-Right control stick: look around \
-R1: shoot \
-Y: Bend down \
-B: Jump
-
-Thanks to a community member by the name of fonzo, an alternative to these controls that some like is to copy these 2 files into the valve folder:
-[autoexec.cfg](https://github.com/christianhaitian/arkos/raw/main/devices/autoexec.cfg)
-[keyboard.cfg](https://github.com/christianhaitian/arkos/raw/main/devices/keyboard.cfg)
-
-and you're controls will be as shown in the image below: \
-![fonzo mapping](https://github.com/christianhaitian/arkos/raw/main/devices/rg351p_halflife_fonzo.png) \
-Note: Thanks to [Xash3D-FWGS](https://github.com/FWGS/xash3d-fwgs) for the engine used for this port.
 
 ### Heart of Darkness (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
 Instructions: Just add your own Heart of Darkness game files to the ports/hode/gamedata folder.  Then Just start Heart of Darkness from Ports in the emulationstation menu. \
