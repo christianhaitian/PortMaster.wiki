@@ -200,6 +200,13 @@ Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating
 Instructions: OpenTyrian 2.1 files are already included as they were made freeware sometime ago.  Just start OpenTyrian from Ports in the Emulationstation. \
 Notes: Thanks to the [OpenTyrian Team](https://github.com/opentyrian/opentyrian) and contributors for the open-source port that makes this possible.
 
+### Owlboy
+Instructions: You must have a copy of Owlboy for Linux.  Copy data into the ports/owlboy/gamedata folder \
+Then just start Owlboy from Ports in the emulationstation menu. \
+Notes: **This game is best played on devices with at least a 5" screen.**  It is somewhat feasible on the 3.5" 640x480 device like the Chi, RG351MP or RG351V.  Text is not legible on the 480x320 devices such as the RG351P/M, RGB10, or RK2020. \
+Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
 ### Prehistorik 2 
 Instructions: Includes the demo files. You can add your own full game Dos files to the ports/prehistorik2/gamedata folder.  Then just start Prehistorik 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for the rk3326 platform.
@@ -347,6 +354,12 @@ Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensour
 ### Star Wars Jedi Knight II - Jedi Outcast (RG552 Only) 
 Instructions: You need to add your own full game pak files to the ports/JediOutcast/base folder.  Then you should be able to launch Star Wars Jedi Knight - Jedi Outcast from Ports in the emulationStation menu. \
 Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensource engine.  Also thanks to [brooksytech](https://github.com/brooksytech/OpenJK-RG552) for the porting and packaging for portmaster.
+
+### Steel Assault (RG552 Only)
+Instructions: You must have a copy of Steel Assault for Linux.  Copy data into the ports/steelassault/gamedata folder \
+Then just start SteelAssault from Ports in the emulationstation menu. \
+Notes: Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Super Mario War 
 Instructions: Super Mario War files are already included and ready to go.  Just start Super Mario War from Ports in the emulationstation menu.
