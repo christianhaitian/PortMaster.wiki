@@ -204,7 +204,9 @@ Notes: Thanks to the [OpenTyrian Team](https://github.com/opentyrian/opentyrian)
 Instructions: You must have a copy of Owlboy for Linux.  Copy data into the ports/owlboy/gamedata folder \
 Then just start Owlboy from Ports in the emulationstation menu. \
 Notes: **This game is best played on devices with at least a 5" screen.**  It is somewhat feasible on the 3.5" 640x480 device like the Chi, RG351MP or RG351V.  Text is not legible on the 480x320 devices such as the RG351P/M, RGB10, or RK2020. \
+Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
 Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Prehistorik 2 
@@ -358,7 +360,9 @@ Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensour
 ### Steel Assault (RG552 Only)
 Instructions: You must have a copy of Steel Assault for Linux.  Copy data into the ports/steelassault/gamedata folder \
 Then just start SteelAssault from Ports in the emulationstation menu. \
-Notes: Thanks to JohnnyonFlame for the port work that makes this possible. \
+Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
+Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Super Mario War 
