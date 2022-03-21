@@ -382,6 +382,14 @@ Notes: Thanks to [mmatyas](https://github.com/mmatyas/supermariowar) for continu
 Instructions: SuperTux files are already included and ready to go.  Just start SuperTux from Ports in the emulationstation menu. \
 Notes: Thanks to the [SuperTux](https://github.com/SuperTux/supertux) team and contributors for creating and making this game what it is today.
 
+### Timespinner
+Instructions: You must have a copy of Timespinner for Linux.  Copy data into the ports/timespinner/gamedata folder \
+Then just start Timespinner from Ports in the emulationstation menu. \
+Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
+Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
 ### Tomb Raider 1 
 Instructions:  Just add your steam or gog Tomb Raider 1 files to the ports/tombraider1 folder.  Then you should be able to launch Tomb Raider 1 from Ports in the emulationStation menu. \
 Notes: Thanks to [XProger](https://github.com/XProger/OpenLara) for the OpenLara engine that makes this possible.
