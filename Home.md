@@ -204,6 +204,11 @@ Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating
 Instructions: OpenTyrian 2.1 files are already included as they were made freeware sometime ago.  Just start OpenTyrian from Ports in the Emulationstation. \
 Notes: Thanks to the [OpenTyrian Team](https://github.com/opentyrian/opentyrian) and contributors for the open-source port that makes this possible.
 
+### OpenXcom
+Instructions: UFO Defense game data goes in the UFO folder, Terror from the deep goes in the TFTD folder, any mods go in the mods folder.  Then just start OpenXcomEX from Ports in the emulationstation menu. \
+Notes: **Never enable OpenGL or it will crash immediately on loading (which can be fixed by editing the .cfg file and turning it back off there)** \
+Thanks to [MeridianOXC](https://github.com/MeridianOXC/OpenXcom) and contributors for the open-source ports that makes this possible.  Also thanks to nl255 for the porting work for portmaster.
+
 ### Owlboy
 Instructions: You must have a copy of Owlboy for Linux.  Copy data into the ports/owlboy/gamedata folder \
 Then just start Owlboy from Ports in the emulationstation menu. \
