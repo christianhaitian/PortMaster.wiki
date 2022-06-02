@@ -279,6 +279,15 @@ Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.
 Instructions: You must add your own full version SW.GRP and SW.RTS Shadow Warrior files to the ports/shadow-warrior folder.  More information about the installation along with how to include music is available [here](https://www.jonof.id.au/jfsw/readme.html#install) \
 Notes: Thanks to [Jonathon Fowler](https://github.com/jonof/jfsw) for the source port of Ken Silverman's build engine.  Also thanks to romadu for the porting work for the rk3326 platform.
 
+### Shipwreck
+Instructions: You must have a copy of Shipwreck by Brushfire games for Linux or Windows. Copy data into the `ports/shipwreck/gamedata` folder. Then just start Shipwreck from Ports in the emulationstation menu. \
+Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
+Thanks to JohnnyonFlame for the FNA fork to run FNA games on these devices. \
+Thanks to jtothebell for the port work that makes this possible. \
+You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame) \
+You can sponsor jtothebell's work [here](https://github.com/sponsors/jtothebell)
+
 ### Shovel Knight - Treasure Trove 
 Instructions: You must have a copy of Shovel Knight Treasure Trove for Linux.  You'll need the shovelknight folder:  
 1. Be sure the folder contains subfolders named 32, 64 and data.  There should also be a filed named ShovelKnight.
