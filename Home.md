@@ -400,6 +400,10 @@ Notes: Thanks to [mmatyas](https://github.com/mmatyas/supermariowar) for continu
 Instructions: SuperTux files are already included and ready to go.  Just start SuperTux from Ports in the emulationstation menu. \
 Notes: Thanks to the [SuperTux](https://github.com/SuperTux/supertux) team and contributors for creating and making this game what it is today.
 
+### Tile World
+Instructions: Tile World files are already included and ready to go.  To play the original Chip's Challenge levels, copy your chips.dat file into ports/tileworld/data folder and make sure it's lowercase.  Just start Tile World from Ports in the emulationstation menu \
+Notes: Thanks to [Ricardo Angeli](https://github.com/rangeli/tileworld) for this emulation port of Chip's Challenge created by Chuck Sommerville.  Also thanks to Slayer366 for the porting work for the rk3326 platform.
+
 ### Timespinner
 Instructions: You must have a copy of Timespinner for Linux.  Copy data into the ports/timespinner/gamedata folder \
 Then just start Timespinner from Ports in the emulationstation menu. \
