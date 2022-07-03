@@ -378,7 +378,9 @@ Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensour
 ### Stardew Valley
 Instructions: You must have a copy of the [compatibility version](https://www.stardewvalley.net/compatibility/) of Stardew Valley for Linux.  The windows version may work as well.  Steam or GOG versions should work.  Copy data into the ports/stardewvalley/gamedata folder \
 Then just start StardewValley from Ports in the emulationstation menu. \
-Notes: Thanks to JohnnyonFlame for the port work that makes this possible. \
+Notes: Thanks to the [MonoGame](https://github.com/MonoGame/MonoGame) project for the framework that's used to make this possible. \
+Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can donate towards MonoGame's work [here](https://www.monogame.net/donate/) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Steel Assault (RG552 Only)
