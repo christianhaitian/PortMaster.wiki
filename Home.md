@@ -372,8 +372,14 @@ Instructions: You need to add your own full game pak files to the ports/JediAcad
 Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensource engine.  Also thanks to [brooksytech](https://github.com/brooksytech/OpenJK-RG552) for the porting and packaging for portmaster.
 
 ### Star Wars Jedi Knight II - Jedi Outcast (RG552 Only) 
-Instructions: You need to add your own full game pak files to the ports/JediOutcast/base folder.  Then you should be able to launch Star Wars Jedi Knight - Jedi Outcast from Ports in the emulationStation menu. \
+Instructions: You need to add your own full game pak files to the ports/JediOutcast/base folder.  Then you should be able to launch Star Wars Jedi Knight - Jedi Outcast from Ports in the emulationstation menu. \
 Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensource engine.  Also thanks to [brooksytech](https://github.com/brooksytech/OpenJK-RG552) for the porting and packaging for portmaster.
+
+### Stardew Valley
+Instructions: You must have a copy of Stardew Valley for Linux.  The windows version may work as well.  Steam or GOG versions should work.  Copy data into the ports/stardewvalley/gamedata folder \
+Then just start StardewValley from Ports in the emulationstation menu. \
+Notes: Thanks to JohnnyonFlame for the port work that makes this possible. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Steel Assault (RG552 Only)
 Instructions: You must have a copy of Steel Assault for Linux.  Copy data into the ports/steelassault/gamedata folder \
