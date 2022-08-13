@@ -426,7 +426,10 @@ Notes: Thanks to [XProger](https://github.com/XProger/OpenLara) for the OpenLara
 
 ### Undertale 
 Instructions: You'll need to provide your own Undertale Linux version assets.  You can purchase this from GoG for under $10.  If you purchase this from GoG, you'll need to download the Linux version and it will have a .sh extension.  Just change the .sh to .gz and use 7zip to open the file, then go to the \data\noarch\game\assets folder and copy all of it's contents to your /roms/ports/undertale/assets folder.  Then you should be able to launch Undertale from Ports in the emulationstation menu. \
-Notes: It's been reported that version 1.0.8 seems to work best with this setup. Version 2.0 or newer does not work at this time.\
+Notes:
+-  It's been reported that version 1.0.8 seems to work best with this setup. Version 2.0 or newer does not work at this time.
+-  On devices with resolutions higher than 640x480, pressing L1 or L2 will adjust the screen aspect ratio.
+
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for the necessary modification to allow this game to run on ArkOS. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
