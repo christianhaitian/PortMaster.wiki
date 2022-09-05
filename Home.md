@@ -104,7 +104,7 @@ Notes: Thanks to [Ihar Hubchyk](https://github.com/ihhub/fheroes2) for the Free 
 Instructions: You must have a copy of Freedom Planet for Linux.  You'll need the contents of the Freedom.Planet/game folder to be copied into the freedomplanet/gamedata folder of your sd card.  Be sure the freedomplanet/gamedata folder on you sd card contains subfolders named bin32, bin64 and Data.  The runtime folder and the run.sh file is not needed and should be left out or it will cause a double entry for Freedom Planet in the ports section of Emulationstation.  There should also be a filed named Assets.dat in freedomplanet/gamedata as well.  Then run Freedom Planet from the Emulationstation ports menu. \
 Note: This game can take a minute or two to initially load. \
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
-Thanks to JohnnyonFlame for gl4es and the the necessary packaging to allow this game to run on ArkOS. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
+Thanks to JohnnyonFlame for gl4es and the the necessary packaging to allow this game to run on supported linux distros. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### FreedroidRPG
@@ -152,7 +152,7 @@ PC Requirements: \
 A PC with an Nvidia 600 GPU or newer \
 [GeForce Experience app](https://www.nvidia.com/en-us/geforce/geforce-experience/)
 
-1. You'll need to make sure your streaming PC and your rk3326 device with ArkOS are connected to the same network.
+1. You'll need to make sure your streaming PC and your rk3326 device with the supported linux distro are connected to the same network.
 2. When you launch Moonlight from the ports menu, you'll be presented with a menu with 2 options, Start Streaming and settings.  You'll want to go to settings first and choose the pair option.
 3. You'll be presented with a screen asking for the name or IP address of your PC with the Nvidia Geforce Experience app installed.
 4. Once you hit the ok button, you should be presented with a pairing dialog box on your PC.
@@ -162,7 +162,7 @@ A PC with an Nvidia 600 GPU or newer \
 Notes:
 * To ensure that you have controls in your games while streaming, be sure to disconnect any game controllers from your PC and reboot your PC before you start your streaming session.
 * More information about Moonlight is available [here](https://github.com/moonlight-stream/moonlight-docs/wiki).
-* If you experience issues with the setup and launching menu functioning correctly, hitting start may resolve it or simply force close the port using the usual exit hotkey on ArkOS for your device (RGB10 = Minus + Start, RK2020/RG351P/M/V = Select+Start,  Chi = 1 + Start). 
+* If you experience issues with the setup and launching menu functioning correctly, hitting start may resolve it or simply force close the port using the usual exit hotkey on ArkOS or supported linux distro for your device (RGB10 = Minus + Start, RK2020/RG351P/M/V/MP = Select+Start,  Chi = 1 + Start). 
 * For those that don't have an Nvidia vide card, there's an alternative PC client called [Sunshine](https://github.com/loki-47-6F-64/sunshine).  I haven't tested it so I don't know how well it will work but there's been reports that it seems to work well.
 * To exit Moonlight when complete, you can press Select+Start+L1+R1 or simply use the exit hotkey for your device to get out of the app.
 * If you experience issues reconnecting to your PC, go to settings in the Moonlight app and unpair the PC then do another pair again.
@@ -297,7 +297,7 @@ Instructions: You must have a copy of Shovel Knight Treasure Trove for Linux.  Y
 Notes: **For PortMaster version, copy your Shovel Knight Treasure Trove for Linux folder to the ports/shovelknight/gamedata folder.  You should have ports/shovelknight/gamedata/shovelknight folder structure with additional subfolders such as 32, 64, and data within ports/shovelknight/gamedata/shovelknight.  Once done, just run Shovel Knight.sh.
 
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
-Thanks to JohnnyonFlame for gl4es and the necessary packaging to allow this game to run on ArkOS. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
+Thanks to JohnnyonFlame for gl4es and the necessary packaging to allow this game to run on supported linux distros. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### SDLPoP (Prince of Persia) 
@@ -431,7 +431,7 @@ Notes:
 -  On devices with resolutions higher than 640x480, pressing L1 or L2 will adjust the screen aspect ratio.
 
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
-Thanks to JohnnyonFlame for the necessary modification to allow this game to run on ArkOS. \
+Thanks to JohnnyonFlame for the necessary modification to allow this game to run on supported linux distros. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Ur-Quan Masters 
