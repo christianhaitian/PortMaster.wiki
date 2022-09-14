@@ -94,7 +94,9 @@ Notes: Thanks to the [Exult Team](https://github.com/exult/exult) for the Exult 
 
 ### F2bgl (Fade to Black) 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/f2bgl folder.  Then just start F2bgl.sh from Ports in the Emulationstation. \
-Notes: Thanks to [cyxx](https://github.com/cyxx/f2bgl) for the Fade to Black engine reimplementation that makes this possible.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: It’s been reported that only the US based CD version of Fade to Black works with this port.
+(Europe and downsized US DOSBox versions are not compatible even when all files are present).  Thanks to waeggy123 for reporting this. \
+Thanks to [cyxx](https://github.com/cyxx/f2bgl) for the Fade to Black engine reimplementation that makes this possible.  Also thanks to romadu for the porting work for the rk3326 platform.
 
 ### Free Heroes of Might and Magic II 
 Instructions: Just add the data and maps folders from your full version GOG Heroes of Might and Magic II directory or download the demo files from [here](https://archive.org/download/HeroesofMightandMagicIITheSuccessionWars_1020/h2demo.zip) to the ports/fheroes2 folder or just launch Fheroes2 from the ports menu in Emulationstation and it will download the demo files and install them automatically.  Make sure to have wifi on for this to work! \
