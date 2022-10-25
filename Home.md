@@ -4,11 +4,11 @@ Notes: Thanks to [Gabriel Cirulli](http://gabrielecirulli.github.io/2048/) for c
 
 ### Abuse
 Instructions: The game is public domain so the files are already included and ready to go.  Just start Abuse from Ports in the emulationstation menu. \
-Notes: Thanks to Jonathan Clark, Dave Taylor and the rest of the Crack Dot Com team for making this 2D game and releasing it as public domain.  Thanks to [Xenoveritas](https://github.com/Xenoveritas/abuse) for porting it so that it's easier to build.  Also thanks to [romadu](https://github.com/romadu/abuse) for the porting work for the rk3326 platform.
+Notes: Thanks to Jonathan Clark, Dave Taylor and the rest of the Crack Dot Com team for making this 2D game and releasing it as public domain.  Thanks to [Xenoveritas](https://github.com/Xenoveritas/abuse) for porting it so that it's easier to build.  Also thanks to [romadu](https://github.com/romadu/abuse) for the porting work for portmaster.
 
 ### Aleph-One (Marathon/Marathon 2/Marathon Infinity) 
 Instructions: Data files are already included and ready to go.  Just start Marathon, Marathon 2 or Marathon Infinity from Ports in the emulationstation menu. \
-Notes: Thanks to the [Aleph-One-Marathon Team](https://github.com/Aleph-One-Marathon/alephone) for creating this opensource engine.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: Thanks to the [Aleph-One-Marathon Team](https://github.com/Aleph-One-Marathon/alephone) for creating this opensource engine.  Also thanks to romadu for the porting work for portmaster.
 
 ### AM2R 
 Instructions: You'll need to source your own am2r android apk and place it into the ports/am2r/gamedata folder.  Make sure it is named am2r.apk.  If need be, just rename the am2r apk you source to am2r.apk.  **The name is case sensitive!** \
@@ -17,31 +17,31 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 
 ### Bermuda Syndrome 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
-Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for portmaster.
 
 ### Blake Stone Aliens of Gold 
 Instructions: Includes the shareware files.  You can also add your own full version Blake Stone Aliens of Gold files to the ports/bstone-aog/gamedata/alien_of_gold folder.  Just start Blake Stone - Aliens of Gold from Ports in the emulationstation menu. \
-Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
 ### Blake Stone Planet Strike 
 Instructions: You'll need to add your own full version Blake Stone Planet Strike files to the ports/bstone-ps/gamedata/planet_strike folder.  Just start Blake Stone - Planet Strike from Ports in the emulationstation menu. \
-Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
 ### Blobby Volley 2 
 Instructions: Blobby Volley 2 files are already included and ready to go.  Just start Blobby Volley 2 from Ports in the emulationstation menu. \
-Notes: Thanks to [Daniel Knobe, Jonathan Sieber, Sven Rech, Erik Schultheis, Silvio Mummert, New beach image and other contributors](https://github.com/danielknobe/blobbyvolley2) for creating this game and making available for free.  Also thanks to [Cebion and romadu](https://github.com/romadu/blobbyvolley2) for the porting work for the rk3326 platform.
+Notes: Thanks to [Daniel Knobe, Jonathan Sieber, Sven Rech, Erik Schultheis, Silvio Mummert, New beach image and other contributors](https://github.com/danielknobe/blobbyvolley2) for creating this game and making available for free.  Also thanks to [Cebion and romadu](https://github.com/romadu/blobbyvolley2) for the porting work for portmaster.
 
 ### Block Attack 
 Instructions: Block Attack files are already included and ready to go.  Just start Block Attack from Ports in the emulationstation menu. \
-Notes: Thanks to [Poul Sander and contributors](https://github.com/blockattack/blockattack-game) for creating this game and making it available for free.  Also, thanks to Cebion for the porting work for the rk3326 platform.
+Notes: Thanks to [Poul Sander and contributors](https://github.com/blockattack/blockattack-game) for creating this game and making it available for free.  Also, thanks to Cebion for the porting work for portmaster.
 
 ### Blood 
 Instructions: You'll need to add your own full version Blood 1.21 files to the ports/Blood folder.  Then just start Blood from Ports in the Emulationstation. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Blues Brothers 
 Instructions: Includes the demo files. You can add your own full game Amiga or Dos files to the ports/bluesbrothers/gamedata folder..  Then just start Blues Brothers from Ports in the Emulationstation menu. \
-Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
 Bugdom (RG552 JelOS Only!)
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
@@ -69,7 +69,7 @@ Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) 
 
 ### CorsixTH (Theme Hospital) 
 Instructions: Load your Theme Hospital files into the ports/corsixth/HOSP folder.  As an example, the demo files of Theme Hospital is already included.  If you plan to use a full GOG version of the assets,there's a file `HOSP/DATAM/DEMO.DAT` that needs to be deleted when full game files are added or the port will be confused about whether what version is played, and erroneously checks the GOG files as invalid file sizes. See this [issue](https://github.com/CorsixTH/CorsixTH/issues/2092) for more information.  Then start CorsixTH from Ports in the emulationstation menu. \
-Notes: Thanks to [CorsixTH](https://github.com/CorsixTH/CorsixTH) team for creating this clone of Theme Hospital.  Also thanks to jetup and romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [CorsixTH](https://github.com/CorsixTH/CorsixTH) team for creating this clone of Theme Hospital.  Also thanks to jetup and romadu for the porting work for portmaster.
 
 ### DevilutionX (Diablo 1) 
 Instructions: Copy diabdat.mpq from your CD or GoG installation (or extract it from the GoG installer) into /roms/ports/devilution folder. **Make sure diabdat.mpq is all lowercase!**.  **Do not delete the gamecontrollerdb.txt file in the /roms/ports/devilution folder or there will be no controller support in the game!**  For controls, see [here](https://github.com/diasurgical/devilutionX#controller-support) \
@@ -86,25 +86,29 @@ Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm)
 
 ### Duke Nukem 3D 
 Instructions: You'll need to add your own full version DUKE3D.GRP and DUKE.RTS Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Exhumed (aka PowerSlave) 
 Instructions: You'll need to add your own full version STUFF.DAT, DEMO.VCR and BOOK.MOV files to the ports/Exhumed folder.  Then just start Exhumed from Ports in the Emulationstation. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the PCExhumed engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the PCExhumed engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Exult (aka Ultima 7) 
 Instructions: You'll need A copy of the black gate and/or serpent isle added to ports/exult/data/blackgate and/or ports/exult/data/serpentisle.  If done correctly there will be a ports/exult/data/blackgate/static and ports/exult/data/serpentisle/static folder.  You’ll also need a copy of an existing saved game or you won’t be able to start a game session.  Then just start Exult-keyring or Exult-nokeyring from Ports in the Emulationstation. \
-Notes: Thanks to the [Exult Team](https://github.com/exult/exult) for the Exult engine that makes this possible.  Also thanks to nl255 for the porting work for the rk3326 platform.
+Notes: Thanks to the [Exult Team](https://github.com/exult/exult) for the Exult engine that makes this possible.  Also thanks to nl255 for the porting work for portmaster.
 
 ### F2bgl (Fade to Black) 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/f2bgl folder.  Then just start F2bgl.sh from Ports in the Emulationstation. \
 Notes: It’s been reported that only the US based CD version of Fade to Black works with this port.
 (Europe and downsized US DOSBox versions are not compatible even when all files are present).  Thanks to waeggy123 for reporting this. \
-Thanks to [cyxx](https://github.com/cyxx/f2bgl) for the Fade to Black engine reimplementation that makes this possible.  Also thanks to romadu for the porting work for the rk3326 platform.
+Thanks to [cyxx](https://github.com/cyxx/f2bgl) for the Fade to Black engine reimplementation that makes this possible.  Also thanks to romadu for the porting work for portmaster.
+
+### Falling Time
+Instructions: Falling Time files are already included and ready to go. Just start Falling Time from Ports in the emulationstation menu.. \
+Notes: Thanks to [Nebuleon Fumika/Cong Xu](https://github.com/cxong/FallingTime) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Free Heroes of Might and Magic II 
 Instructions: Just add the data and maps folders from your full version GOG Heroes of Might and Magic II directory or download the demo files from [here](https://archive.org/download/HeroesofMightandMagicIITheSuccessionWars_1020/h2demo.zip) to the ports/fheroes2 folder or just launch Fheroes2 from the ports menu in Emulationstation and it will download the demo files and install them automatically.  Make sure to have wifi on for this to work! \
-Notes: Thanks to [Ihar Hubchyk](https://github.com/ihhub/fheroes2) for the Free Heroes of Might and Magic II engine that makes this possible.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Ihar Hubchyk](https://github.com/ihhub/fheroes2) for the Free Heroes of Might and Magic II engine that makes this possible.  Also thanks to romadu for the porting work for portmaster.
 
 ### Freedom Planet 
 Instructions: You must have a copy of Freedom Planet for Linux.  You'll need the contents of the Freedom.Planet/game folder to be copied into the freedomplanet/gamedata folder of your sd card.  Be sure the freedomplanet/gamedata folder on you sd card contains subfolders named bin32, bin64 and Data.  The runtime folder and the run.sh file is not needed and should be left out or it will cause a double entry for Freedom Planet in the ports section of Emulationstation.  There should also be a filed named Assets.dat in freedomplanet/gamedata as well.  Then run Freedom Planet from the Emulationstation ports menu. \
@@ -119,7 +123,11 @@ Notes: Thanks to the FreedroidRPG Team (https://www.freedroid.org/) for creating
 
 ### Heart of Darkness 
 Instructions: Just add your own Heart of Darkness game files to the ports/hode/gamedata folder.  Then Just start Heart of Darkness from Ports in the emulationstation menu. \
-Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/hode-vs-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/hode-vs-oga) for the porting work for portmaster.
+
+### Hex-A-Hop
+Instructions: Hex-a-Hop files are already included and ready to go. Just start Hex-a-Hop from Ports in the emulationstation menu. \
+Notes: Thanks to [amuzen/pabs3](https://hexahop.sourceforge.net/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Hocoslamfy
 Instructions: Hocoslamfy files are already included and ready to go. Just start Hocoslamfy from Ports in the emulationstation menu. \
@@ -127,7 +135,7 @@ Notes: Thanks to [Nebuleon](https://github.com/Nebuleon/hocoslamfy) and other co
 
 ### Hurrican (Turrican) 
 Instructions: Just add the data and lang folders from [here](https://github.com/drfiemost/Hurrican/archive/refs/heads/master.zip) to the ports/hurrican folder or just launch Hurrican from the ports menu in Emulationstation and it will download the files and install them automatically.  Make sure to have wifi on for this to work! \
-Notes: Thanks to [thrimbor](https://github.com/thrimbor/Hurrican) for the Hurrican engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/Hurrican) for the porting work for the rk3326 platform.
+Notes: Thanks to [thrimbor](https://github.com/thrimbor/Hurrican) for the Hurrican engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/Hurrican) for the porting work for portmaster.
 
 ### Hydra Castle Labyrinth 
 Instructions: Hydra Castle Labyrinth files are already included and ready to go.  Just start Hydra Castle Labyrinth from Ports in the emulationstation menu. \
@@ -144,12 +152,12 @@ Instructions: You must have a copy of Iconoclasts for Linux.
 Then just start Iconoclast from Ports in the emulationstation menu. \
 Notes:  **This game is best played on devices with a 640x480 screen resolution or higher!** \
 
-Thanks to JohnnyonFlame for [gl4es](https://github.com/ptitSeb/gl4es/pull/362) and the [necessary packaging](https://github.com/JohnnyonFlame/BoxofPatches) to allow this game to run on the rk3326 platform. \
+Thanks to JohnnyonFlame for [gl4es](https://github.com/ptitSeb/gl4es/pull/362) and the [necessary packaging](https://github.com/JohnnyonFlame/BoxofPatches) to allow this game to run on portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### Invaders 
 Instructions: You need to provide 4 roms (invaders.e, invaders.f, invaders.g, invaders.h) from a MAME 0.78 invaders.zip romset to the invaders/inv1 folder.  The MAME2003 version should work as well. Then start Invaders from Ports in the emulationstation menu. \
-Notes: Thanks to [loadzero](https://github.com/loadzero/si78c) for the memory accurate reimplementation of this game.  Also thanks to [romadu](https://github.com/romadu/si78c) for the porting work for the rk3326 platform and packaging for portmaster.
+Notes: Thanks to [loadzero](https://github.com/loadzero/si78c) for the memory accurate reimplementation of this game.  Also thanks to [romadu](https://github.com/romadu/si78c) for the porting work for portmaster and packaging for portmaster.
 
 ### Maldita Castilla 
 Instructions: Maldita Castilla files are already included and ready to go.  Just start Maldita Castilla from ports in the emulationstation menu. \
@@ -184,7 +192,7 @@ Notes:
 * You can add more apps for streaming by editing the Moonlight.sh file and adding more apps between lines 167 and 173.  Be aware that the entries are case sensitive.
 * Mouse control is only possible using the Rockchip platform in settings.  That is only possible on the OGA, OGS, RGB10, and the RK2020 at this time.  Holding start for about 2 - 3 seconds while using the Rockchip platform will switch to mouse mode.  Hold Start for about 2 - 3 seconds again to switch back to gamepad controls.
 
-Notes: Thanks to the [moonlight-stream](https://github.com/moonlight-stream/moonlight-embedded) team for creating this solution that makes it possible.  Also thanks to [AreaScout](https://github.com/AreaScout/moonlight-embedded) for the necessary modifications that make this possible to run on the rk3326 platform.
+Notes: Thanks to the [moonlight-stream](https://github.com/moonlight-stream/moonlight-embedded) team for creating this solution that makes it possible.  Also thanks to [AreaScout](https://github.com/AreaScout/moonlight-embedded) for the necessary modifications that make this possible to run on portmaster.
 
 ### Mr. Boom 
 Instructions: Mr. Boom files are already included and ready to go.  Just start Mr. Boom from Ports in the emulationstation menu. \
@@ -192,27 +200,27 @@ Notes: Thanks to [Javanaise](https://github.com/Javanaise/mrboom-libretro) for c
 
 ### nKaruga
 Instructions: nKaruga files are already included and ready to go.  Just start nKaruga from Ports in the emulationstation menu. \
-Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for the rk3326 platform.
+Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for portmaster.
 
 ### NAM 
 Instructions: You'll need to add your own full version NAM.GRP and NAM.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-redneck1/gamedata folder.  Then you should be able to start NAM from the emulationstation menu. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### OpenClaw 
 Instructions: OpenClaw files are already included and ready to go.  Just start Openclaw from Ports in the emulationstation menu. \
-Notes: Thanks to [Petr Jašíček](https://github.com/pjasicek/OpenClaw) for creating the opensource port that makes this possible.  Also thanks to Cebion for the porting work for the rk3326 platform.
+Notes: Thanks to [Petr Jašíček](https://github.com/pjasicek/OpenClaw) for creating the opensource port that makes this possible.  Also thanks to Cebion for the porting work for portmaster.
 
 ### OpenJazz 
 Instructions: Add the dos game files to the roms/ports/openjazz/gamedata/ folder then start OpenJazz from Ports in the emulationstation menu. \
-Notes: Thanks to [AlisterT](https://github.com/AlisterT/openjazz) for creating the opensource port that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/openjazz-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [AlisterT](https://github.com/AlisterT/openjazz) for creating the opensource port that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/openjazz-oga) for the porting work for portmaster.
 
 ### OpenOMF 
 Instructions: OpenOMF files are already included and ready to go.  Just start Openomf from Ports in the emulationstation menu. \
-Notes: Thanks to [omf2097 team](https://github.com/omf2097/openomf) for creating this opensource port.  Also thanks to Cebion for the porting work for the rk3326 platform.
+Notes: Thanks to [omf2097 team](https://github.com/omf2097/openomf) for creating this opensource port.  Also thanks to Cebion for the porting work for portmaster.
 
 ### OpenTTD 
 Instructions: OpenTTD files are already included and ready to go.  Just start Openttd from Ports in the emulationstation menu. \
-Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
 ### OpenTyrian 
 Instructions: OpenTyrian 2.1 files are already included as they were made freeware sometime ago.  Just start OpenTyrian from Ports in the Emulationstation. \
@@ -234,7 +242,7 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 
 ### Prehistorik 2 
 Instructions: Includes the demo files. You can add your own full game Dos files to the ports/prehistorik2/gamedata folder.  Then just start Prehistorik 2 from Ports in the Emulationstation menu. \
-Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
 ### Quake 1 
 Instructions: Add .pak files to /roms/ports/quake/quakepaks then start Quake from Ports in the emulationstation menu. \
@@ -242,31 +250,31 @@ Notes: Thanks to [Libretro](https://github.com/libretro/tyrquake) for adding thi
 
 ### Quake 2 
 Instructions: Add .pak files to /roms/ports/quake2/baseq2 then start Quake 2 from Ports in the emulationstation menu. \
-Notes: Thanks to the [Yamagi Quake II team](https://github.com/yquake2/yquake2) for developing this client and [romadu](https://github.com/romadu/yquake2) for the porting work for the rk3326 platform.
+Notes: Thanks to the [Yamagi Quake II team](https://github.com/yquake2/yquake2) for developing this client and [romadu](https://github.com/romadu/yquake2) for the porting work for portmaster.
 
 ### Quake 3 
 Instructions: You need to add your own full game pak files and product key to the ports/quake3/baseq3 folder then start Quake 3 from Ports in the emulationstation menu. \
-Notes: Thanks to [Eugene C.](https://github.com/ec-/Quake3e) for developing this updated engine and [brooksytech](https://github.com/brooksytech/Quake3e) for the porting work for the rk3326 platform.
+Notes: Thanks to [Eugene C.](https://github.com/ec-/Quake3e) for developing this updated engine and [brooksytech](https://github.com/brooksytech/Quake3e) for the porting work for portmaster.
 
 ### RAWGL 
 Instructions: Includes the Out of this World demo files. You can add your own full game files to the ports/rawgl/gamedata/ folder. See this [link](https://github.com/cyxx/rawgl#supported-versions] for more supported files info.  Then just start RAWGL from Ports in the emulationstation menu. \
-Notes: Thanks to [cyxx](https://github.com/cyxx/rawgl) for the rawgl engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/rawgl-oga) for the porting work for the rk3326 platform.
+Notes: Thanks to [cyxx](https://github.com/cyxx/rawgl) for the rawgl engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/rawgl-oga) for the porting work for portmaster.
 
 ### Redneck Rampage 1 
 Instructions: You'll need to add your own full version REDNECK.GRP and REDNECK.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-redneck1/gamedata folder.  Then you should be able to start Redneck Rampage from the emulationstation menu. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Redneck Rampage 2 
 Instructions: You'll need to add your own full version REDNECK.GRP and REDNECK.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-redneck2/gamedata folder.  Then you should be able to start Redneck Rampage Rides Again from the emulationstation menu. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Reminiscence (Flashback) 
 Instructions: You will need the original files of the PC version copied to ports/reminiscence/gamedata folder.  Then you should be able to start REminiscence from the Ports section in the emulationstation menu. \
-Notes: Thanks to [Alex Chermenin](https://github.com/chermenin/REminiscence) for the Reminiscence engine that makes this possible.  Also thanks to [Jetup](https://github.com/Jetup13/REminiscence-oga) and romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Alex Chermenin](https://github.com/chermenin/REminiscence) for the Reminiscence engine that makes this possible.  Also thanks to [Jetup](https://github.com/Jetup13/REminiscence-oga) and romadu for the porting work for portmaster.
 
 ### Return to Castle Wolfenstein 
 Instructions: You'll need to add your own pak0.pk3, sp_pak1.pk3, sp_pak2.pk3, sp_pak3.pk3 and sp_pak4.pk3 to the ports/iortcw/main folder.  The Steam version seems to work best as it's patched for Linux use already.  Then you should be able to start Return to Castle Wolfenstein from the emulationstation menu. \
-Notes: Thanks to [Donny Springer, Zack Middleton, James Canete and other contributors](https://github.com/iortcw/iortcw) for this engine.  Also thanks to [JohnnyonFlame](https://github.com/JohnnyonFlame/handheld-iortcw) for the porting work for the rk3326 platform and romadu for the packaging for portmaster. \
+Notes: Thanks to [Donny Springer, Zack Middleton, James Canete and other contributors](https://github.com/iortcw/iortcw) for this engine.  Also thanks to [JohnnyonFlame](https://github.com/JohnnyonFlame/handheld-iortcw) for the porting work for portmaster and romadu for the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
 ### RVGL 
@@ -279,11 +287,11 @@ Notes: Thanks to [r-type](https://github.com/r-type/xrick-libretro) for creating
 
 ### Rise of the Triad (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
 Instructions: Demo files are already included.  You can also add your full version files to the ports/rott folder.  Just start ROTT from Ports in emulationstation menu. \
-Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of this game.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
 
 ### Rigel Engine 
 Instructions: You'll need to add your own full game files to the ports/RigelEngine/ folder.  Then just start RigelEngine from Ports in emulationstation menu. \
-Notes: Thanks to [Lethal Guitar](https://github.com/lethal-guitar/RigelEngine) for the source port of this game.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Lethal Guitar](https://github.com/lethal-guitar/RigelEngine) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
 
 ### Rocks 'N' Diamonds 
 Instructions: Rocks 'N' Diamonds files are already included and ready to go.  Just start Rocks N Diamonds from Ports in the emulationstation menu. \
@@ -291,7 +299,7 @@ Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.
 
 ### Shadow Warrior 
 Instructions: You must add your own full version SW.GRP and SW.RTS Shadow Warrior files to the ports/shadow-warrior folder.  More information about the installation along with how to include music is available [here](https://www.jonof.id.au/jfsw/readme.html#install) \
-Notes: Thanks to [Jonathon Fowler](https://github.com/jonof/jfsw) for the source port of Ken Silverman's build engine.  Also thanks to romadu for the porting work for the rk3326 platform.
+Notes: Thanks to [Jonathon Fowler](https://github.com/jonof/jfsw) for the source port of Ken Silverman's build engine.  Also thanks to romadu for the porting work for portmaster.
 
 ### Shipwreck
 Instructions: You must have a copy of Shipwreck by Brushfire games for Linux or Windows. Copy data into the `ports/shipwreck/gamedata` folder. Then just start Shipwreck from Ports in the emulationstation menu. \
@@ -320,7 +328,7 @@ Notes: Thanks to [NagyD](https://github.com/NagyD/SDLPoP) for the open-source po
 
 ### Ski Jump 3 
 Instructions: Ski Jump 3 files are already included and ready to go.  Just start Skijump3 from Ports in the emulationstation menu. \
-Notes: Thanks to [suomipelit](https://github.com/suomipelit/skijump3-sdl) for creating this SDL2 ports.  Also thanks to cebion for the porting work for the rk3326 platform.
+Notes: Thanks to [suomipelit](https://github.com/suomipelit/skijump3-sdl) for creating this SDL2 ports.  Also thanks to cebion for the porting work for portmaster.
 
 ### Sonic 1 
 Instructions: You must have a copy of the Sonic The Hedgehog Classic Android APK then do the following:
@@ -354,6 +362,16 @@ Instructions: You must have a copy of the Sonic CD Classic Android APK then do t
 
 Notes: Thanks to [Rubberduckycooly](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) for the decompilation work that makes this possible.
 
+### Sonic Mania 
+Instructions: You must have a copy of the Sonic The Hedgehog 2 Classic Android APK then do the following:
+1. Using 7Zip, open the apk and extract /assets/Data.rsdk.xmf.
+2. Rename the Data.rsdk.xmf to Data.rsdk.  Case is important!
+3. Copy the Data.rsdk file to the ports/sonic2 folder.
+4. If all is well, you should be able to run Sonic 2 now.
+5. For a video of what to do, check out Retro Game Corps' video guide [here](https://www.youtube.com/watch?v=iu_8ub7NYZM).
+
+Notes: Thanks to [Rubberduckycooly](https://github.com/Rubberduckycooly/RSDKv5-Decompilation) for the decompilation work that makes this possible.  Thanks to [TheGammaSqueeze](https://github.com/TheGammaSqueeze/RSDKv5-Decompilation) for the porting work.
+
 ### SorR (Streets of Rage Remake)
 Instructions: You'll need to provide your own sorr.dat file, mod folder, and palettes folder:
 1. Obtain any version of SorR.  You can use either the windows or linux/debian version it does not matter which.
@@ -366,7 +384,7 @@ Thanks to [isage](https://github.com/isage/sorr-vita) for the slow down fix that
 
 ### Space Cadet Pinball 
 Instructions: Just add your own Space Cadet Pinball PINBALL.DAT files and sound files to the spacecadetpinball folder.  Then start Space Cadet Pinball from Ports in the emulationstation menu. \
-Notes: Thanks to [Muzychenko Andrey](https://github.com/k4zmu2a/SpaceCadetPinball) for the reversed engineering work of this.  Also thanks to [Jetup](https://github.com/Jetup13/SpaceCadetPinball) and [romadu](https://github.com/romadu/SpaceCadetPinball) for the porting work for the rk3326 platform.
+Notes: Thanks to [Muzychenko Andrey](https://github.com/k4zmu2a/SpaceCadetPinball) for the reversed engineering work of this.  Also thanks to [Jetup](https://github.com/Jetup13/SpaceCadetPinball) and [romadu](https://github.com/romadu/SpaceCadetPinball) for the porting work for portmaster.
 
 ### Spelunky 
 Instructions: Spelunky files are already included and ready to go.  Just start Spelunky from Ports in the emulationstation menu.
@@ -424,7 +442,7 @@ Notes: Thanks to the [SuperTux](https://github.com/SuperTux/supertux) team and c
 
 ### Tile World
 Instructions: Tile World files are already included and ready to go.  To play the original Chip's Challenge levels, copy your chips.dat file into ports/tileworld/data folder and make sure it's lowercase.  Just start Tile World from Ports in the emulationstation menu \
-Notes: Thanks to [Ricardo Angeli](https://github.com/rangeli/tileworld) for this emulation port of Chip's Challenge created by Chuck Sommerville.  Also thanks to Slayer366 for the porting work for the rk3326 platform.
+Notes: Thanks to [Ricardo Angeli](https://github.com/rangeli/tileworld) for this emulation port of Chip's Challenge created by Chuck Sommerville.  Also thanks to Slayer366 for the porting work for portmaster.
 
 ### Timespinner
 Instructions: You must have a copy of Timespinner for Linux.  Copy data into the ports/timespinner/gamedata folder \
@@ -458,4 +476,4 @@ Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and o
 
 ### World War II GI 
 Instructions: You'll need to add your own full version WW2GI.GRP and WW2DI.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-WWII/gamedata folder.  Then yo should be able to launch World War II GI from Ports in the emulationstation menu. \
-Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for the rk3326 platform.
+Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
