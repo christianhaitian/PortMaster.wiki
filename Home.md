@@ -75,6 +75,10 @@ Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) 
 Instructions: Load your Theme Hospital files into the ports/corsixth/HOSP folder.  As an example, the demo files of Theme Hospital is already included.  If you plan to use a full GOG version of the assets,there's a file `HOSP/DATAM/DEMO.DAT` that needs to be deleted when full game files are added or the port will be confused about whether what version is played, and erroneously checks the GOG files as invalid file sizes. See this [issue](https://github.com/CorsixTH/CorsixTH/issues/2092) for more information.  Then start CorsixTH from Ports in the emulationstation menu. \
 Notes: Thanks to [CorsixTH](https://github.com/CorsixTH/CorsixTH) team for creating this clone of Theme Hospital.  Also thanks to jetup and romadu for the porting work for portmaster.
 
+### Cro-MagRally (RG552 JelOS Only!)
+Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
+Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
+
 ### DevilutionX (Diablo 1) 
 Instructions: Copy diabdat.mpq from your CD or GoG installation (or extract it from the GoG installer) into /roms/ports/devilution folder. **Make sure diabdat.mpq is all lowercase!**.  **Do not delete the gamecontrollerdb.txt file in the /roms/ports/devilution folder or there will be no controller support in the game!**  For controls, see [here](https://github.com/diasurgical/devilutionX#controller-support) \
 Important Note: It’s been reported that you must make sure you use the GOG version of diabdat.mpq with the newest patch_rt.mpq or you may experience a freeze of the game around level 20. \
@@ -242,6 +246,10 @@ Notes: Thanks to the [OpenTyrian Team](https://github.com/opentyrian/opentyrian)
 Instructions: UFO Defense game data goes in the UFO folder, Terror from the deep goes in the TFTD folder, any mods go in the mods folder.  Then just start OpenXcomEX from Ports in the emulationstation menu. \
 Notes: **Never enable OpenGL or it will crash immediately on loading (which can be fixed by editing the .cfg file and turning it back off there)** \
 Thanks to [MeridianOXC](https://github.com/MeridianOXC/OpenXcom) and contributors for the open-source ports that makes this possible.  Also thanks to nl255 for the porting work for portmaster.
+
+### OttoMatic (RG552 JelOS Only!)
+Instructions: Ottomatic files are already included and ready to go. Just start Ottomatic from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
+Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/ottomatic) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
 ### Owlboy
 Instructions: You must have a copy of Owlboy for Linux.  Copy data into the ports/owlboy/gamedata folder \
