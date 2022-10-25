@@ -363,7 +363,7 @@ Instructions: You must have a copy of the Sonic CD Classic Android APK then do t
 Notes: Thanks to [Rubberduckycooly](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) for the decompilation work that makes this possible.
 
 ### Sonic Mania 
-Instructions: You must have a copy of the Sonic The Hedgehog 2 Classic Android APK then do the following:
+Instructions: You must have a copy of the Sonic Mania Plus Android APK then do the following:
 1. Using 7Zip, open the apk and extract /assets/Data.rsdk.xmf.
 2. Rename the Data.rsdk.xmf to Data.rsdk.  Case is important!
 3. Copy the Data.rsdk file to the ports/sonic2 folder.
