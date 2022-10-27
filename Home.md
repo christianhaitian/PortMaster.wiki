@@ -260,6 +260,10 @@ Thanks to JohnnyonFlame for the port work that makes this possible. \
 You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Powder
+Instructions: Powder files are already included and ready to go. Just start Powder from Ports in the Emulationstation menu. \
+Notes: Thanks to [Jeff Lait](https://www.zincland.com/powder/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Prehistorik 2 
 Instructions: Includes the demo files. You can add your own full game Dos files to the ports/prehistorik2/gamedata folder.  Then just start Prehistorik 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
