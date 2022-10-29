@@ -31,6 +31,10 @@ Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for
 Instructions: You'll need to add your own full version Blake Stone Planet Strike files to the ports/bstone-ps/gamedata/planet_strike folder.  Just start Blake Stone - Planet Strike from Ports in the emulationstation menu. \
 Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
+### Blob Wars: Metal Blob Solid
+Instructions: Blobwars files are already included and ready to go. Just start Blobwars from Ports in the Emulationstation menu. \
+Notes: Thanks to [Stephen Sweeney](https://github.com/perpendicular-dimensions/blobwars) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Blobby Volley 2 
 Instructions: Blobby Volley 2 files are already included and ready to go.  Just start Blobby Volley 2 from Ports in the emulationstation menu. \
 Notes: Thanks to [Daniel Knobe, Jonathan Sieber, Sven Rech, Erik Schultheis, Silvio Mummert, New beach image and other contributors](https://github.com/danielknobe/blobbyvolley2) for creating this game and making available for free.  Also thanks to [Cebion and romadu](https://github.com/romadu/blobbyvolley2) for the porting work for portmaster.
@@ -38,6 +42,10 @@ Notes: Thanks to [Daniel Knobe, Jonathan Sieber, Sven Rech, Erik Schultheis, Sil
 ### Block Attack 
 Instructions: Block Attack files are already included and ready to go.  Just start Block Attack from Ports in the emulationstation menu. \
 Notes: Thanks to [Poul Sander and contributors](https://github.com/blockattack/blockattack-game) for creating this game and making it available for free.  Also, thanks to Cebion for the porting work for portmaster.
+
+### BlockOut II 
+Instructions: BlockOut II files are already included and ready to go. Just start BlockOut II from Ports in the Emulationstation menu. \
+Notes: Thanks to [Jean-Luc Pons](http://www.blockout.net/blockout2/). and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Blood 
 Instructions: You'll need to add your own full version Blood 1.21 files to the ports/Blood folder.  Then just start Blood from Ports in the Emulationstation. \
