@@ -151,6 +151,10 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 Instructions: FreedroidRPG files are already included and ready to go. Just start FreedroidRPG from Ports in the emulationstation menu. \
 Notes: Thanks to the FreedroidRPG Team (https://www.freedroid.org/) for creating this game. Also thanks to Cebion for the porting and packaging for portmaster.
 
+### Gigalomania
+Instructions: Gigalomania files are already included and ready to go. Just start Gigalomania from Ports in the Emulationstation menu. \
+Notes: Thanks to [Mark Harman](https://gigalomania.sourceforge.net/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Heart of Darkness 
 Instructions: Just add your own Heart of Darkness game files to the ports/hode/gamedata folder.  Then Just start Heart of Darkness from Ports in the emulationstation menu. \
 Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/hode-vs-oga) for the porting work for portmaster.
