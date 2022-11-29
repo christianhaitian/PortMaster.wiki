@@ -37,6 +37,10 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for portmaster.
 
+###WBilly Frontier (RG552 JelOS Only!)
+Instructions: Billy Frontier files are already included and ready to go. Just start Billy Frontier from Ports in the emulationstation menu. Use the touchscreen to navigate the U and some gameplay. Currently only runs on the RG552 with Jelos installed. \
+Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/BillyFrontier) for porting the game engine to various platforms. Also thanks to brooksytech for the porting work for portmaster.
+
 ### Blake Stone Aliens of Gold 
 Instructions: Includes the shareware files.  You can also add your own full version Blake Stone Aliens of Gold files to the ports/bstone-aog/gamedata/alien_of_gold folder.  Just start Blake Stone - Aliens of Gold from Ports in the emulationstation menu. \
 Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for portmaster.
