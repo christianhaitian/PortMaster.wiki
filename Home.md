@@ -137,8 +137,12 @@ Notes: It’s been reported that only the US based CD version of Fade to Black w
 Thanks to [cyxx](https://github.com/cyxx/f2bgl) for the Fade to Black engine reimplementation that makes this possible.  Also thanks to romadu for the porting work for portmaster.
 
 ### Falling Time
-Instructions: Falling Time files are already included and ready to go. Just start Falling Time from Ports in the emulationstation menu.. \
+Instructions: Falling Time files are already included and ready to go. Just start Falling Time from Ports in the emulationstation menu. \
 Notes: Thanks to [Nebuleon Fumika/Cong Xu](https://github.com/cxong/FallingTime) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Fallout 2
+Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder. \
+Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout2-ce) and other contributors for creating this community edition. Also thanks to Orson for the packaging for portmaster.
 
 ### Free Heroes of Might and Magic II 
 Instructions: Just add the data and maps folders from your full version GOG Heroes of Might and Magic II directory or download the demo files from [here](https://archive.org/download/HeroesofMightandMagicIITheSuccessionWars_1020/h2demo.zip) to the ports/fheroes2 folder or just launch Fheroes2 from the ports menu in Emulationstation and it will download the demo files and install them automatically.  Make sure to have wifi on for this to work! \
