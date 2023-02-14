@@ -553,10 +553,14 @@ Notes: Thanks to [avolkov, luminescent, mcmartin and meep-eep](https://sourcefor
 Instructions: The free Make and Play Edition data.zip file is already included.  Just start VVVVVV from Ports in the emulationstation menu.  You can also add your own purchased copy of the data.zip from your VVVVVV into the /roms/ports/VVVVVV folder if you prefer that version instead. \
 Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and other authors and contributors for the creation and continued updates of this game.
 
+### Wetspot 2
+Instructions: Wetspot 2 files are already included and ready to go. Just start Wetspot 2 from Ports in the Emulationstation menu. \
+Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/wetspot2) and [Angelo Mottola](https://geocities.restorativland.org/SiliconValley/Lakes/7303/) for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### World War II GI 
 Instructions: You'll need to add your own full version WW2GI.GRP and WW2DI.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-WWII/gamedata folder.  Then yo should be able to launch World War II GI from Ports in the emulationstation menu. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
 ### Worship Vector
-Instructions: Worship Vector files are already included and ready to go. Just start Worship Vector from Ports in the Emulationstation menu.
+Instructions: Worship Vector files are already included and ready to go. Just start Worship Vector from Ports in the Emulationstation menu. \
 Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFlame/Worship-Vector) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
