@@ -6,6 +6,10 @@ Notes: Thanks to [Gabriel Cirulli](http://gabrielecirulli.github.io/2048/) for c
 Instructions: Abe's Adventure files are already included and ready to go. Just start Abe's Adventure from Ports in the Emulationstation menu. \
 Notes: Thanks to [Gabor Torok/Pedro Izecksohn](https://abe.sourceforge.net/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Abu Simbel Profanation Deluxe
+Instructions: The game files are already included and ready to go. Just start Profanattion Deluxe  from Ports in the Emulationstation menu. \
+Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/profadeluxe) and the Team of MA Software for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Abuse
 Instructions: The game is public domain so the files are already included and ready to go.  Just start Abuse from Ports in the emulationstation menu. \
 Notes: Thanks to Jonathan Clark, Dave Taylor and the rest of the Crack Dot Com team for making this 2D game and releasing it as public domain.  Thanks to [Xenoveritas](https://github.com/Xenoveritas/abuse) for porting it so that it's easier to build.  Also thanks to [romadu](https://github.com/romadu/abuse) for the porting work for portmaster.
