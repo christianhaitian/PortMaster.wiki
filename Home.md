@@ -372,13 +372,17 @@ Notes: Thanks to the [RV Team](https://rvgl.re-volt.io/) for this cross-platform
 Instructions: Rick Dangerous files are already included and ready to go.  Just start Rick Dangerous from Ports in the emulationstation menu. \
 Notes: Thanks to [r-type](https://github.com/r-type/xrick-libretro) for creating this libretro/retroarch core and thanks to [Libretro](https://github.com/libretro/xrick-libretro) for officially incorporating this as a retroarch core.
 
-### Rise of the Triad (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
-Instructions: Demo files are already included.  You can also add your full version files to the ports/rott folder.  Just start ROTT from Ports in emulationstation menu. \
-Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
+### Ri-li
+Instructions: The game files are already included and ready to go. Just start Ri-li from Ports in the Emulationstation menu. \
+Notes: Thanks to the [Ri-li team](https://ri-li.sourceforge.net/index.html) for creating this open source port.  Also thanks to Kloptops & Cebion for the packaging for portmaster.
 
 ### Rigel Engine 
 Instructions: You'll need to add your own full game files to the ports/RigelEngine/ folder.  Then just start RigelEngine from Ports in emulationstation menu. \
 Notes: Thanks to [Lethal Guitar](https://github.com/lethal-guitar/RigelEngine) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
+
+### Rise of the Triad (Available through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster))
+Instructions: Demo files are already included.  You can also add your full version files to the ports/rott folder.  Just start ROTT from Ports in emulationstation menu. \
+Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
 
 ### Rocks 'N' Diamonds 
 Instructions: Rocks 'N' Diamonds files are already included and ready to go.  Just start Rocks N Diamonds from Ports in the emulationstation menu. \
