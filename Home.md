@@ -145,11 +145,11 @@ Instructions: Falling Time files are already included and ready to go. Just star
 Notes: Thanks to [Nebuleon Fumika/Cong Xu](https://github.com/cxong/FallingTime) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Fallout 1
-Instructions: You need to copy critter.dat, master.dat and the data folder from the original game to ports/fallout1 folder. \
+Instructions: You need to copy critter.dat, master.dat and the data folder from the original game to ports/fallout1 folder.  Make sure these file names and the data folder name is in lower case! \
 Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout1-ce) and other contributors for creating this community edition. Also thanks to Kloptops for the packaging for portmaster.
 
 ### Fallout 2
-Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder. \
+Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder.  Make sure these file names and the data folder name is in lower case! \
 Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout2-ce) and other contributors for creating this community edition. Also thanks to Orson for the packaging for portmaster.
 
 ### Free Heroes of Might and Magic II 
