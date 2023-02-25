@@ -332,7 +332,7 @@ Instructions: Includes the demo files. You can add your own full game Dos files 
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
 ### Quake 1 
-Instructions: Add .pak files to /roms/ports/quake/quakepaks then start Quake from Ports in the emulationstation menu. \
+Instructions: Add .pak files to /roms/ports/quake/quakepaks/id1 then start Quake from Ports in the emulationstation menu. \
 Notes: Thanks to [Libretro](https://github.com/libretro/tyrquake) for adding this as a retroarch core.
 
 ### Quake 2 
