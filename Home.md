@@ -285,9 +285,13 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 Instructions: Nanosaur files are already included and ready to go. Just start Nanosaur from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/nanosaur) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Oddworld: Abe's Oddysee & Exoddus
+Instructions: Copy all .lvl and .ddv files (and sound.dat for Exoddus) from the original game(s) to either the ports/oddysee or ports/exoddus directory.  Then just start Oddworld Abes Exoddus or Oddworld Abes Oddysee from Ports in the emulationstation menu. \
+Notes: Thanks to [Alive Team](https://github.com/AliveTeam/alive_reversing) for creating the opensource port that makes this possible.  Also thanks to Orson for the porting work for portmaster.
+
 ### OpenClaw 
 Instructions: OpenClaw files are already included and ready to go.  Just start Openclaw from Ports in the emulationstation menu. \
-Notes: Thanks to [Petr Jašíček](https://github.com/pjasicek/OpenClaw) for creating the opensource port that makes this possible.  Also thanks to Cebion for the porting work for portmaster.
+Notes: Thanks to the [Petr Jašíček](https://github.com/pjasicek/OpenClaw) for creating the opensource port that makes this possible.  Also thanks to Cebion for the porting work for portmaster.
 
 ### OpenJazz 
 Instructions: Add the dos game files to the roms/ports/openjazz/gamedata/ folder then start OpenJazz from Ports in the emulationstation menu. \
