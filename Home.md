@@ -160,6 +160,10 @@ Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout1-ce) and 
 Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder.  Make sure these file names and the data folder name is in lower case! \
 Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout2-ce) and other contributors for creating this community edition. Also thanks to Orson for the packaging for portmaster.
 
+### Flare Engine
+Instructions: The game files are already included and ready to go. More games can be downloaded from https://flarerpg.org/mods and placed in the ports/flare/mods folder.  Just start Flare from Ports in the Emulationstation menu. \
+Notes: Thanks to the [Flare team](https://github.com/flareteam/flare-engine) for creating the game.  Also thanks to Cebion for the packaging for portmaster.
+
 ### Free Heroes of Might and Magic II 
 Instructions: Just add the data and maps folders from your full version GOG Heroes of Might and Magic II directory or download the demo files from [here](https://archive.org/download/HeroesofMightandMagicIITheSuccessionWars_1020/h2demo.zip) to the ports/fheroes2 folder or just launch Fheroes2 from the ports menu in Emulationstation and it will download the demo files and install them automatically.  Make sure to have wifi on for this to work! \
 Notes: Thanks to [Ihar Hubchyk](https://github.com/ihhub/fheroes2) for the Free Heroes of Might and Magic II engine that makes this possible.  Also thanks to romadu for the porting work for portmaster.
