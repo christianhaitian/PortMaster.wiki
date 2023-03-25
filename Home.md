@@ -187,6 +187,10 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 Instructions: FreedroidRPG files are already included and ready to go. Just start FreedroidRPG from Ports in the emulationstation menu. \
 Notes: Thanks to the [FreedroidRPG Team](https://www.freedroid.org/) for creating this game. Also thanks to Cebion for the porting and packaging for portmaster.
 
+### Freegemas
+Instructions: Freegemas files are already included and ready to go. Just start Freegemas from Ports in the emulationstation menu. \
+Notes: Thanks to [José Tomás Tocino](https://github.com/JoseTomasTocino/freegemas) for the open source recreation of Bejeweled.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### FreeSurf
 Instructions: Copy the data file(s) from the original game into the `ports/freeserf`. You may use data file(s) from DOS or Amiga game version. Then just start FreeSurf from Ports in the emulationstation menu.
 
