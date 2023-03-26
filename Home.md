@@ -142,6 +142,10 @@ Notes: Thanks to [Yujia Qiao/rapiz1](https://github.com/Rapiz1/DungeonRush) for 
 Instructions: You'll need to add your own full version DUKE3D.GRP and DUKE.RTS Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
 
+### Enigma
+Instructions: Enigma files are already included and ready to go. Just start Enigma from Ports in the emulationstation menu. \
+Notes: Thanks to [Enigma-Game](https://github.com/Enigma-Game/Enigma) developers and contributors for the open source puzzle game.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### Exhumed (aka PowerSlave) 
 Instructions: You'll need to add your own full version STUFF.DAT, DEMO.VCR and BOOK.MOV files to the ports/Exhumed folder.  Then just start Exhumed from Ports in the Emulationstation. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the PCExhumed engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
