@@ -117,6 +117,10 @@ Notes: Thanks to [CorsixTH](https://github.com/CorsixTH/CorsixTH) team for creat
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Dave Gnukem
+Instructions: Dave Gnukem files are already included and ready to go. Just start Dave Gnukem from Ports in the emulationstation menu. \
+Notes: Thanks to [David Joffe](https://github.com/davidjoffe) developers and contributors for the open source game.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### Der Clou!
 Instructions: Der Clou!'s files are already included and ready to go. Optionally you can replace them with other versions as well. Just start Der Clou! from Ports in the Emulationstation menu. \
 Notes: Thanks to the [neo Software Produktions team](https://www.mobygames.com/game/2568/the-clue/) for creating the game and [Vasco Alexandre da Silva Costa](https://github.com/vcosta/derclou) for this open source port.  Also thanks to Cebion for the packaging for portmaster.
@@ -278,6 +282,10 @@ Notes: Thanks to [Lancer-X/ASCEAI](https://github.com/zear/meritous) and other c
 Instructions: Mighty Mike files are already included and ready to go. Just start Mighty Mike from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/MightyMike) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Mirror Magic
+Instructions: Mirror Magic files are already included and ready to go. Just start Mirror Magic from Ports in the emulationstation menu. \
+Notes: Thanks to [Artsoft Entertainment](https://www.artsoft.org/mirrormagic/) for developing it and making it avaialble for free.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### Moonlight Nvidia Gamestreaming App 
 Instructions: PC Requirements and setup as follows:
 
@@ -309,6 +317,10 @@ Notes: Thanks to the [moonlight-stream](https://github.com/moonlight-stream/moon
 Instructions: Mr. Boom files are already included and ready to go.  Just start Mr. Boom from Ports in the emulationstation menu. \
 Notes: Thanks to [Javanaise](https://github.com/Javanaise/mrboom-libretro) for creating this clone for libretro/retroarch and thanks to [Libretro](https://github.com/libretro/mrboom-libretro) for officially incorporating this as a retroarch core.
 
+### Multris
+Instructions: Multris files are already included and ready to go. Just start Multris from Ports in the emulationstation menu. \
+Notes: Thanks to [Russell Reich](https://github.com/RustyReich/Multris) for developing this open source game.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### nKaruga
 Instructions: nKaruga files are already included and ready to go.  Just start nKaruga from Ports in the emulationstation menu. \
 Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for portmaster.
@@ -324,6 +336,10 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 ### Oddworld: Abe's Oddysee & Exoddus
 Instructions: Copy all .lvl and .ddv files (and sound.dat for Exoddus) from the original game(s) to either the ports/oddysee or ports/exoddus directory.  Then just start Oddworld Abes Exoddus or Oddworld Abes Oddysee from Ports in the emulationstation menu. \
 Notes: Thanks to [Alive Team](https://github.com/AliveTeam/alive_reversing) for creating the opensource port that makes this possible.  Also thanks to Orson for the porting work for portmaster.
+
+### OpenBlok
+Instructions: OpenBlok files are already included and ready to go. Just start OpenBlok from Ports in the emulationstation menu. \
+Notes: Thanks to [Mátyás Mustoha](https://github.com/mmatyas) for developing this open source game.  Also thanks to Bamboozler for the porting work for portmaster.
 
 ### OpenClaw 
 Instructions: OpenClaw files are already included and ready to go.  Just start Openclaw from Ports in the emulationstation menu. \
@@ -573,7 +589,7 @@ Instructions: Super Mario War files are already included and ready to go.  Just 
     - Be aware that if playing over internet, the unit with the smw server started must have port forwarding on that wifi or wired router's configuration for UDP 12521 to point to the internal IP of the unit running the smw server.  If this is not done, Internet based players may not be able to join the smw server.
 1. Once connected, a room must be created with a name.  With the PortMaster setup, the x and y button can be used to just name the room x or y so the room can be setup and all players can enter the room and start playing.
 
-Notes: Thanks to [mmatyas](https://github.com/mmatyas/supermariowar) for continuing the work originally started by Samuele Poletto and then Florian Hufsky to make this game what it is today.
+Notes: Thanks to [Mátyás Mustoha](https://github.com/mmatyas/supermariowar) for continuing the work originally started by Samuele Poletto and then Florian Hufsky to make this game what it is today.
 
 ### SuperTux 
 Instructions: SuperTux files are already included and ready to go.  Just start SuperTux from Ports in the emulationstation menu. \
