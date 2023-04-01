@@ -641,6 +641,10 @@ Notes: Thanks to [TheAssemblyArmada](https://github.com/TheAssemblyArmada/Vanill
 Instructions: Demo files are already included.  If you want to play the full version, you will need to place the game files from the [following guide](https://github.com/TheAssemblyArmada/Vanilla-Conquer/wiki/Installing-VanillaTD) into ports/vanillatd/data/vanillatd.  You will need to delete all the game files in ports/vanillatd/data/vanillatd before installing full game files. \
 Notes: Thanks to [Vanilla Conquer](https://github.com/TheAssemblyArmada/Vanilla-Conquer) and other contributors for the build.  Also thanks to kloptops and Snoopy from the AmberElec Discord for the porting work.
 
+### VCMI - Heroes of Might and Magic III
+Instructions: You need to add required game files either from CD1 & CD2, GoG or an installed copy of the game. This requires about 2-3 gb of free space.  For the gog version copy `setup_heroes_of_might_and_magic_3_complete_4.0_(28740)-1.bin` and `setup_heroes_of_might_and_magic_3_complete_4.0_(28740).exe` into `ports/vcmi`.  For the cd version copy the contents of cd1 into `ports/vcmi/cd1` and cd2 into `ports/vcmi/cd2`.  For the installed version copy installed game files into `ports/vcmi/install`. \
+Notes: Thanks to [VCMI Team](https://github.com/vcmi/vcmi) for the open source Heroes of Might and Magic III engine that makes this possible.  Also thanks to the [kloptops](https://github.com/kloptops/Portmaster-misc/tree/main/VCMI) for the porting work for portmaster.
+
 ### VVVVVV 
 Instructions: The free Make and Play Edition data.zip file is already included.  Just start VVVVVV from Ports in the emulationstation menu.  You can also add your own purchased copy of the data.zip from your VVVVVV into the /roms/ports/VVVVVV folder if you prefer that version instead. \
 Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and other authors and contributors for the creation and continued updates of this game.
