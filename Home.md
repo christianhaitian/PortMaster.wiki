@@ -49,7 +49,7 @@ Notes: Thanks to [Keriew](https://github.com/Keriew/augustus) for this modified 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for portmaster.
 
-###WBilly Frontier (RG552 JelOS Only!)
+### Billy Frontier (RG552 JelOS Only!)
 Instructions: Billy Frontier files are already included and ready to go. Just start Billy Frontier from Ports in the emulationstation menu. Use the touchscreen to navigate the U and some gameplay. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/BillyFrontier) for porting the game engine to various platforms. Also thanks to brooksytech for the porting work for portmaster.
 
@@ -137,6 +137,10 @@ Notes: Thanks to [Themaister](https://github.com/Themaister/Dinothawr) for creat
 ### Doom 3 (RG552 Only) 
 Instructions: You need to add your own full game pak files to the ports/doom3/base folder. Then you should be able to launch Doom3 from Ports in the emulationStation menu.
 Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
+
+### Driver Down
+Instructions: DiverDown files are already included and ready to go. Just start DiverDown from Ports in the Emulationstation menu. \
+Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/diver-down) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
 
 ### Dungeon Rush
 Instructions: Dungeon Rush files are already included and ready to go.  Just start DungeonRush from Ports in the emulationstation menu. \
@@ -553,6 +557,10 @@ Notes: Thanks to [Sonic Team Junior](https://github.com/STJr/SRB2) for creating 
 ### SRB2Kart (Sonic Robo Blast 2 Kart) 
 Instructions: Sonic Robo Blast 2 files are already included and ready to go.  Just start Sonic Robo Blast 2 Kart from Ports in the emulationstation menu.  To use mods and addons for SRB2, just add the relevant files to ports/srb2kart/.srb2kart and load them using Add Ons menu item while in the game.\
 Notes: Thanks to [Sonic Team Junior](https://github.com/STJr/Kart-Public) for creating this opensource fan game.  Also thanks to romadu for the packaging for portmaster.
+
+### Starcatcher
+Instructions: Starcatcher files are already included and ready to go. Just start Starcatcher from Ports in the Emulationstation menu. \
+Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/starcatcher) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
 
 ### Star Wars Jedi Knight - Jedi Academy (RG552 Only) 
 Instructions: You need to add your own full game pak files to the ports/JediAcademy/base folder.  Then you should be able to launch Star Wars Jedi Knight - Jedi Academy from Ports in the emulationStation menu. \
