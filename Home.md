@@ -138,7 +138,7 @@ Notes: Thanks to [Themaister](https://github.com/Themaister/Dinothawr) for creat
 Instructions: You need to add your own full game pak files to the ports/doom3/base folder. Then you should be able to launch Doom3 from Ports in the emulationStation menu.
 Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
 
-### Driver Down
+### Diver Down
 Instructions: DiverDown files are already included and ready to go. Just start DiverDown from Ports in the Emulationstation menu. \
 Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/diver-down) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
 
