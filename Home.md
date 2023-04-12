@@ -113,6 +113,10 @@ Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) 
 Instructions: Load your Theme Hospital files into the ports/corsixth/HOSP folder.  As an example, the demo files of Theme Hospital is already included.  If you plan to use a full GOG version of the assets,there's a file `HOSP/DATAM/DEMO.DAT` that needs to be deleted when full game files are added or the port will be confused about whether what version is played, and erroneously checks the GOG files as invalid file sizes. See this [issue](https://github.com/CorsixTH/CorsixTH/issues/2092) for more information.  Then start CorsixTH from Ports in the emulationstation menu. \
 Notes: Thanks to [CorsixTH](https://github.com/CorsixTH/CorsixTH) team for creating this clone of Theme Hospital.  Also thanks to jetup and romadu for the porting work for portmaster.
 
+### Cosmo-Engine
+Instructions: The first episode is shareware and included. You can add episode 2 & 3 (STN,VOL, and CFG files) to the ports/cosmo-engine/data folder.  Then start Cosmos Cosmic Adventure from Ports in the emulationstation station menu. \
+Notes: Thanks to [Eric Fry](https://github.com/yuv422/cosmo-engine) and other contributors for this open source engine.  Also thanks to Bamboozler for the porting work for portmaster.
+
 ### Cro-MagRally (RG552 JelOS Only!)
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
