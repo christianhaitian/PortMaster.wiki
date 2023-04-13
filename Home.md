@@ -631,6 +631,10 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 Instructions: Tiny Crate files are already included and ready to go. Just start Tiny Crate from Ports in the Emulationstation menu. \
 Notes: Thanks to [HarmonyHoney](https://github.com/HarmonyHoney/tiny_crate) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
 
+### Titan Tactics
+Instructions: Titan Tactics files are already included and ready to go. Just start Titan Tactics from Ports in the Emulationstation menu. \
+Notes: Thanks to [Team Potato](https://gitlab.com/team-potato/titan_tactics) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform. Also thanks to Cebion for the packaging for portmaster.
+
 ### Tomb Raider 1 
 Instructions:  Just add your steam or gog Tomb Raider 1 files to the ports/tombraider1 folder.  Then you should be able to launch Tomb Raider 1 from Ports in the emulationStation menu. \
 Notes: Thanks to [XProger](https://github.com/XProger/OpenLara) for the OpenLara engine that makes this possible.
