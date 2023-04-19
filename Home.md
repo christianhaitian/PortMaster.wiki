@@ -48,7 +48,7 @@ Notes: Thanks to [Keriew](https://github.com/Keriew/augustus) for this modified 
 ### Axiom Verge
 Instructions: You will need to add your own files to the ports/axiom-verge/gamedata folder. YOU HAVE TO USE THE DRM FREE EPIC GAMES VERSION. Also make sure you have the mono-6.12.0.122-aarch64.squashfs file in your Portmaster/libs folder. All instructions are in the ports/axiom-verge/gamedata folder. \
 Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
-Also thanks to Overflask and Nuxx for the porting work for portmaster.
+Also thanks to JohnnyonFlame, Overflask and Nuxx for the porting work for portmaster.
 
 ### Bermuda Syndrome 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
