@@ -400,6 +400,10 @@ Thanks to JohnnyonFlame for the port work that makes this possible. \
 You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Pekka Kana 2
+Instructions: Pekka Kana 2 files are already included and ready to go. Just start Pekka Kana 2 from Ports in the Emulationstation menu. \
+Notes: Thanks to [Janne Kivilahti, Samuli Tuomola, Danilo Lemos](https://github.com/danilolc/pk2) for creating this game, porting it to SDL and finally to SDL2 and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Powder
 Instructions: Powder files are already included and ready to go. Just start Powder from Ports in the Emulationstation menu. \
 Notes: Thanks to [Jeff Lait](https://www.zincland.com/powder/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
@@ -493,6 +497,10 @@ Notes: **For PortMaster version, copy your Shovel Knight Treasure Trove for Linu
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for gl4es and the necessary packaging to allow this game to run on supported linux distros. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Simple Sokoban
+Instructions: Simple Sokoban files are already included and ready to go.  Just start Simple Sokoban from Ports in the emulationstation menu. \
+Notes: Thanks to [Mateusz Viste](http://simplesok.osdn.io/) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
 
 ### SDLPoP (Prince of Persia) 
 Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
