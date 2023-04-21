@@ -220,10 +220,6 @@ Instructions: Copy the data file(s) from the original game into the `ports/frees
 
 Notes: Thanks to the [freeserf Team](https://github.com/freeserf/freeserf) and contributors for creating this game. Also thanks to [kloptops](https://github.com/kloptops/Portmaster-misc/tree/main/FreeSerf) for the porting and packaging for portmaster.
 
-### Hijinx
-Instructions: Hijinx files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
-Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/hijinx/) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
-
 ### GemRB
 Instructions: To play various GemRB compatible games you need to copy over the game files into ports/gemrb/games into their own directory. For example you would install the Baldur's Gate game files into ports/gemrb/games/bg1 directory. Currently EE versions are not 100% compatible. \
 Notes: Thanks to the [GemRB](https://github.com/gemrb/gemrb) team for creating this open source engine.  Also thanks to [kloptops](https://github.com/kloptops/gemrb) for the porting and packaging for portmaster.
@@ -252,6 +248,10 @@ Notes: Thanks to [amuzen/pabs3](https://hexahop.sourceforge.net/) and other cont
 ### Hexen 2/Hexen 2 - Portal of Praevus
 Instructions: The Hexen II pak0.pak and pak1.pak data files are required for Hexen 2 and additionally, pak3.pak is required to play the Portal of Praevus expansion.  Once loaded, just start Hexen 2.sh or Hexen 2 - Portal of Praevus from Ports in the emulationstation menu. \
 Notes: Thanks to Slayer366 for the packaging for portmaster.
+
+### Hijinx
+Instructions: Hijinx files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/hijinx/) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Hocoslamfy
 Instructions: Hocoslamfy files are already included and ready to go. Just start Hocoslamfy from Ports in the emulationstation menu. \
