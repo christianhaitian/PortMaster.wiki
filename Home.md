@@ -338,6 +338,10 @@ Notes: Thanks to [Javanaise](https://github.com/Javanaise/mrboom-libretro) for c
 Instructions: Multris files are already included and ready to go. Just start Multris from Ports in the emulationstation menu. \
 Notes: Thanks to [Russell Reich](https://github.com/RustyReich/Multris) for developing this open source game.  Also thanks to Bamboozler for the porting work for portmaster.
 
+### Neverball and Neverputt
+Instructions: Neverball and Neverputt files are already included and ready to go.  Just start Neverball or Neverputt from Ports in the emulationstation menu. \
+Notes: Thanks to [Neverball](https://github.com/Neverball/neverball) for creating both of these open source games.  Thanks to Bamboozler for the packaging work for portmaster.
+
 ### nKaruga
 Instructions: nKaruga files are already included and ready to go.  Just start nKaruga from Ports in the emulationstation menu. \
 Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for portmaster.
