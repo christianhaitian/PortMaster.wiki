@@ -686,6 +686,10 @@ Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for the necessary modification to allow this game to run on supported linux distros. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Upo
+Instructions: Upo files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Eemeli Mark](https://github.com/TheJeme/upo) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Ur-Quan Masters 
 Instructions: Ur-Quan Masters files are already included and ready to go.  Just start UQM from Ports in the emulationstation menu. \
 Notes: Thanks to [avolkov, luminescent, mcmartin and meep-eep](https://sourceforge.net/p/sc2/uqm/ci/main/tree/) for the creation and continued updates of this engine.
