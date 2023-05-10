@@ -725,3 +725,7 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 ### Worship Vector
 Instructions: Worship Vector files are already included and ready to go. Just start Worship Vector from Ports in the Emulationstation menu. \
 Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFlame/Worship-Vector) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### ZGloom
+Instructions: Gloom, Gloom 3, Zombie Massacre and Gloom Deluxe 1 level demo files are already included. \
+Notes: Thanks to [Swizpig](https://github.com/Swizpig/ZGloom) for this opensource port.  Also thanks to Bamboozler for the porting work for portmaster.
