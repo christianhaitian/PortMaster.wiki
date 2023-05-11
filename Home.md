@@ -241,6 +241,10 @@ To play Half-Life: Opposing Forces you need to have Half-Life installed, then co
 
 Notes: Thanks to the [Flying With Gauss](https://github.com/FWGS/xash3d-fwgs) team and contributors for the Xash3D Engine fork of Unkle Mike's original work that makes this possible.  Also thanks to [kloptops](https://github.com/kloptops/Portmaster-HalfLife) for the porting work for portmaster.
 
+### Journey to the Center of Hawkthorne
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Heart of Darkness 
 Instructions: Just add your own Heart of Darkness game files to the ports/hode/gamedata folder.  Then Just start Heart of Darkness from Ports in the emulationstation menu. \
 Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/hode-vs-oga) for the porting work for portmaster.
