@@ -106,6 +106,10 @@ Notes: Thanks to [Libretro](https://github.com/libretro/nxengine-libretro) for p
 Instructions: Install through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster) and start Cave Story-Evo from Ports in the emulationstation menu. \
 Notes: Thanks to the [NXEngine](https://github.com/nxengine/nxengine-evo) team for the NXEngine Evo engine that makes this possible.
 
+### Celeste Classic
+Instructions: All game files are included and the game is ready to play. \
+Notes: Thanks to Maddy Thorson & Noel Berry for the original game, lemon32767 for the port.  Also thanks to Bamboozler for packaging the game for PortMaster.
+
 ### C-Dogs 
 Instructions: C-Dogs files are already included and ready to go.  Just start C-Dogs from Ports in the emulationstation menu. \
 Notes: Thanks to [cxong](https://github.com/cxong/cdogs-sdl) for this SDL build of the game that makes this possible.
