@@ -386,6 +386,10 @@ Notes: Thanks to [Petr Jašíček](https://github.com/pjasicek/OpenClaw) for cre
 Instructions: The game comes with demo files ready to go.  Just start OpenFodder from Ports in the emulationstation menu.  To install the full versions, using the DOS CD, Copy `CF_ENG.DAT` from the CD (or the GOG install destination) to the `roms/openfodder/Data/Dos_CD` folder. For the Amiga version, See [here](https://github.com/OpenFodder/openfodder/blob/master/INSTALL.md#amiga) for details on doing so. \
 Notes: Thanks to the [OpenFodder Team](https://github.com/OpenFodder/openfodder) for the open source Cannon Fodder engine that makes this possible.  Also thanks to the kloptops for the porting work for portmaster.
 
+### Open Great Giana Sisters
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Martin Imobersteg and Roman Högg](https://github.com/bugix/OpenGGS) for this game and puch666 for providing music for the game. Thanks to Bamboozler for porting and packaging for PostMaster.
+
 ### OpenJazz 
 Instructions: Add the dos game files to the roms/ports/openjazz/gamedata/ folder then start OpenJazz from Ports in the emulationstation menu. \
 Notes: Thanks to [AlisterT](https://github.com/AlisterT/openjazz) for creating the opensource port that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/openjazz-oga) for the porting work for portmaster.
