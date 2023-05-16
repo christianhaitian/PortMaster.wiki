@@ -741,3 +741,7 @@ Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFl
 ### ZGloom
 Instructions: Gloom, Gloom 3, Zombie Massacre and Gloom Deluxe 1 level demo files are already included. \
 Notes: Thanks to [Swizpig](https://github.com/Swizpig/ZGloom) for this opensource port.  Also thanks to Bamboozler for the porting work for portmaster.
+
+### Znax
+Instructions: All files are included and ready to play. \
+Notes: Thanks to Nick Kouvaris for the original flash game, [Willems Davy](https://github.com/joyrider3774/Znax) for this port, Donskeeto for the music, Bamboozler for packaging for PortMaster and a special thanks to tekkenfede for creating a new theme for this port.
