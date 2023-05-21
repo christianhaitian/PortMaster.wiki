@@ -414,6 +414,10 @@ Notes: Thanks to [omf2097 team](https://github.com/omf2097/openomf) for creating
 Instructions: Install your Roller Coaster Tycoon 2 game files into `{PORTS}/openrct2/RCT2`, **these files are required**, and optionally your Roller Coaster Tycoon 1 game files into `{PORTS}/openrct2/RCT1`.  They can be bought at either [Steam](https://store.steampowered.com/app/285330/) or [GOG.com](https://www.gog.com/game/rollercoaster_tycoon_2). If you have the original RollerCoaster Tycoon and its expansion packs, you can point OpenRCT2 to these in order to play the original scenarios. Then just start OpenRCT2 from Ports in the emulationstation menu. \
 Notes: Thanks to [OpenRCT2 team](https://github.com/OpenRCT2/OpenRCT2) for creating this opensource port.  Also thanks to [kloptops](https://github.com/kloptops/Portmaster-misc/tree/main/OpenRCT2) for the porting work for portmaster.
 
+### OpenSupaplex
+Instructions: All files are included and game is ready to play. Every levelset requires a there to be a player created. Levelset 1 had a premade PLAYER1 created but all others will require you to create a new one. You can use start + dpad down to enter text input mode. \
+Notes: Thanks to [Sergio Padrino](https://github.com/sergiou87/open-supaplex) for this remake, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
+
 ### OpenTTD 
 Instructions: OpenTTD files are already included and ready to go.  Just start Openttd from Ports in the emulationstation menu. \
 Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for portmaster.
