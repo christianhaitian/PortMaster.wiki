@@ -382,6 +382,10 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 Instructions: Nonny files are already included and ready to go.  Just start Nonny from Ports in the emulationstation menu. \
 Notes: Thanks to [Greg Kikola](https://github.com/gkikola/nonny) for creating this game.  Thanks to Bamboozler for the packaging work for portmaster.
 
+### NPuzzle
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Andy Shih](https://github.com/ashih42/n_puzzle) for making this game, Bamboozler for porting and packing to Portmaster and the Portmaster team for testing.
+
 ### Oddworld: Abe's Oddysee & Exoddus
 Instructions: Copy all .lvl and .ddv files (and sound.dat for Exoddus) from the original game(s) to either the ports/oddysee or ports/exoddus directory.  Then just start Oddworld Abes Exoddus or Oddworld Abes Oddysee from Ports in the emulationstation menu. \
 Notes: Thanks to [Alive Team](https://github.com/AliveTeam/alive_reversing) for creating the opensource port that makes this possible.  Also thanks to Orson for the porting work for portmaster.
