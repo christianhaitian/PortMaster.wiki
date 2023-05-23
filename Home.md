@@ -382,6 +382,10 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 Instructions: Nonny files are already included and ready to go.  Just start Nonny from Ports in the emulationstation menu. \
 Notes: Thanks to [Greg Kikola](https://github.com/gkikola/nonny) for creating this game.  Thanks to Bamboozler for the packaging work for portmaster.
 
+### Nova Pinball
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Wesley Werner](https://github.com/wesleywerner/nova-pinball) for creating this game and making it available for free and Eric Ahnell for the Löve 11.2 Port. Also thanks to Cebion for the packaging for portmaster.
+
 ### NPuzzle
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Andy Shih](https://github.com/ashih42/n_puzzle) for making this game, Bamboozler for porting and packing to Portmaster and the Portmaster team for testing.
