@@ -496,6 +496,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 Instructions: You will need the original files of the PC version copied to ports/reminiscence/gamedata folder.  Then you should be able to start REminiscence from the Ports section in the emulationstation menu. \
 Notes: Thanks to [Alex Chermenin](https://github.com/chermenin/REminiscence) for the Reminiscence engine that makes this possible.  Also thanks to [Jetup](https://github.com/Jetup13/REminiscence-oga) and romadu for the porting work for portmaster.
 
+### Retro Time
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Willems Davy](https://github.com/joyrider3774/RetroTime) for making this game, Bamboozler for porting to Portmaster and the Portmaster team for testing.
+
 ### Return to Castle Wolfenstein 
 Instructions: You'll need to add your own pak0.pk3, sp_pak1.pk3, sp_pak2.pk3, sp_pak3.pk3 and sp_pak4.pk3 to the ports/iortcw/main folder.  The Steam version seems to work best as it's patched for Linux use already.  Then you should be able to start Return to Castle Wolfenstein from the emulationstation menu. \
 Notes: Thanks to [Donny Springer, Zack Middleton, James Canete and other contributors](https://github.com/iortcw/iortcw) for this engine.  Also thanks to [JohnnyonFlame](https://github.com/JohnnyonFlame/handheld-iortcw) for the porting work for portmaster and romadu for the packaging for portmaster. \
