@@ -315,6 +315,10 @@ Notes: Thanks to [Michael Speck](https://lgames.sourceforge.io/LBreakoutHD/) for
 Instructions: Maldita Castilla files are already included and ready to go.  Just start Maldita Castilla from ports in the emulationstation menu. \
 Notes: Thanks to [Locomalito](https://locomalito.com/maldita_castilla.php) for creating this game and make it available for free.
 
+### Me and My Shadow
+Instructions: All files are included and game is ready to play. Addons should be available to download after you restart the game the first time. \
+Notes: Thanks to [Jz Pan](https://github.com/acmepjz/meandmyshadow) and other contributers to this game, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
+
 ### Meritous
 Instructions: Meritous files are already included and ready to go. Just start Meritous from Ports in the emulationstation menu. \
 Notes: Thanks to [Lancer-X/ASCEAI](https://github.com/zear/meritous) and other contributors for creating this game and making available for free. Also thanks to Cebion and Romadu for the packaging for portmaster.
