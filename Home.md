@@ -533,6 +533,14 @@ Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of thi
 Instructions: Rocks 'N' Diamonds files are already included and ready to go.  Just start Rocks N Diamonds from Ports in the emulationstation menu. \
 Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.git/) for creating this game and making it available for free.
 
+### SDLPoP (Prince of Persia) 
+Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
+Notes: Thanks to [NagyD](https://github.com/NagyD/SDLPoP) for the open-source port of this game which makes this possible.
+
+### SDL Sopwith
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Simon Howard](https://github.com/fragglet/sdl-sopwith) for the SDL port and Dave L. Clark for releasing the source code for the original game. Thanks to Bamboozler for packing for Portmaster and the Portmaster team for testing.
+
 ### Shadow Warrior 
 Instructions: You must add your own full version SW.GRP and SW.RTS Shadow Warrior files to the ports/shadow-warrior folder.  More information about the installation along with how to include music is available [here](https://www.jonof.id.au/jfsw/readme.html#install) \
 Notes: Thanks to [Jonathon Fowler](https://github.com/jonof/jfsw) for the source port of Ken Silverman's build engine.  Also thanks to romadu for the porting work for portmaster.
@@ -561,10 +569,6 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 ### Simple Sokoban
 Instructions: Simple Sokoban files are already included and ready to go.  Just start Simple Sokoban from Ports in the emulationstation menu. \
 Notes: Thanks to [Mateusz Viste](http://simplesok.osdn.io/) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
-
-### SDLPoP (Prince of Persia) 
-Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
-Notes: Thanks to [NagyD](https://github.com/NagyD/SDLPoP) for the open-source port of this game which makes this possible.
 
 ### Ski Jump 3 
 Instructions: Ski Jump 3 files are already included and ready to go.  Just start Skijump3 from Ports in the emulationstation menu. \
