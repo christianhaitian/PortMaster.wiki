@@ -688,6 +688,10 @@ Notes: Thanks to [Mátyás Mustoha](https://github.com/mmatyas/supermariowar) fo
 Instructions: SuperTux files are already included and ready to go.  Just start SuperTux from Ports in the emulationstation menu. \
 Notes: Thanks to the [SuperTux](https://github.com/SuperTux/supertux) team and contributors for creating and making this game what it is today.
 
+### SuperTuxKart 
+Instructions: SuperTuxKart files are already included and ready to go.  Just start SuperTuxKart from Ports in the emulationstation menu. \
+Notes: Thanks to the [SuperTuxKart](https://github.com/supertuxkart/stk-code) team and contributors for creating and making this game what it is today.
+
 ### Tamatool (Tamagotchi P1 Explorer)
 Instructions: You will need a compatible Tamagotchi P1 ROM called rom.bin in its folder. The expected ROM format is 16 bits in big-endian per instruction (the actual E0C6S46 instructions are 12-bit long). \
 Notes: Thanks to [Tamatool](https://github.com/jcrona/tamatool) for this Tamagotchi P1 explorer.  Also thanks to Bamboozler for the porting work for portmaster.
