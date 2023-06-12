@@ -786,6 +786,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 Instructions: Worship Vector files are already included and ready to go. Just start Worship Vector from Ports in the Emulationstation menu. \
 Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFlame/Worship-Vector) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### xkcd Hoverboard
+Instructions: All files are included. Just start xkcd Hoverboard from Ports in the Emulationstation menu. \
+Notes: Thanks to [Dmitry Marakasov](https://github.com/AMDmi3/hoverboard-sdl) for making a native version of Randall Munroe's [game](https://xkcd.com/1608/). Also thanks to Bamboozler for the packaging for portmaster and the portmaster team for testing.
+
 ### ZGloom
 Instructions: Gloom, Gloom 3, Zombie Massacre and Gloom Deluxe 1 level demo files are already included. \
 Notes: Thanks to [Swizpig](https://github.com/Swizpig/ZGloom) for this opensource port.  Also thanks to Bamboozler for the porting work for portmaster.
