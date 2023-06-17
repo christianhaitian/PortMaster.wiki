@@ -462,11 +462,15 @@ Notes: Thanks to [Janne Kivilahti, Samuli Tuomola, Danilo Lemos](https://github.
 
 ### Pigeon Ascent
 Instructions: All game files are included. Run PigeonAscent.sh and play. \
-Notes: A big thanks to [Escada Games](https://github.com/Escada-Games/pigeonAscent%7D) for creating the game and sharing the source code. Also thanks to [Tekkenfede](https://github.com/Tekkenfede/planet-waves-handhelds) for the packaging for portmaster.
+Notes: A big thanks to [Escada Games](https://github.com/Escada-Games/pigeonAscent%7D) for creating the game and sharing the source code. Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### Planet Waves
 Instructions: All files included. Run PlanetWaves.sh and Play. \
 Notes: A big thanks to [Escada Games](https://github.com/Escada-Games/planet-waves) for creating the game and sharing the source code. Also thanks to [Tekkenfede](https://github.com/Tekkenfede/planet-waves-handhelds) for the packaging for portmaster.
+
+### Plaque Attack Remake
+Instructions: To run the game start PlaqueAttackRemake.sh from your ports folder. To Force a particular version rename the desired one in the installation folder as PlaqueAttackRemake.zip and delete the other one, then boot. \
+Notes: A big thanks to [Escada Games](https://github.com/Keyband/dentaldefense) for creating the game and sharing the source code. Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### Powder
 Instructions: Powder files are already included and ready to go. Just start Powder from Ports in the Emulationstation menu. \
