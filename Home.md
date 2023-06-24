@@ -155,6 +155,10 @@ Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm)
 Instructions: DiverDown files are already included and ready to go. Just start DiverDown from Ports in the Emulationstation menu. \
 Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/diver-down) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
 
+### Dome Romantik
+Instructions: Dome Romantik files are already included and ready to go. To Force a particular version rename the desired one in the installation folder as domeromantik-linux.zip (same for the gptk file) and delete the others ones, then boot. \
+Notes: A heartfelt thank you goes out to [René from Bippinbits](https://bippinbits.itch.io/dome-romantik) for granting authorization for this port and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
+
 ### Duke Nukem 3D 
 Instructions: You'll need to add your own full version DUKE3D.GRP and DUKE.RTS Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
