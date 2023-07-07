@@ -434,6 +434,10 @@ Notes: Thanks to [OpenRCT2 team](https://github.com/OpenRCT2/OpenRCT2) for creat
 Instructions: All files are included and game is ready to play. Every levelset requires a there to be a player created. Levelset 1 had a premade PLAYER1 created but all others will require you to create a new one. You can use start + dpad down to enter text input mode. \
 Notes: Thanks to [Sergio Padrino](https://github.com/sergiou87/open-supaplex) for this remake, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
 
+### OpenSyobon
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Wei Mingzhi](https://github.com/weimzh/syobon) for this updated remake, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
+
 ### OpenTTD 
 Instructions: OpenTTD files are already included and ready to go.  Just start Openttd from Ports in the emulationstation menu. \
 Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for portmaster.
