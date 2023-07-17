@@ -50,6 +50,10 @@ Instructions: You will need to add your own files to the ports/axiom-verge/gamed
 Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime that's used to make this possible. \
 Also thanks to JohnnyonFlame, Overflask and Nuxx for the porting work for portmaster.
 
+### Beat2x
+Instructions: Beat2x files are already included and ready to go. Just start Beat2x from Ports in the emulationstation menu. \
+Notes: Thanks to miq01 and Zenzuke for this game, Bamboozler for packaging to Portmaster and the Portmaster testers for testing.
+
 ### Bermuda Syndrome 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for portmaster.
