@@ -790,6 +790,10 @@ Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and o
 Instructions: Wetspot 2 files are already included and ready to go. Just start Wetspot 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/wetspot2) and [Angelo Mottola](https://geocities.restorativland.org/SiliconValley/Lakes/7303/) for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Wizznic!
+Instructions: all files are already included and ready to go. Just start Wizznic! from Ports in the emulationstation menu. \
+Notes: Thanks to [DusteDdk](https://github.com/DusteDdk/Wizznic) for the original port, thanks to Bamboozler for the packaging for portmaster and thanks to the Portmaster testers for testing.
+
 ### Wordle SDL
 Instructions: Wordle files are already included and ready to go.  Just start Wordle from Ports in the emulationstation menu. \
 Notes: Thanks to [Andrei Rafael](https://github.com/AndreiRafael/wordle_clone) for the original port and Rinnegatamante for the non desktop control logic.  Also thanks to Bamboozler for the packaging for portmaster.
