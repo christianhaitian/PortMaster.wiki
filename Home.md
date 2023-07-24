@@ -426,6 +426,10 @@ Notes: Thanks to [Martin Imobersteg and Roman Högg](https://github.com/bugix/Op
 Instructions: Add the dos game files to the roms/ports/openjazz/gamedata/ folder then start OpenJazz from Ports in the emulationstation menu. \
 Notes: Thanks to [AlisterT](https://github.com/AlisterT/openjazz) for creating the opensource port that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/openjazz-oga) for the porting work for portmaster.
 
+### OpenMRac
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to Franticware for creating this game and making it available for free and Vojtěch Salajka for the Programming. Also thanks to Cebion for the packaging for portmaster.
+
 ### OpenOMF 
 Instructions: OpenOMF files are already included and ready to go.  Just start Openomf from Ports in the emulationstation menu. \
 Notes: Thanks to [omf2097 team](https://github.com/omf2097/openomf) for creating this opensource port.  Also thanks to Cebion for the porting work for portmaster.
