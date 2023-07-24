@@ -248,6 +248,10 @@ Notes: Thanks to the [GemRB](https://github.com/gemrb/gemrb) team for creating t
 Instructions: Gigalomania files are already included and ready to go. Just start Gigalomania from Ports in the Emulationstation menu. \
 Notes: Thanks to [Mark Harman](https://gigalomania.sourceforge.net/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Gmu Music Player
+Instructions: Add your music (supports ogg, mp3, flac, and others) to ports/gmu-music-player/music/ \
+Notes: Thanks to [jhe2](https://github.com/jhe2/gmu) for the development of this player initially designed for the GP2X, GCW0, Pandora, and other devices!  Thanks to [kane159](https://github.com/kane159/gmu-rk3326) on github for initial work on porting Gmu to the rg351v.  Also thanks to Slayer366 for the packaging for portmaster.
+
 ### Half-Life
 Instructions: To play Half-Life you need to copy over the contents of the valve directory from your steam install of [Half-Life](https://store.steampowered.com/app/70/HalfLife/) into ports/Half-Life/valve, on first run it will override the required files to run.
 
