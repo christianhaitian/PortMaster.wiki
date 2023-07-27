@@ -118,6 +118,10 @@ Notes: Thanks to Maddy Thorson & Noel Berry for the original game, lemon32767 fo
 Instructions: C-Dogs files are already included and ready to go.  Just start C-Dogs from Ports in the emulationstation menu. \
 Notes: Thanks to [cxong](https://github.com/cxong/cdogs-sdl) for this SDL build of the game that makes this possible.
 
+### Cliff Hanger
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Joel Garcia](https://github.com/joelchrono12/cliff-hanger) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
 ### Commander Genius (Commander Keen) 
 Instructions: Load your keen folders into the /roms/ports/cgenius/games folder.  As an example, the shareware version of Commander Keen 1 is included and is named Keen.  Then just start Commander Genius from Ports in the emulationstation menu. \
 Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) and others related for the development of this port that makes this possible.
@@ -137,6 +141,17 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 ### Dave Gnukem
 Instructions: Dave Gnukem files are already included and ready to go. Just start Dave Gnukem from Ports in the emulationstation menu. \
 Notes: Thanks to [David Joffe](https://github.com/davidjoffe) developers and contributors for the open source game.  Also thanks to Bamboozler for the porting work for portmaster.
+
+### Deep Sleep
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [ItsGeppy](https://itsgeppy.itch.io/deep-sleep) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
+### Defshot
+Instructions:
+* Download defshot_linux64.zip from https://securas.itch.io/defshot
+* Extract the defshot_linux64.zip file
+* Copy the defshot.pck to your defshot ports folder
+Notes: Thanks to [securas](https://securas.itch.io/defshot) for creating this game and making it available for free on itch.io.  Also thanks to Cebion for the packaging for portmaster.
 
 ### Der Clou!
 Instructions: Der Clou!'s files are already included and ready to go. Optionally you can replace them with other versions as well. Just start Der Clou! from Ports in the Emulationstation menu. \
@@ -208,6 +223,12 @@ Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout1-ce) and 
 ### Fallout 2
 Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder.  Make sure these file names and the data folder name is in lower case! \
 Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout2-ce) and other contributors for creating this community edition. Also thanks to Orson for the packaging for portmaster.
+
+### Farmner
+Instructions: The game files are already included and ready to go. \
+Notes: 
+* Suggested for rg552 is to force a lower resolution and speed up the mouse in the gpkt file.
+* Thanks to [jaydensippy](https://jaydensippy.itch.io/farmner) for this game and at the portmaster community for testing.  Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### Flare Engine
 Instructions: The game files are already included and ready to go. More games can be downloaded from https://flarerpg.org/mods and placed in the ports/flare/mods folder.  Just start Flare from Ports in the Emulationstation menu. \
