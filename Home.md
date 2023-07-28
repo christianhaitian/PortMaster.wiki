@@ -224,15 +224,15 @@ Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout1-ce) and 
 Instructions: You need to copy critter.dat, master.dat, patch000.dat and data from the original game to ports/fallout2 folder.  Make sure these file names and the data folder name is in lower case! \
 Notes: Thanks to [Alex Batalov](https://github.com/alexbatalov/fallout2-ce) and other contributors for creating this community edition. Also thanks to Orson for the packaging for portmaster.
 
-### Final Quest: A Godot Research
-Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
-Notes: Thanks to [Adrián Touriño Franco](https://github.com/AdrianTF/godot-research-and-development) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
-
 ### Farmner
 Instructions: The game files are already included and ready to go. \
 Notes: 
 * Suggested for rg552 is to force a lower resolution and speed up the mouse in the gpkt file.
 * Thanks to [jaydensippy](https://jaydensippy.itch.io/farmner) for this game and at the portmaster community for testing.  Also thanks to Tekkenfede for the packaging for portmaster.
+
+### Final Quest: A Godot Research
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Adrián Touriño Franco](https://github.com/AdrianTF/godot-research-and-development) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
 ### Flare Engine
 Instructions: The game files are already included and ready to go. More games can be downloaded from https://flarerpg.org/mods and placed in the ports/flare/mods folder.  Just start Flare from Ports in the Emulationstation menu. \
