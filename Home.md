@@ -234,6 +234,10 @@ Notes:
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Adrián Touriño Franco](https://github.com/AdrianTF/godot-research-and-development) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
+### Fire and Fondness 2
+Instructions: Game files are already included and ready to go. \
+Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/fire-and-fondness-2/) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
 ### Flare Engine
 Instructions: The game files are already included and ready to go. More games can be downloaded from https://flarerpg.org/mods and placed in the ports/flare/mods folder.  Just start Flare from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Flare team](https://github.com/flareteam/flare-engine) for creating the game.  Also thanks to Cebion for the packaging for portmaster.
@@ -317,6 +321,10 @@ Notes: Thanks to [thrimbor](https://github.com/thrimbor/Hurrican) for the Hurric
 ### Hydra Castle Labyrinth 
 Instructions: Hydra Castle Labyrinth files are already included and ready to go.  Just start Hydra Castle Labyrinth from Ports in the emulationstation menu. \
 Notes: Thanks to [ptitSeb](https://github.com/ptitSeb/hydracastlelabyrinth) for the SDL port of this game that makes this possible on this platform.
+
+### Hyperfight
+Instructions: Game files are already included and ready to go. \
+Notes: Thanks to [joh-devl](https://github.com/joh-dev/HYPERFIGHT) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
 ### Iconoclasts 
 Instructions: You must have a copy of Iconoclasts for Linux.
