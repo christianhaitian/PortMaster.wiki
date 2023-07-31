@@ -851,6 +851,10 @@ Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFl
 Instructions: All files are included. Just start xkcd Hoverboard from Ports in the Emulationstation menu. \
 Notes: Thanks to [Dmitry Marakasov](https://github.com/AMDmi3/hoverboard-sdl) for making a native version of Randall Munroe's [game](https://xkcd.com/1608/). Also thanks to Bamboozler for the packaging for portmaster and the portmaster team for testing.
 
+### Yatka
+Instructions: All files included, ready to run. **To force an higher resolution add --scale2x or higher in the boot script** \
+Notes: Thanks to [szymor](https://github.com/szymor/yatka) for the source code.  Also thanks to Tekkenfede for the packaging for portmaster.
+
 ### ZGloom
 Instructions: Gloom, Gloom 3, Zombie Massacre and Gloom Deluxe 1 level demo files are already included. \
 Notes: Thanks to [Swizpig](https://github.com/Swizpig/ZGloom) for this opensource port.  Also thanks to Bamboozler for the porting work for portmaster.
