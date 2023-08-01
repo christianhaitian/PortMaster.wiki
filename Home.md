@@ -369,6 +369,10 @@ Instructions: Margot-Béatrice Adventure files are already included and ready to
 Notes: Thanks to [Luc-Frédéric Langis](https://github.com/Levrault/margot-beatrice-adventure) for creating this game and making it available for free. 
  Also thanks to Cebion for the packaging for portmaster.
 
+### Maximilien Adventure
+Instructions: Game files are already included and ready to go. \
+Notes: Thanks to [Luc-Frédéric Langis](https://github.com/Levrault/godot-maximilien-adventure) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
 ### Me and My Shadow
 Instructions: All files are included and game is ready to play. Addons should be available to download after you restart the game the first time. \
 Notes: Thanks to [Jz Pan](https://github.com/acmepjz/meandmyshadow) and other contributers to this game, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
