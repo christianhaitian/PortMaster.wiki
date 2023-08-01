@@ -138,6 +138,10 @@ Notes: Thanks to [Eric Fry](https://github.com/yuv422/cosmo-engine) and other co
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Daikatana
+Instructions: Copy all files on the retail game's data/ folder into the daikatana/gamedata folder. \
+Notes: Thanks for the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daikatana) for the guidance and trust.  Also thanks to JohnnyonFlame for the porting and packaging for PortMaster.
+
 ### Dave Gnukem
 Instructions: Dave Gnukem files are already included and ready to go. Just start Dave Gnukem from Ports in the emulationstation menu. \
 Notes: Thanks to [David Joffe](https://github.com/davidjoffe) developers and contributors for the open source game.  Also thanks to Bamboozler for the porting work for portmaster.
