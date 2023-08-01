@@ -360,6 +360,11 @@ Notes: Thanks to [Michael Speck](https://lgames.sourceforge.io/LBreakoutHD/) for
 Instructions: Maldita Castilla files are already included and ready to go.  Just start Maldita Castilla from ports in the emulationstation menu. \
 Notes: Thanks to [Locomalito](https://locomalito.com/maldita_castilla.php) for creating this game and make it available for free.
 
+### Margot-Béatrice Adventure
+Instructions: Margot-Béatrice Adventure files are already included and ready to go. \
+Notes: Thanks to [Luc-Frédéric Langis](https://github.com/Levrault/margot-beatrice-adventure) for creating this game and making it available for free. 
+ Also thanks to Cebion for the packaging for portmaster.
+
 ### Me and My Shadow
 Instructions: All files are included and game is ready to play. Addons should be available to download after you restart the game the first time. \
 Notes: Thanks to [Jz Pan](https://github.com/acmepjz/meandmyshadow) and other contributers to this game, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
