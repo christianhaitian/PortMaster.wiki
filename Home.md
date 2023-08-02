@@ -742,7 +742,7 @@ Instructions: You need to add your own full game pak files to the ports/JediOutc
 Notes: Thanks to [JACoders](https://github.com/JACoders/OpenJK) for the opensource engine.  Also thanks to [brooksytech](https://github.com/brooksytech/OpenJK-RG552) for the porting and packaging for portmaster.
 
 ### Stardew Valley
-Instructions: You must have a copy of the [compatibility version](https://www.stardewvalley.net/compatibility/) of Stardew Valley for Linux.  The windows version may work as well.  Steam or GOG versions should work.  Copy data into the ports/stardewvalley/gamedata folder \
+Instructions: You must have a copy of the [compatibility version](https://www.stardewvalley.net/compatibility/) of Stardew Valley.  Steam or GOG versions should work.  Copy data into the ports/stardewvalley/gamedata folder \
 Then just start StardewValley from Ports in the emulationstation menu. \
 Notes: Thanks to the [MonoGame](https://github.com/MonoGame/MonoGame) project for the framework that's used to make this possible. \
 Thanks to JohnnyonFlame for the port work that makes this possible. \
