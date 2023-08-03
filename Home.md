@@ -538,6 +538,10 @@ Notes: A big thanks to [Escada Games](https://github.com/Escada-Games/planet-wav
 Instructions: To run the game start PlaqueAttackRemake.sh from your ports folder. To Force a particular version rename the desired one in the installation folder as PlaqueAttackRemake.zip and delete the other one, then boot. \
 Notes: A big thanks to [Escada Games](https://github.com/Keyband/dentaldefense) for creating the game and sharing the source code. Also thanks to Tekkenfede for the packaging for portmaster.
 
+### Pocket Tactics
+Instructions: Pocket Tactics files are already included and ready to go. \
+Notes: Thanks to [Team Potato](https://gitlab.com/team-potato/pocket_tactics) for creating this game and making it available for free.  Also, thanks to Cebion for the porting work for portmaster.
+
 ### Powder
 Instructions: Powder files are already included and ready to go. Just start Powder from Ports in the Emulationstation menu. \
 Notes: Thanks to [Jeff Lait](https://www.zincland.com/powder/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
