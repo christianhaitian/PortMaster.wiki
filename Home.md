@@ -98,6 +98,22 @@ Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers en
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/Bugdom) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Cannonball (OutRun) 
+Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
+Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
+
+### Cave Story 
+Instructions: Cave Story files are already included and ready to go.  Just start Cave Story from Ports in the emulationstation menu. \
+Notes: Thanks to [Libretro](https://github.com/libretro/nxengine-libretro) for porting this as a retroarch core.
+
+### Cave Story (evo) 
+Instructions: Install through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster) and start Cave Story-Evo from Ports in the emulationstation menu. \
+Notes: Thanks to the [NXEngine](https://github.com/nxengine/nxengine-evo) team for the NXEngine Evo engine that makes this possible.
+
+### Celeste Classic
+Instructions: All game files are included and the game is ready to play. \
+Notes: Thanks to Maddy Thorson & Noel Berry for the original game, lemon32767 for the port.  Also thanks to Bamboozler for packaging the game for PortMaster.
+
 ### Chasm
 Instructions:
 
@@ -122,22 +138,6 @@ Thanks for the the [FNA Project](https://github.com/FNA-XNA/FNA) for the amazing
 Thanks to the [Bit Kid](https://bitkidgames.com/) folks for the amazing game and patience. \
 Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
-
-### Cannonball (OutRun) 
-Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
-Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
-
-### Cave Story 
-Instructions: Cave Story files are already included and ready to go.  Just start Cave Story from Ports in the emulationstation menu. \
-Notes: Thanks to [Libretro](https://github.com/libretro/nxengine-libretro) for porting this as a retroarch core.
-
-### Cave Story (evo) 
-Instructions: Install through [PortMaster](https://github.com/christianhaitian/arkos/wiki/PortMaster) and start Cave Story-Evo from Ports in the emulationstation menu. \
-Notes: Thanks to the [NXEngine](https://github.com/nxengine/nxengine-evo) team for the NXEngine Evo engine that makes this possible.
-
-### Celeste Classic
-Instructions: All game files are included and the game is ready to play. \
-Notes: Thanks to Maddy Thorson & Noel Berry for the original game, lemon32767 for the port.  Also thanks to Bamboozler for packaging the game for PortMaster.
 
 ### C-Dogs 
 Instructions: C-Dogs files are already included and ready to go.  Just start C-Dogs from Ports in the emulationstation menu. \
