@@ -98,6 +98,31 @@ Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers en
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/Bugdom) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Chasm
+Instructions:
+
+- Download the Linux build of Chasm from your favorite platform, such as GOG, Steam or Humble:
+- [Steam](https://store.steampowered.com/app/312200/Chasm/) (windows, etc): 
+   - Copy the following URL on your browser: `steam://open/console`
+   - Run the following command on the console: `download_depot 312200 312202`
+   - Find the assets on the path reported by the console when the download is finished.
+- [GOG](https://www.gog.com/game/chasm):
+   - Download the Linux build of the game on the website.
+   - Rename the `.sh` file (e.g. `chasm_1_084_61001.sh`) to `.gzip` (e.g. `chasm_1_084_61001.gzip`)
+   - Extract the file with your favorite utility (such as 7zip, unzip, etc.).
+   - Find the assets on `chasm_1_084_61001\data\noarch\game\`
+- [Humble](https://www.humblebundle.com/store/chasm):
+   - Pending (I don't have a humble copy 🤷)
+- Copy all of the Linux build files, such as `Chasm.exe` and all of the accompanying files to `chasm/gamedata`
+- Enjoy.
+
+Notes:
+
+Thanks for the the [FNA Project](https://github.com/FNA-XNA/FNA) for the amazing cross-platform, portable implementation of XNA. \
+Thanks to the [Bit Kid](https://bitkidgames.com/) folks for the amazing game and patience. \
+Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
 ### Cannonball (OutRun) 
 Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
 Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
