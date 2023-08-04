@@ -215,6 +215,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 Instructions: Dungeon Rush files are already included and ready to go.  Just start DungeonRush from Ports in the emulationstation menu. \
 Notes: Thanks to [Yujia Qiao/rapiz1](https://github.com/Rapiz1/DungeonRush) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
 
+### Echo Chamber
+Instructions: Echo Chamber files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Jon Topielski](https://jontopielski.itch.io/echo-chamber) creating this game and making it available for free and allowing us to include it in PortMaster. Also thanks to Cebion for the packaging for portmaster.
+
 ### Eity
 Instructions: Eity files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Eemeli Mark](https://github.com/TheJeme/Eity) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
@@ -880,6 +884,10 @@ Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and o
 ### Wetspot 2
 Instructions: Wetspot 2 files are already included and ready to go. Just start Wetspot 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/wetspot2) and [Angelo Mottola](https://geocities.restorativland.org/SiliconValley/Lakes/7303/) for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Wizardchase
+Instructions: Wizardchase files are already included and ready to go. \
+Notes: Thanks to [John Clarkr](https://github.com/clarkjohn/wizard-chase) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Wizznic!
 Instructions: all files are already included and ready to go. Just start Wizznic! from Ports in the emulationstation menu. \
