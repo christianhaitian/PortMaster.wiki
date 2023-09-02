@@ -318,6 +318,10 @@ Notes: Thanks to [Mark Harman](https://gigalomania.sourceforge.net/) and other c
 Instructions: Add your music (supports ogg, mp3, flac, and others) to ports/gmu-music-player/music/ \
 Notes: Thanks to [jhe2](https://github.com/jhe2/gmu) for the development of this player initially designed for the GP2X, GCW0, Pandora, and other devices!  Thanks to [kane159](https://github.com/kane159/gmu-rk3326) on github for initial work on porting Gmu to the rg351v.  Also thanks to Slayer366 for the packaging for portmaster.
 
+### GNU Robbo
+Instructions: All files are included and game is ready to play \
+Notes: Thanks to [Marcin Klimczewski](https://github.com/bomblik/GNU_Robbo_PSVITA_PSP) for updating the original port and adding new features. Also thanks to Bamboozler for packaging to Portmaster.
+
 ### Half-Life
 Instructions: To play Half-Life you need to copy over the contents of the valve directory from your steam install of [Half-Life](https://store.steampowered.com/app/70/HalfLife/) into ports/Half-Life/valve, on first run it will override the required files to run.
 
