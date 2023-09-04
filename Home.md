@@ -331,6 +331,10 @@ To play Half-Life: Opposing Forces you need to have Half-Life installed, then co
 
 Notes: Thanks to the [Flying With Gauss](https://github.com/FWGS/xash3d-fwgs) team and contributors for the Xash3D Engine fork of Unkle Mike's original work that makes this possible.  Also thanks to [kloptops](https://github.com/kloptops/Portmaster-HalfLife) for the porting work for portmaster.
 
+### Heart of The Alien Redux
+Instructions: Heart Of The Alien (U).iso and Heart Of The Alien (U) xx.ogg or Heart Of The Alien (U) xx.mp3 02-42 need to be placed in the data folder. \
+Notes: Thanks to [M-HT](https://github.com/M-HT/hota) for this native port and thanks to Bamboozler for packing for Portmaster.
+
 ### Journey to the Center of Hawkthorne
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
