@@ -331,17 +331,13 @@ To play Half-Life: Opposing Forces you need to have Half-Life installed, then co
 
 Notes: Thanks to the [Flying With Gauss](https://github.com/FWGS/xash3d-fwgs) team and contributors for the Xash3D Engine fork of Unkle Mike's original work that makes this possible.  Also thanks to [kloptops](https://github.com/kloptops/Portmaster-HalfLife) for the porting work for portmaster.
 
-### Heart of The Alien Redux
-Instructions: Heart Of The Alien (U).iso and Heart Of The Alien (U) xx.ogg or Heart Of The Alien (U) xx.mp3 02-42 need to be placed in the data folder. \
-Notes: Thanks to [M-HT](https://github.com/M-HT/hota) for this native port and thanks to Bamboozler for packing for Portmaster.
-
-### Journey to the Center of Hawkthorne
-Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
-Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
-
 ### Heart of Darkness 
 Instructions: Just add your own Heart of Darkness game files to the ports/hode/gamedata folder.  Then Just start Heart of Darkness from Ports in the emulationstation menu. \
 Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/hode-vs-oga) for the porting work for portmaster.
+
+### Heart of The Alien Redux
+Instructions: Heart Of The Alien (U).iso and Heart Of The Alien (U) xx.ogg or Heart Of The Alien (U) xx.mp3 02-42 need to be placed in the data folder. \
+Notes: Thanks to [M-HT](https://github.com/M-HT/hota) for this native port and thanks to Bamboozler for packing for Portmaster.
 
 ### Hex-A-Hop
 Instructions: Hex-a-Hop files are already included and ready to go. Just start Hex-a-Hop from Ports in the emulationstation menu. \
@@ -392,6 +388,10 @@ Notes: Thanks to the [Anonymous developers](https://iichantra.ru/) and other con
 ### Invaders 
 Instructions: You need to provide 4 roms (invaders.e, invaders.f, invaders.g, invaders.h) from a MAME 0.78 invaders.zip romset to the invaders/inv1 folder.  The MAME2003 version should work as well. Then start Invaders from Ports in the emulationstation menu. \
 Notes: Thanks to [loadzero](https://github.com/loadzero/si78c) for the memory accurate reimplementation of this game.  Also thanks to [romadu](https://github.com/romadu/si78c) for the porting work for portmaster and packaging for portmaster.
+
+### Journey to the Center of Hawkthorne
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Laser Kombat
 Instructions: All files are included and game is ready to play. \
