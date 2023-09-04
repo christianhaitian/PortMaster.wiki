@@ -541,7 +541,7 @@ Notes: Thanks to [Sergio Padrino](https://github.com/sergiou87/open-supaplex) fo
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Wei Mingzhi](https://github.com/weimzh/syobon) for this updated remake, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
 
-### OpenTTD 
+### OpenTTD (**Currently unavailable due to needing some technical issues resolved**)
 Instructions: OpenTTD files are already included and ready to go.  Just start Openttd from Ports in the emulationstation menu. \
 Notes: Thanks to [OpenTTD team](https://github.com/OpenTTD/OpenTTD) for creating this opensource port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
