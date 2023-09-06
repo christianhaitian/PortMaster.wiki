@@ -167,9 +167,13 @@ Notes: Thanks to [Eric Fry](https://github.com/yuv422/cosmo-engine) and other co
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Curse of Issyos
+Instructions: To successfully boot the game copy the data.win file into the gamedata folder, then boot the game from Coi.sh. \
+Notes: Thanks to [locomalito](http://locomalito.com/curse_of_issyos.php) for this game.  Also thanks to Tekkenfede for the porting and packaging for PortMaster.
+
 ### Daikatana
 Instructions: Copy all files on the retail game's data/ folder into the daikatana/gamedata folder. \
-Notes: Thanks for the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daikatana) for the guidance and trust.  Also thanks to JohnnyonFlame for the porting and packaging for PortMaster.
+Notes: Thanks to the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daikatana) for the guidance and trust.  Also thanks to JohnnyonFlame for the porting and packaging for PortMaster.
 
 ### Dave Gnukem
 Instructions: Dave Gnukem files are already included and ready to go. Just start Dave Gnukem from Ports in the emulationstation menu. \
@@ -881,6 +885,10 @@ Notes: Thanks to [Eemeli Mark](https://github.com/TheJeme/upo) for creating this
 Instructions: Ur-Quan Masters files are already included and ready to go.  Just start UQM from Ports in the emulationstation menu. \
 Notes: Thanks to [avolkov, luminescent, mcmartin and meep-eep](https://sourceforge.net/p/sc2/uqm/ci/main/tree/) for the creation and continued updates of this engine.
 
+### VA-11 Hall-A:Cyberpunk_Bartender_Action
+Instructions: To boot copy the data.win/game.unx files and all the folder inside the gamedata folder and then boot the game from Valhalla.sh. \
+Notes: Thanks to [sukebangames](https://sukebangames.itch.io/valhalla-bar) for this game.  Also thanks to Tekkenfede for the porting and packaging for PortMaster.
+
 ### VanillaRA (Command and Conquor Red Alert)
 Instructions: Demo files are already included.  If you want to play the full version, you will need to place at least MAIN.MIX & READALERT.MIX into ports/vanillara/data/vanillara.  You can get the game files from [here](https://github.com/TheAssemblyArmada/Vanilla-Conquer#vanillatd-and-vanillara).  For multiple cd's for the campaigns & expansions it is a little more complex.  Follow the installation instructions from [here](https://github.com/TheAssemblyArmada/Vanilla-Conquer/wiki/Installing-VanillaRA).  If you want to use the expansions you will need the files from the patch 3.03, [available here](https://www.moddb.com/games/cc-red-alert/downloads/red-alert-303-beta-english-patch). \
 Notes: Thanks to [TheAssemblyArmada](https://github.com/TheAssemblyArmada/Vanilla-Conquer) and other contributors for the build.  Also thanks to kloptops and Snoopy from the AmberElec Discord for the porting work.
@@ -928,6 +936,10 @@ Notes: Thanks to [Dmitry Marakasov](https://github.com/AMDmi3/hoverboard-sdl) fo
 ### Yatka
 Instructions: All files included, ready to run. **To force an higher resolution add --scale2x or higher in the boot script** \
 Notes: Thanks to [szymor](https://github.com/szymor/yatka) for the source code.  Also thanks to Tekkenfede for the packaging for portmaster.
+
+### ZeroRanger
+Instructions: To start the game copy the data.win/game.unx and all the ogg files inside the gamedata folder, then boot the game from the ports menu on your device. \
+Notes: Thanks to [system-erasure](https://system-erasure.itch.io/zeroranger) for this game.  Also thanks to Tekkenfede for the porting and packaging for PortMaster.
 
 ### ZGloom
 Instructions: Gloom, Gloom 3, Zombie Massacre and Gloom Deluxe 1 level demo files are already included. \
