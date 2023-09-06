@@ -167,10 +167,6 @@ Notes: Thanks to [Eric Fry](https://github.com/yuv422/cosmo-engine) and other co
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
-### Curse of Issyos
-Instructions: To successfully boot the game copy the data.win file into the gamedata folder, then boot the game from Coi.sh. \
-Notes: Thanks to [locomalito](http://locomalito.com/curse_of_issyos.php) for this game.  Also thanks to Tekkenfede for the porting and packaging for PortMaster.
-
 ### Daikatana
 Instructions: Copy all files on the retail game's data/ folder into the daikatana/gamedata folder. \
 Notes: Thanks to the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daikatana) for the guidance and trust.  Also thanks to JohnnyonFlame for the porting and packaging for PortMaster.
@@ -834,6 +830,10 @@ Notes: Thanks to the [SuperTuxKart](https://github.com/supertuxkart/stk-code) te
 ### Tamatool (Tamagotchi P1 Explorer)
 Instructions: You will need a compatible Tamagotchi P1 ROM called rom.bin in its folder. The expected ROM format is 16 bits in big-endian per instruction (the actual E0C6S46 instructions are 12-bit long). \
 Notes: Thanks to [Tamatool](https://github.com/jcrona/tamatool) for this Tamagotchi P1 explorer.  Also thanks to Bamboozler for the porting work for portmaster.
+
+### The Curse of Issyos
+Instructions: To successfully boot the game copy the data.win file into the gamedata folder, then boot the game from Coi.sh. \
+Notes: Thanks to [locomalito](http://locomalito.com/curse_of_issyos.php) for this game.  Also thanks to Tekkenfede for the porting and packaging for PortMaster.
 
 ### Thermomorph
 Instructions: Thermomorph files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
