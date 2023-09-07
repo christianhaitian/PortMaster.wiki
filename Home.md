@@ -151,6 +151,10 @@ Notes: Thanks to [cxong](https://github.com/cxong/cdogs-sdl) for this SDL build 
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Joel Garcia](https://github.com/joelchrono12/cliff-hanger) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
+### Clockwind
+Instructions: Game files are already included and ready to go. \
+Notes: Thanks to [alesan99](https://alesan99.itch.io/clockwind) for creating this game and making it available for free.
+
 ### Commander Genius (Commander Keen) 
 Instructions: Load your keen folders into the /roms/ports/cgenius/games folder.  As an example, the shareware version of Commander Keen 1 is included and is named Keen.  Then just start Commander Genius from Ports in the emulationstation menu. \
 Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) and others related for the development of this port that makes this possible.
