@@ -203,10 +203,6 @@ Notes: Thanks to the [diasurgical](https://github.com/diasurgical/devilutionX) t
 Instructions: Dinothawr files are already included and ready to go.  Just start Dinothawr from Ports in the emulationstation menu. \
 Notes: Thanks to [Themaister](https://github.com/Themaister/Dinothawr) for creating this game and thanks to [Libretro](https://github.com/libretro/Dinothawr) for adding this as a retroarch core.
 
-### Doom 3 (RG552 Only) 
-Instructions: You need to add your own full game pak files to the ports/doom3/base folder. Then you should be able to launch Doom3 from Ports in the emulationStation menu.
-Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
-
 ### Diver Down
 Instructions: DiverDown files are already included and ready to go. Just start DiverDown from Ports in the Emulationstation menu. \
 Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/diver-down) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
@@ -214,6 +210,18 @@ Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/dive
 ### Dome Romantik
 Instructions: Dome Romantik files are already included and ready to go. To Force a particular version rename the desired one in the installation folder as domeromantik-linux.zip (same for the gptk file) and delete the others ones, then boot. \
 Notes: A heartfelt thank you goes out to [René from Bippinbits](https://bippinbits.itch.io/dome-romantik) for granting authorization for this port and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
+
+### Donut Dodo
+Instructions: You can purchase Donut Dodo at: https://zapposh.itch.io/donut-dodo-retropie-edition. Download and extract it, and place the DonutDodo.pck file in the gamedata directory. This has been tested with DonutDodo_1_39.zip. \
+Notes: Thanks to [Pixel Games](https://zapposh.itch.io/donut-dodo-retropie-edition) for creating this game.  Also thanks to tabreturn for the porting work for portmaster.
+
+### Doom 3 (RG552 Only) 
+Instructions: You need to add your own full game pak files to the ports/doom3/base folder. Then you should be able to launch Doom3 from Ports in the emulationStation menu.
+Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
+
+### Droid7
+Instructions: You can purchase DROID7 at: https://juancolacelli.itch.io/droid7. Download and extract it, and place the DROID7.pck file in the gamedata directory. This has been tested with Linux 64-bit, Dec 30 2022 release. \
+Notes: Thanks to [Juan Colacelli](https://juancolacelli.itch.io/droid7) for creating this game.  Also thanks to tabreturn for the porting work for portmaster.
 
 ### Duke Nukem 3D 
 Instructions: You'll need to add your own full version DUKE3D.GRP and DUKE.RTS Duke Nukem 3D Atomic files to the ports/rednukem/gamedata folder.  Then just start Duke Nukem 3D from Ports in the Emulationstation. \
@@ -469,6 +477,10 @@ Notes: Thanks to [Javanaise](https://github.com/Javanaise/mrboom-libretro) for c
 Instructions: Multris files are already included and ready to go. Just start Multris from Ports in the emulationstation menu. \
 Notes: Thanks to [Russell Reich](https://github.com/RustyReich/Multris) for developing this open source game.  Also thanks to Bamboozler for the porting work for portmaster.
 
+### Murtop
+Instructions: You can purchase Murtop at: https://hiulit.itch.io/murtop. Download and extract it, and place the Murtop.pck file in the gamedata directory. This has been tested with Murtop ARM 64, version 1.2.0. \
+Notes: Thanks to [hiulit](https://hiulit.itch.io/murtop) for creating this game.  Also thanks to tabreturn for the porting work for portmaster.
+
 ### Neverball and Neverputt
 Instructions: Neverball and Neverputt files are already included and ready to go.  Just start Neverball or Neverputt from Ports in the emulationstation menu. \
 Notes: Thanks to [Neverball](https://github.com/Neverball/neverball) for creating both of these open source games.  Thanks to Bamboozler for the packaging work for portmaster.
@@ -570,6 +582,10 @@ Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the runtime 
 Thanks to JohnnyonFlame for the port work that makes this possible. \
 You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Paused
+Instructions: Games files are already included and ready to go. \
+Notes: Thanks to [Hamdy of CYFO](https://cyfo.itch.io/paused) for for permission to bundle the game files. Also thanks to tabreturn for the packaging for portmaster.
 
 ### Pekka Kana 2
 Instructions: Pekka Kana 2 files are already included and ready to go. Just start Pekka Kana 2 from Ports in the Emulationstation menu. \
@@ -782,6 +798,10 @@ Notes: Thanks to [Sonic Team Junior](https://github.com/STJr/SRB2) for creating 
 Instructions: Sonic Robo Blast 2 files are already included and ready to go.  Just start Sonic Robo Blast 2 Kart from Ports in the emulationstation menu.  To use mods and addons for SRB2, just add the relevant files to ports/srb2kart/.srb2kart and load them using Add Ons menu item while in the game.\
 Notes: Thanks to [Sonic Team Junior](https://github.com/STJr/Kart-Public) for creating this opensource fan game.  Also thanks to romadu for the packaging for portmaster.
 
+### StarBoy
+Instructions: You can purchase StarBoy at: https://mrkdji.itch.io/starboy. Download and extract it, and place the starboy_linux.pck file in the gamedata directory. This has been tested with starboy_linux.zip, version 1.0.3. \
+Notes: Thanks to [mrkdji](https://mrkdji.itch.io/starboy) for creating this game.  Also thanks to tabreturn for the packaging for portmaster.
+
 ### Starcatcher
 Instructions: Starcatcher files are already included and ready to go. Just start Starcatcher from Ports in the Emulationstation menu. \
 Notes: Thanks to the team of [Escada Games](https://github.com/Escada-Games/starcatcher) for creating this game and making available for free and [efornara](https://github.com/efornara/frt) for creating the FRT platform.  Also thanks to Cebion for the packaging for portmaster.
@@ -842,6 +862,10 @@ Notes: Thanks to [locomalito](http://locomalito.com/curse_of_issyos.php) for thi
 ### Thermomorph
 Instructions: Thermomorph files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Varun Ramesh](https://github.com/rameshvarun/thermomorph) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Thwack
+Instructions: The full game is available for purchase at https://jontopielski.itch.io/thwack. To run the full game, down ThwackLinux.zip, extract it, and copy the Thwack.pck file into the gamedata directory. This supports the ThwackLinux.zip, Apr 28 2023 release. \
+Notes: Thanks to [Jon Topielski and team](https://cyfo.itch.io/paused) for creating this games. Also thanks to tabreturn for the packaging for portmaster.
 
 ### Tile World
 Instructions: Tile World files are already included and ready to go.  To play the original Chip's Challenge levels, copy your chips.dat file into ports/tileworld/data folder and make sure it's lowercase.  Just start Tile World from Ports in the emulationstation menu \
