@@ -595,9 +595,9 @@ Notes: Thanks to [Hamdy of CYFO](https://cyfo.itch.io/paused) for for permission
 Instructions: Pekka Kana 2 files are already included and ready to go. Just start Pekka Kana 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [Janne Kivilahti, Samuli Tuomola, Danilo Lemos](https://github.com/danilolc/pk2) for creating this game, porting it to SDL and finally to SDL2 and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
-### Pigeon Ascent
-Instructions: All game files are included. Run PigeonAscent.sh and play. \
-Notes: A big thanks to [Escada Games](https://github.com/Escada-Games/pigeonAscent%7D) for creating the game and sharing the source code. Also thanks to Tekkenfede for the packaging for portmaster.
+### Pinball Disc Room
+Instructions: All game files are included. \
+Notes: A big thanks to [dulsi](https://github.com/dulsi/PinballDiscRoom) for creating the game and sharing the source code. Also thanks to Cebion for the packaging for portmaster.
 
 ### Planet Waves
 Instructions: All files included. Run PlanetWaves.sh and Play. \
