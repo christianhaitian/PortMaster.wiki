@@ -159,6 +159,11 @@ Notes: Thanks to [Joel Garcia](https://github.com/joelchrono12/cliff-hanger) for
 Instructions: Game files are already included and ready to go. \
 Notes: Thanks to [alesan99](https://alesan99.itch.io/clockwind) for creating this game and making it available for free.
 
+### ColorLines
+
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Egor Kuleshov](https://github.com/Limows/SDL-ColorLines) for this port of a classic game and thanks to Bamboozler for packaging to Portmaster.
+
 ### Commander Genius (Commander Keen) 
 Instructions: Load your keen folders into the /roms/ports/cgenius/games folder.  As an example, the shareware version of Commander Keen 1 is included and is named Keen.  Then just start Commander Genius from Ports in the emulationstation menu. \
 Notes: Thanks to [Gerhard Stein](https://github.com/gerstrong/Commander-Genius) and others related for the development of this port that makes this possible.
