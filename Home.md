@@ -106,6 +106,15 @@ Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers en
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/Bugdom) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Burst
+Instructions: Your aura switches between red and blue every few seconds, hit balls the same color as your aura to gain points. The more balls there are on the screen, the more points you get. Game files are already included and ready to go.
+
+DPAD = Movement \
+A / B = Dash \
+R1 = Restart \
+START = Pause \
+Notes: Thanks to [Edgar Mendoza](https://edgarmendoza.itch.io/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
+
 ### Cannonball (OutRun) 
 Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
 Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
@@ -360,6 +369,15 @@ Notes: Thanks to [usineur](https://github.com/usineur/hode) for the hode engine 
 Instructions: Heart Of The Alien (U).iso and Heart Of The Alien (U) xx.ogg or Heart Of The Alien (U) xx.mp3 02-42 need to be placed in the data folder. \
 Notes: Thanks to [M-HT](https://github.com/M-HT/hota) for this native port and thanks to Bamboozler for packing for Portmaster.
 
+### HELP! NO BRAKE
+Instructions: Hey umm, your car won't brake anymore. So better clear all the levels to get it fixed I guess. Game files are already included and ready to go.
+
+LEFT/RIGHT = Steer \
+B / A = Boost \
+START = Pause \
+R1 = Quick restart \
+Notes: Thanks to [Edgar Mendoza](https://edgarmendoza.itch.io/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
+
 ### Hex-A-Hop
 Instructions: Hex-a-Hop files are already included and ready to go. Just start Hex-a-Hop from Ports in the emulationstation menu. \
 Notes: Thanks to [amuzen/pabs3](https://hexahop.sourceforge.net/) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
@@ -387,6 +405,14 @@ Notes: Thanks to [ptitSeb](https://github.com/ptitSeb/hydracastlelabyrinth) for 
 ### Hyperfight
 Instructions: Game files are already included and ready to go. \
 Notes: Thanks to [joh-devl](https://github.com/joh-dev/HYPERFIGHT) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
+### HYPER jump
+Pick up the yellow orbs, dodge everything else. Game files are already included and ready to go.
+
+DPAD = Movement \
+A / B = Jump \
+START = Pause \
+Notes: Thanks to [Edgar Mendoza](https://edgarmendoza.itch.io/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
 
 ### Iconoclasts 
 Instructions: You must have a copy of Iconoclasts for Linux.
