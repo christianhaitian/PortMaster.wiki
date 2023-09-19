@@ -352,6 +352,17 @@ Notes: Thanks to [jhe2](https://github.com/jhe2/gmu) for the development of this
 Instructions: All files are included and game is ready to play \
 Notes: Thanks to [Marcin Klimczewski](https://github.com/bomblik/GNU_Robbo_PSVITA_PSP) for updating the original port and adding new features. Also thanks to Bamboozler for packaging to Portmaster.
 
+### Gumgem
+Instructions: You can purchase Gumgem at: https://dazel.itch.io/gumgem. Download the GameShell version and extract it, and place the Gumgem.pck file in the gamedata directory. This has been tested with the Gumgem 2.2 - GameShell version.
+
+DPAD = Movement
+A = Dash
+B = Jump
+X = Interact
+
+Notes: Thanks to [Dzel](https://dazel.itch.io/gumgem/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
+
+
 ### Half-Life
 Instructions: To play Half-Life you need to copy over the contents of the valve directory from your steam install of [Half-Life](https://store.steampowered.com/app/70/HalfLife/) into ports/Half-Life/valve, on first run it will override the required files to run.
 
