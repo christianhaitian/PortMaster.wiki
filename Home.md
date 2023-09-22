@@ -62,6 +62,10 @@ Notes: Thanks to Hamdy Elzanqali for creating this games and [CYFO games](https:
 Instructions: Beat2x files are already included and ready to go. Just start Beat2x from Ports in the emulationstation menu. \
 Notes: Thanks to miq01 and Zenzuke for this game, Bamboozler for packaging to Portmaster and the Portmaster testers for testing.
 
+### Beat of The Pixel Heat
+Instructions: Ready To run, Just launch PixelHeat.sh \
+Notes: Thanks to [LucasMegaSriker](https://lucasmegastriker.itch.io/beat-of-the-pixelheat) for creating this game.  Also, thanks to Tekkenfede for the porting work and packaging for portmaster.
+
 ### Bermuda Syndrome 
 Instructions: You will need the original files of the PC release or PC demo copied to the ports/bermuda/DATA folder.  Then just start Bermuda Syndrome.sh from Ports in the Emulationstation. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/bermuda) for the Bermuda Syndrome engine reimplementation that makes this possible.  Also thanks to [jetup](https://github.com/Jetup13/bermuda-oga) for the porting work for portmaster.
@@ -155,6 +159,10 @@ Thanks for the the [FNA Project](https://github.com/FNA-XNA/FNA) for the amazing
 Thanks to the [Bit Kid](https://bitkidgames.com/) folks for the amazing game and patience. \
 Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Chip N Dale Remastered
+Instructions: Ready To run, Just launch CHIPNDALE.sh \
+Notes: Thanks to [Unknown Author(s)](https://forum.gamemaker.io/index.php?threads/chip-dale-remastered-open-source.1652/) for creating this port and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### C-Dogs 
 Instructions: C-Dogs files are already included and ready to go.  Just start C-Dogs from Ports in the emulationstation menu. \
@@ -475,6 +483,10 @@ Notes: Thanks to [Luc-Frédéric Langis](https://github.com/Levrault/godot-maxim
 ### Me and My Shadow
 Instructions: All files are included and game is ready to play. Addons should be available to download after you restart the game the first time. \
 Notes: Thanks to [Jz Pan](https://github.com/acmepjz/meandmyshadow) and other contributers to this game, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
+
+### Megaman Rock N Roll
+Instructions: Ready To run, Just launch Megaman.sh \
+Notes: Thanks to [Dennis Engelhard](https://dennisengelhard.com/rock-n-roll/) for creating this game and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### Meritous
 Instructions: Meritous files are already included and ready to go. Just start Meritous from Ports in the emulationstation menu. \
