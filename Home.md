@@ -160,7 +160,7 @@ Thanks to the [Bit Kid](https://bitkidgames.com/) folks for the amazing game and
 Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
-### Chip N Dale Remastered
+### Chip N Dale Rescue Rangers Remastered
 Instructions: Ready To run, Just launch CHIPNDALE.sh \
 Notes: Thanks to [Unknown Author(s)](https://forum.gamemaker.io/index.php?threads/chip-dale-remastered-open-source.1652/) for creating this port and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
 
