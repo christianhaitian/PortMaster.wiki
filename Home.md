@@ -309,6 +309,10 @@ Notes:
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Adrián Touriño Franco](https://github.com/AdrianTF/godot-research-and-development) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
+### Fire Arrow Plus
+Instructions: Just copy data.win and ogg files inside gamedata. This version is NOT compatible with the one in the folder FAX,but the one you can find in the folder FA1. \
+Notes: Thanks to [Team Grybanser Fox](https://store.steampowered.com/app/509780/Fire_Arrow_Plus/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
+
 ### Fire and Fondness 2
 Instructions: Game files are already included and ready to go. \
 Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/fire-and-fondness-2/) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
@@ -412,6 +416,10 @@ Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/hijinx/) for
 ### Hocoslamfy
 Instructions: Hocoslamfy files are already included and ready to go. Just start Hocoslamfy from Ports in the emulationstation menu. \
 Notes: Thanks to [Nebuleon](https://github.com/Nebuleon/hocoslamfy) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Hunt For the Shadow Rider
+Instructions: Ready To Run. \
+Notes: Thanks to [Alex Huntley](https://github.com/alexhuntley/Hunt-for-the-Shadow-Rider) for this game.  Also thanks to Tekkenfede for the porting work for portmaster.
 
 ### Hurrican (Turrican) 
 Instructions: Just add the data and lang folders from [here](https://github.com/drfiemost/Hurrican/archive/refs/heads/master.zip) to the ports/hurrican folder or just launch Hurrican from the ports menu in Emulationstation and it will download the files and install them automatically.  Make sure to have wifi on for this to work! \
@@ -677,6 +685,10 @@ Notes: Thanks to [Jeff Lait](https://www.zincland.com/powder/) and other contrib
 Instructions: Includes the demo files. You can add your own full game Dos files to the ports/prehistorik2/gamedata folder.  Then just start Prehistorik 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
+### Pure Metal Feature 1
+Instructions: Just copy the game.win or data.win inside the gamedata folder. Windows store version works too. \
+Notes: Thanks to [Limpid Liaison](https://store.steampowered.com/app/757050/Pure_Metal_Feature_1/?l=italian) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
+
 ### Quake 1 
 Instructions: Add .pak files to /roms/ports/quake/quakepaks/id1 then start Quake from Ports in the emulationstation menu. \
 Notes: Thanks to [Libretro](https://github.com/libretro/tyrquake) for adding this as a retroarch core.
@@ -852,6 +864,10 @@ Instructions: Spelunky files are already included and ready to go.  Just start S
 Notes: Thanks to [ptitSeb](https://github.com/ptitSeb/box86) for box86. \
 Thanks to [yancharkin](https://github.com/yancharkin/SpelunkyClassicHD) for the updated source build.
 
+### Spooky Ghosts Dot Com
+Instructions: Copy the file SpookyGhostsDotCom inside the game folder, if you have the steam version rename the file SpookyGhostsDotCom-Steam \
+Notes: Thanks to [Zertuk](https://store.steampowered.com/app/820620/Spooky_Ghosts_Dot_Com/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
+
 ### SRB2 (Sonic Robo Blast 2) 
 Instructions: Sonic Robo Blast 2 files are already included and ready to go.  Just start SRB2 from Ports in the emulationstation menu.  To use mods and addons for SRB2, just add the relevant files to ports/SRB2/conf/.srb2/addons and load them using Add Ons menu item while in the game.  \
 Notes: Thanks to [Sonic Team Junior](https://github.com/STJr/SRB2) for creating this opensource fan game.  Also thanks to romadu for the packaging for portmaster.
@@ -892,6 +908,10 @@ Thanks to JohnnyonFlame for the port work that makes this possible. \
 You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Super Hydorah
+Instructions: Copy the data.win file and the texts and music folders inside gamedata. \
+Notes: Thanks to [Locomalito, Gryzor87, Abylight](https://store.steampowered.com/app/628800/Super_Hydorah/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
+
 ### Super Mario War 
 Instructions: Super Mario War files are already included and ready to go.  Just start Super Mario War from Ports in the emulationstation menu.
 
@@ -912,6 +932,10 @@ Notes: Thanks to the [SuperTux](https://github.com/SuperTux/supertux) team and c
 ### SuperTuxKart 
 Instructions: SuperTuxKart files are already included and ready to go.  Just start SuperTuxKart from Ports in the emulationstation menu. \
 Notes: Thanks to the [SuperTuxKart](https://github.com/supertuxkart/stk-code) team and contributors for creating and making this game what it is today.
+
+### Super XYX
+Instructions: Copy the data.win file and the texts and music folders inside gamedata. Then Boot the game \
+Notes: Thanks to [Team Grybanser Fox](https://store.steampowered.com/app/654500/Super_XYX/?l=italian) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
 
 ### Tamatool (Tamagotchi P1 Explorer)
 Instructions: You will need a compatible Tamagotchi P1 ROM called rom.bin in its folder. The expected ROM format is 16 bits in big-endian per instruction (the actual E0C6S46 instructions are 12-bit long). \
@@ -952,6 +976,10 @@ Notes: Thanks to [Team Potato](https://gitlab.com/team-potato/titan_tactics) for
 ### Tomb Raider 1 
 Instructions:  Just add your steam or gog Tomb Raider 1 files to the ports/tombraider1 folder.  Then you should be able to launch Tomb Raider 1 from Ports in the emulationStation menu. \
 Notes: Thanks to [XProger](https://github.com/XProger/OpenLara) for the OpenLara engine that makes this possible.
+
+### Ubermosh Collection
+Instructions: Inside the game folders you will find 8 folders each with the name of a Ubermosh game. Place the data.win you have inside in the correct gamedata "ie. Ubermosh black data.win in "BLACK/gamedata" \
+Notes: Thanks to [Walter Machado](https://store.steampowered.com/sub/95016/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
 
 ### Ultimate Tapan Kaikki
 Instructions: The game files are already included and ready to go. Just start Ultimate Tapan Kaikki from Ports in the Emulationstation menu. \
