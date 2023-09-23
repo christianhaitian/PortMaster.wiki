@@ -309,13 +309,13 @@ Notes:
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Adrián Touriño Franco](https://github.com/AdrianTF/godot-research-and-development) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
 
-### Fire Arrow Plus
-Instructions: Just copy data.win and ogg files inside gamedata. This version is NOT compatible with the one in the folder FAX,but the one you can find in the folder FA1. \
-Notes: Thanks to [Team Grybanser Fox](https://store.steampowered.com/app/509780/Fire_Arrow_Plus/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
-
 ### Fire and Fondness 2
 Instructions: Game files are already included and ready to go. \
 Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/fire-and-fondness-2/) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
+### Fire Arrow
+Instructions: Just copy data.win and ogg files inside gamedata. This version is NOT compatible with the one in the folder FAX,but the one you can find in the folder FA1. \
+Notes: Thanks to [Team Grybanser Fox](https://store.steampowered.com/app/509780/Fire_Arrow_Plus/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
 
 ### Flare Engine
 Instructions: The game files are already included and ready to go. More games can be downloaded from https://flarerpg.org/mods and placed in the ports/flare/mods folder.  Just start Flare from Ports in the Emulationstation menu. \
