@@ -269,6 +269,10 @@ Notes: Thanks to [Eemeli Mark](https://github.com/TheJeme/Eity) for creating thi
 Instructions: Enigma files are already included and ready to go. Just start Enigma from Ports in the emulationstation menu. \
 Notes: Thanks to [Enigma-Game](https://github.com/Enigma-Game/Enigma) developers and contributors for the open source puzzle game.  Also thanks to Bamboozler for the porting work for portmaster.
 
+### Escape
+Instructions: Game files are already included and ready to go. \
+Notes: Thanks to [tom7](http://escape.spacebar.org/) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
 ### Exhumed (aka PowerSlave) 
 Instructions: You'll need to add your own full version STUFF.DAT, DEMO.VCR and BOOK.MOV files to the ports/Exhumed folder.  Then just start Exhumed from Ports in the Emulationstation. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the PCExhumed engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
