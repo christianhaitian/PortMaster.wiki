@@ -246,7 +246,7 @@ Instructions: You need to add your own full game pak files to the ports/doom3/ba
 Notes: Thanks to [Gabriel Cuvillier](https://github.com/gabrielcuvillier/d3wasm) for the d3wasm engine. Also thanks to brooksytech for the porting and packaging for portmaster.
 
 ### Droid7
-Instructions: You can purchase DROID7 at: https://juancolacelli.itch.io/droid7. Download and extract it, and place the DROID7.pck file in the gamedata directory. This has been tested with Linux 64-bit, Dec 30 2022 release. \
+Instructions: You can purchase DROID7 at: https://juancolacelli.itch.io/droid7. Download and extract it, and place the DROID7.pck file in the gamedata directory. This has been tested with Windows 64-bit, Dec 30 2022 release. \
 Notes: Thanks to [Juan Colacelli](https://juancolacelli.itch.io/droid7) for creating this game.  Also thanks to tabreturn for the porting work for portmaster.
 
 ### Duke Nukem 3D 
