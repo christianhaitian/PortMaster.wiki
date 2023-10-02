@@ -467,6 +467,10 @@ Notes: Thanks to the [Anonymous developers](https://iichantra.ru/) and other con
 Instructions: You need to provide 4 roms (invaders.e, invaders.f, invaders.g, invaders.h) from a MAME 0.78 invaders.zip romset to the invaders/inv1 folder.  The MAME2003 version should work as well. Then start Invaders from Ports in the emulationstation menu. \
 Notes: Thanks to [loadzero](https://github.com/loadzero/si78c) for the memory accurate reimplementation of this game.  Also thanks to [romadu](https://github.com/romadu/si78c) for the porting work for portmaster and packaging for portmaster.
 
+### Jazz2 Resurrection
+Instructions: Let the intro play the first time you start the game, so it creates cache files. Copy the original game files (The Secret Files and/or The Christmas Chronicles) to ports/jazz2/Source. \
+Notes: Thanks to [deathkiller](https://github.com/deathkiller/jazz2-native) for creating this port.  Also thanks to orsonmmz for the porting and packaging work for portmaster.
+
 ### Journey to the Center of Hawkthorne
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
