@@ -483,6 +483,10 @@ Notes: Thanks to [Wouter Wijsman](https://github.com/sharkwouter/laserkombat) fo
 Instructions: All files are included and ready to play. \
 Notes: Thanks to [Michael Speck](https://lgames.sourceforge.io/LBreakoutHD/) for creating LBreakout2 and LBreakoutHD, Bamboozler for packaging the game for PortMaster and to the PortMaster team for testing.
 
+### Magic Vigilante
+Instructions: Download game from https://nizakashii.itch.io/magicvigilante, copy data.win to /ports/magicviglante/gamedata \
+Notes: Thanks to [nizakashii](https://nizakashii.itch.io/magicvigilante) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Maldita Castilla 
 Instructions: Maldita Castilla files are already included and ready to go.  Just start Maldita Castilla from ports in the emulationstation menu. \
 Notes: Thanks to [Locomalito](https://locomalito.com/maldita_castilla.php) for creating this game and make it available for free.
