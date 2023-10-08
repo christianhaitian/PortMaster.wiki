@@ -548,7 +548,7 @@ Notes:
 Notes: Thanks to the [moonlight-stream](https://github.com/moonlight-stream/moonlight-embedded) team for creating this solution that makes it possible.  Also thanks to [AreaScout](https://github.com/AreaScout/moonlight-embedded) for the necessary modifications that make this possible to run on portmaster.
 
 ### Miss Driller
-Instructions: Instructions: All files are included and game is ready to play. \
+Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Adas](http://www.geocities.co.jp/berkeley/2093/driller.html) for the original port, kfazz, birslip and edd for the updated graphics and Tekkenfede for the new titlescreen and title on the play screen.
 
 ### Mr. Boom 
