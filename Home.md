@@ -123,6 +123,10 @@ Notes: Thanks to [Edgar Mendoza](https://edgarmendoza.itch.io/) for creating thi
 Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
 Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
 
+### Carmageddon
+Instructions: You need to copy the original game files to ports/carmageddon folder (works with demo version too). \
+Notes: Thanks to [Dethrace Labs](https://github.com/dethrace-labs/dethrace) for this reverse engineering the Carmageddon 1997 game.  Also thanks to orsonmmz for the porting work for portmaster.
+
 ### Cave Story 
 Instructions: Cave Story files are already included and ready to go.  Just start Cave Story from Ports in the emulationstation menu. \
 Notes: Thanks to [Libretro](https://github.com/libretro/nxengine-libretro) for porting this as a retroarch core.
