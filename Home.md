@@ -785,6 +785,10 @@ Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of thi
 Instructions: Rocks 'N' Diamonds files are already included and ready to go.  Just start Rocks N Diamonds from Ports in the emulationstation menu. \
 Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.git/) for creating this game and making it available for free.
 
+### Roguelight
+Instructions:  Download game from https://managore.itch.io/roguelight, copy data.win and .mp3 files to /ports/roguelight/gamedata. \
+Notes: Thanks to [Daniel Linssen](https://managore.itch.io/roguelight) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### SDLPoP (Prince of Persia) 
 Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
 Notes: Thanks to [NagyD](https://github.com/NagyD/SDLPoP) for the open-source port of this game which makes this possible.
@@ -1000,6 +1004,10 @@ Notes: Thanks to [Team Potato](https://gitlab.com/team-potato/titan_tactics) for
 Instructions:  Just add your steam or gog Tomb Raider 1 files to the ports/tombraider1 folder.  Then you should be able to launch Tomb Raider 1 from Ports in the emulationStation menu. \
 Notes: Thanks to [XProger](https://github.com/XProger/OpenLara) for the OpenLara engine that makes this possible.
 
+### TurboTableTennis
+Instructions: All game files are included. \
+Notes: Thanks to [MenacingMecha](https://menacingmecha.itch.io/turbo-table-tennis) for creating this game and allowing distribution of it.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Ubermosh Collection
 Instructions: Inside the game folders you will find 8 folders each with the name of a Ubermosh game. Place the data.win you have inside in the correct gamedata "ie. Ubermosh black data.win in "BLACK/gamedata" \
 Notes: Thanks to [Walter Machado](https://store.steampowered.com/sub/95016/) for creating this game.  Also thanks to Tekkenfede for the porting work for portmaster.
@@ -1069,6 +1077,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 ### Worship Vector
 Instructions: Worship Vector files are already included and ready to go. Just start Worship Vector from Ports in the Emulationstation menu. \
 Notes: Thanks to [Quasist, JohnnyonFlame and Zear](https://github.com/JohnnyonFlame/Worship-Vector) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Xenon Valkyrie
+Instructions: Download the game from https://store.steampowered.com/app/573780/Xenon_Valkyrie/, copy data.win, all .ogg and .ini files to /ports/xenonvalkyrie/gamedata. \
+Notes: Thanks to [Diabolical Mind](https://store.steampowered.com/app/573780/Xenon_Valkyrie) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### xkcd Hoverboard
 Instructions: All files are included. Just start xkcd Hoverboard from Ports in the Emulationstation menu. \
