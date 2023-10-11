@@ -382,7 +382,6 @@ X = Interact
 
 Notes: Thanks to [Dzel](https://dazel.itch.io/gumgem/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
 
-
 ### Half-Life
 Instructions: To play Half-Life you need to copy over the contents of the valve directory from your steam install of [Half-Life](https://store.steampowered.com/app/70/HalfLife/) into ports/Half-Life/valve, on first run it will override the required files to run.
 
@@ -424,6 +423,10 @@ Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/hijinx/) for
 ### Hocoslamfy
 Instructions: Hocoslamfy files are already included and ready to go. Just start Hocoslamfy from Ports in the emulationstation menu. \
 Notes: Thanks to [Nebuleon](https://github.com/Nebuleon/hocoslamfy) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Humming Out
+Instructions: You can purchase Humming Out at: https://mfproject.itch.io/hummin-out . Download the Linux version and extract it, and place the HumminOut.x86_64.pck file in the gamedata directory. This has been tested with the HumminOut_Linux.zip, Dec 04 2022 release. \
+Notes: Thanks to [MFauzan80](https://mfproject.itch.io/hummin-out) for creating this game.  Also thanks to tabreturn for the packaging for portmaster.
 
 ### Hunt For the Shadow Rider
 Instructions: Ready To Run. \
