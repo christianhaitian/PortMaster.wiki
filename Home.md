@@ -590,6 +590,10 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 Instructions: Nanosaur 2 files are already included and ready to go. Just start Nanosaur from Ports in the emulationstation menu. Currently only runs on the JELOS devices with Mesa Panfrost OpenGL drivers. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/nanosaur) for porting the game engine to various platforms. Also thanks to brooksytech for the porting work for portmaster.
 
+### Neon City Riders (Only works on devices with at least 2GBs of RAM)
+Instructions:  Download the game from https://store.steampowered.com/app/1102650/Neon_City_Riders/ copy data.win and both .dat files to /ports/neoncityriders/gamedata. \
+Notes: Thanks to [Mecha Studios](https://store.steampowered.com/app/1102650/Neon_City_Riders/) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Nonny
 Instructions: Nonny files are already included and ready to go.  Just start Nonny from Ports in the emulationstation menu. \
 Notes: Thanks to [Greg Kikola](https://github.com/gkikola/nonny) for creating this game.  Thanks to Bamboozler for the packaging work for portmaster.
@@ -757,14 +761,6 @@ Instructions: You'll need to add your own pak0.pk3, sp_pak1.pk3, sp_pak2.pk3, sp
 Notes: Thanks to [Donny Springer, Zack Middleton, James Canete and other contributors](https://github.com/iortcw/iortcw) for this engine.  Also thanks to [JohnnyonFlame](https://github.com/JohnnyonFlame/handheld-iortcw) for the porting work for portmaster and romadu for the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
-### ROTA
-Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
-Notes: Thanks to [Harmony Honey](https://github.com/HarmonyHoney/ROTA) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
-
-### RVGL 
-Instructions: Necessary files will be downloaded and installed upon initial launch while connected to the internet.  Just start RVGL from Ports in the emulationstation menu. You can also manually download the needed files from [Re-Volt I/O](https://re-volt.io/downloads/misc)\
-Notes: Thanks to the [RV Team](https://rvgl.re-volt.io/) for this cross-platform rewrite / port of Re-Volt.  Also thanks to romadu for the packaging for portmaster.
-
 ### Rick Dangerous 
 Instructions: Rick Dangerous files are already included and ready to go.  Just start Rick Dangerous from Ports in the emulationstation menu. \
 Notes: Thanks to [r-type](https://github.com/r-type/xrick-libretro) for creating this libretro/retroarch core and thanks to [Libretro](https://github.com/libretro/xrick-libretro) for officially incorporating this as a retroarch core.
@@ -788,6 +784,18 @@ Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.
 ### Roguelight
 Instructions:  Download game from https://managore.itch.io/roguelight, copy data.win and .mp3 files to /ports/roguelight/gamedata. \
 Notes: Thanks to [Daniel Linssen](https://managore.itch.io/roguelight) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
+
+### ROTA
+Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
+Notes: Thanks to [Harmony Honey](https://github.com/HarmonyHoney/ROTA) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
+### Russian Subway Dogs
+Instructions: Download the game from https://store.steampowered.com/app/762610/Russian_Subway_Dogs/ copy data.win and all .ini files to /ports/russiansubwaydogs/gamedata \
+Notes: Thanks to [Spooky Squid Games Inc.](https://store.steampowered.com/developer/spookysquid?snr=1_5_9__2000)](https://store.steampowered.com/app/762610/Russian_Subway_Dogs/) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
+
+### RVGL 
+Instructions: Necessary files will be downloaded and installed upon initial launch while connected to the internet.  Just start RVGL from Ports in the emulationstation menu. You can also manually download the needed files from [Re-Volt I/O](https://re-volt.io/downloads/misc)\
+Notes: Thanks to the [RV Team](https://rvgl.re-volt.io/) for this cross-platform rewrite / port of Re-Volt.  Also thanks to romadu for the packaging for portmaster.
 
 ### SDLPoP (Prince of Persia) 
 Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
@@ -890,6 +898,10 @@ Notes: Thanks to [Muzychenko Andrey](https://github.com/k4zmu2a/SpaceCadetPinbal
 Instructions: Spelunky files are already included and ready to go.  Just start Spelunky from Ports in the emulationstation menu.
 Notes: Thanks to [ptitSeb](https://github.com/ptitSeb/box86) for box86. \
 Thanks to [yancharkin](https://github.com/yancharkin/SpelunkyClassicHD) for the updated source build.
+
+### Spinch
+Instructions: Download the game from https://store.steampowered.com/app/794240/Spinch/ (also available but not tested from gog and humble). Copy data.win, all .ogg and .ini files to /ports/spinch/gamedata \
+Notes: Thanks to [[Queen Bee Games](https://store.steampowered.com/search/?developer=Queen%20Bee%20Games&snr=1_5_9__2000) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Spooky Ghosts Dot Com
 Instructions: Copy the file SpookyGhostsDotCom inside the game folder, if you have the steam version rename the file SpookyGhostsDotCom-Steam \
