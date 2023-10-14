@@ -578,9 +578,15 @@ Notes: Thanks to [Neverball](https://github.com/Neverball/neverball) for creatin
 Instructions: nKaruga files are already included and ready to go.  Just start nKaruga from Ports in the emulationstation menu. \
 Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for portmaster.
 
+
+
 ### NAM 
 Instructions: You'll need to add your own full version NAM.GRP and NAM.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-redneck1/gamedata folder.  Then you should be able to start NAM from the emulationstation menu. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
+
+### Nanobounce
+Instructions: All files are included and game is ready to play. Start Nanobounce from the emulationstation menu.
+Notes: Thanks to [Carl Reinke](https://github.com/carlreinke) for this game, [Yuji Oshimoto](http://www.04.jp.org/) for pixel fonts, [Jakob Svanholm (Mosaik)](http://www.mosaik.se/) and [Seth Peelle (BeaT)](https://www.beatfox.com/) for music.
 
 ### Nanosaur (JelOS devices with OpenGL support Only)
 Instructions: Nanosaur files are already included and ready to go. Just start Nanosaur from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
