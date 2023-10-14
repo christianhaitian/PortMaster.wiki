@@ -106,6 +106,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood eng
 Instructions: Includes the demo files. You can add your own full game Amiga or Dos files to the ports/bluesbrothers/gamedata folder..  Then just start Blues Brothers from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
+### BrogueCE
+Instructions: Brogue files are already included and ready to go. \
+Notes: Thanks to [Tom Mewett](https://github.com/tmewett/BrogueCE) and other contributors for creating this fork of brogue and making available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Bugdom (RG552 JelOS Only!)
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/Bugdom) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
@@ -469,6 +473,10 @@ You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonfla
 ### iiChantra P.E.A.R
 Instructions: iiChantra files are already included and ready to go. Just start IIChantra P.E.A.R from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Anonymous developers](https://iichantra.ru/) and other contributors for creating this game and making available for free. Also thanks to Cebion and kloptops for the packaging for portmaster.
+
+### Infra Arcana
+Instructions: Infra Arcana files are already included and ready to go. \
+Notes: Thanks to [Martin Törnqvist](https://gitlab.com/martin-tornqvist) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
 ### Invaders 
 Instructions: You need to provide 4 roms (invaders.e, invaders.f, invaders.g, invaders.h) from a MAME 0.78 invaders.zip romset to the invaders/inv1 folder.  The MAME2003 version should work as well. Then start Invaders from Ports in the emulationstation menu. \
