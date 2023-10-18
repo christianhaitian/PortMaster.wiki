@@ -18,6 +18,10 @@ Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/profadeluxe) and
 Instructions: The game is public domain so the files are already included and ready to go.  Just start Abuse from Ports in the emulationstation menu. \
 Notes: Thanks to Jonathan Clark, Dave Taylor and the rest of the Crack Dot Com team for making this 2D game and releasing it as public domain.  Thanks to [Xenoveritas](https://github.com/Xenoveritas/abuse) for porting it so that it's easier to build.  Also thanks to [romadu](https://github.com/romadu/abuse) for the porting work for portmaster.
 
+### Alchemy Quest
+Instructions: All game files are included, just start the game from the emulationstation menu.  
+Notes: Thanks to [Dennis Payne](https://gitlab.com/dulsi/alchemyquest) and team for updating Open Alchemist to give us this version with updated graphics and enhancements.
+
 ### Aleph-One (Marathon/Marathon 2/Marathon Infinity) 
 Instructions: Data files are already included and ready to go.  Just start Marathon, Marathon 2 or Marathon Infinity from Ports in the emulationstation menu. \
 Notes: Thanks to the [Aleph-One-Marathon Team](https://github.com/Aleph-One-Marathon/alephone) for creating this opensource engine.  Also thanks to romadu for the porting work for portmaster.
