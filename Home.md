@@ -45,6 +45,10 @@ Instructions: You'll need to source your own am2r android apk and place it into 
 Notes: Thanks to JohnnyonFlame for the [droidports](https://github.com/JohnnyonFlame/droidports) loader that makes this possible. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Apoc Runner
+Instructions: Download game from https://omnitron-studios.itch.io/apoc-runner, place data.win in /ports/apocrunner/gamedata \
+Notes: Thanks to [omnitron-studios](https://omnitron-studios.itch.io/apoc-runner) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Anarch
 Instructions: Anarch files are already included and ready to go.  Just start Anarch from Ports in the emulationstation menu. \
 Notes: Thanks to [Miloslav Číž/drummyfish](https://drummyfish.itch.io/anarch) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
@@ -608,6 +612,10 @@ Notes: Thanks to Pangea Software for creating the game and publicly releasing th
 Instructions: Nanosaur 2 files are already included and ready to go. Just start Nanosaur from Ports in the emulationstation menu. Currently only runs on the JELOS devices with Mesa Panfrost OpenGL drivers. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/nanosaur) for porting the game engine to various platforms. Also thanks to brooksytech for the porting work for portmaster.
 
+### Neo-Gensokyo
+Instructions: All files are included. \
+Notes: Thanks to [firecat1311](https://firecat1311.itch.io/neo-gens0) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Neon City Riders (Only works on devices with at least 2GBs of RAM)
 Instructions:  Download the game from https://store.steampowered.com/app/1102650/Neon_City_Riders/ copy data.win and both .dat files to /ports/neoncityriders/gamedata. \
 Notes: Thanks to [Mecha Studios](https://store.steampowered.com/app/1102650/Neon_City_Riders/) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
@@ -964,6 +972,10 @@ Notes: Thanks to the [FNA-XNA](https://github.com/FNA-XNA/FNA) project for the r
 Thanks to JohnnyonFlame for the port work that makes this possible. \
 You can sponsor FNA-XNA's work [here](https://github.com/sponsors/flibitijibibo) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Sulka
+Instructions: All files are included. \
+Notes: Thanks to [Kultisti](https://kultisti.itch.io/sulka) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Super Hydorah
 Instructions: Copy the data.win file and the texts and music folders inside gamedata. \
