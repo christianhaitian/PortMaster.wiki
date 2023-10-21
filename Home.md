@@ -594,8 +594,6 @@ Notes: Thanks to [Neverball](https://github.com/Neverball/neverball) for creatin
 Instructions: nKaruga files are already included and ready to go.  Just start nKaruga from Ports in the emulationstation menu. \
 Notes: Thanks to [matrefeytontias](https://github.com/matrefeytontias/nKaruga) for creating this game.  Thanks to [gameblabla](https://github.com/gameblabla/nKaruga) for the additional work on this game.  Also thanks to jetup for the packaging work for portmaster.
 
-
-
 ### NAM 
 Instructions: You'll need to add your own full version NAM.GRP and NAM.RTS and .CON files and optionally CD audio tracks as OGG file in the format trackXX.ogg (where XX is the track number) to the ports/rednukem-redneck1/gamedata folder.  Then you should be able to start NAM from the emulationstation menu. \
 Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem engine that makes this possible.  Also thanks to [romadu](https://github.com/romadu/NBlood) for the porting work for portmaster.
@@ -635,6 +633,10 @@ Notes: Thanks to [Wesley Werner](https://github.com/wesleywerner/nova-pinball) f
 ### NPuzzle
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Andy Shih](https://github.com/ashih42/n_puzzle) for making this game, Bamboozler for porting and packing to Portmaster and the Portmaster team for testing.
+
+### Nuclear Throne Mobile
+Instructions: All game files are included. \
+Notes: Thanks to [Tonchi](https://toncho.itch.io/nuclear-throne-mobile) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Oddworld: Abe's Oddysee & Exoddus
 Instructions: Copy all .lvl and .ddv files (and sound.dat for Exoddus) from the original game(s) to either the ports/oddysee or ports/exoddus directory.  Then just start Oddworld Abes Exoddus or Oddworld Abes Oddysee from Ports in the emulationstation menu. \
@@ -822,6 +824,10 @@ Notes: Thanks to [Spooky Squid Games Inc.](https://store.steampowered.com/develo
 ### RVGL 
 Instructions: Necessary files will be downloaded and installed upon initial launch while connected to the internet.  Just start RVGL from Ports in the emulationstation menu. You can also manually download the needed files from [Re-Volt I/O](https://re-volt.io/downloads/misc)\
 Notes: Thanks to the [RV Team](https://rvgl.re-volt.io/) for this cross-platform rewrite / port of Re-Volt.  Also thanks to romadu for the packaging for portmaster.
+
+### Satryn
+Instructions: All game files are included. Controls need to be mapped on first run, see reference image in port folder. \
+Notes: Thanks to [Maybell](https://maybell.itch.io/satryn) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### SDLPoP (Prince of Persia) 
 Instructions: The game is an open-source port and is already included and ready to go.  Just start SDLPoP from Ports in the emulationstation menu. \
