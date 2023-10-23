@@ -780,7 +780,7 @@ quakespasm/hipnotic/music/track03.ogg \
 quakespasm/hipnotic/music/track04.ogg \
 quakespasm/hipnotic/music/track05.ogg \
 quakespasm/hipnotic/music/track06.ogg \
-quakespasm/hipnotic/music/track07.ogg \ 
+quakespasm/hipnotic/music/track07.ogg \
 quakespasm/hipnotic/music/track08.ogg \
 quakespasm/hipnotic/music/track09.ogg
 
@@ -795,7 +795,7 @@ quakespasm/rogue/music/track07.ogg \
 quakespasm/rogue/music/track08.ogg \
 quakespasm/rogue/music/track09.ogg
 
-Dimension of the Past:
+Dimension of the Past: \
 quakespasm/dopa/pak0.pak
 
 Arcane Dimensions: \
