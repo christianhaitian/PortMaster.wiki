@@ -756,6 +756,60 @@ Notes: Thanks to the [Yamagi Quake II team](https://github.com/yquake2/yquake2) 
 Instructions: You need to add your own full game pak files and product key to the ports/quake3/baseq3 folder then start Quake 3 from Ports in the emulationstation menu. \
 Notes: Thanks to [Eugene C.](https://github.com/ec-/Quake3e) for developing this updated engine and [brooksytech](https://github.com/brooksytech/Quake3e) for the porting work for portmaster.
 
+### Quakespasm
+Instructions: Files needed
+
+Quake: \
+quakespasm/id1/pak0.pak \
+quakespasm/id1/pak1.pak \
+quakespasm/id1/music/track02.ogg \
+quakespasm/id1/music/track03.ogg \
+quakespasm/id1/music/track04.ogg \
+quakespasm/id1/music/track05.ogg \
+quakespasm/id1/music/track06.ogg \
+quakespasm/id1/music/track07.ogg \
+quakespasm/id1/music/track08.ogg \
+quakespasm/id1/music/track09.ogg \
+quakespasm/id1/music/track10.ogg \
+quakespasm/id1/music/track11.ogg
+
+Scourge of Armagon: \
+quakespasm/hipnotic/pak0.pak \
+quakespasm/hipnotic/music/track02.ogg \
+quakespasm/hipnotic/music/track03.ogg \
+quakespasm/hipnotic/music/track04.ogg \
+quakespasm/hipnotic/music/track05.ogg \
+quakespasm/hipnotic/music/track06.ogg \
+quakespasm/hipnotic/music/track07.ogg \ 
+quakespasm/hipnotic/music/track08.ogg \
+quakespasm/hipnotic/music/track09.ogg
+
+Dissolution of Eternity: \
+quakespasm/rogue/pak0.pak \
+quakespasm/rogue/music/track02.ogg \
+quakespasm/rogue/music/track03.ogg \
+quakespasm/rogue/music/track04.ogg \
+quakespasm/rogue/music/track05.ogg \
+quakespasm/rogue/music/track06.ogg \
+quakespasm/rogue/music/track07.ogg \
+quakespasm/rogue/music/track08.ogg \
+quakespasm/rogue/music/track09.ogg
+
+Dimension of the Past:
+quakespasm/dopa/pak0.pak
+
+Arcane Dimensions: \
+quakespasm/ad/pak0.pak \
+quakespasm/ad/pak1.pak \
+quakespasm/ad/pak2.pak
+
+Dimension of the Machine: \
+quakespasm/QuakeEX.kpf \
+quakespasm/mg1/pak0.pak 
+
+Notes:Thanks to [jfgomez](https://github.com/jfgomez21/quakespasm) for the port of Quake that supports mods such as Arcade Dimensions and [Slayer366](https://github.com/Slayer366/quakespasm-for-GL4ES) for the porting work for portmaster. \
+Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86)
+
 ### Raptor 
 Instructions: Shareware files are included and game is ready to run. See readme for detailed instructions for full version game files and other configuration options. In the name and callsign section, make sure the crosshair is not on input fields, press start + down to enable text entry. Press start once done to complete entry. \
 Notes: Thanks to [skynettx and wel97459 (Winston Lowe)](https://github.com/skynettx/raptor) for the port of this classic game and Bamboozler for the porting work for portmaster.
