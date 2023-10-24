@@ -498,6 +498,10 @@ Notes: Thanks to [deathkiller](https://github.com/deathkiller/jazz2-native) for 
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Kobo Deluxe
+Instructions: All game files are included and game is ready to play, just start Kobo Deluxe from the Emulationstation menu.  
+Notes: Thanks to [David Olofson](https://github.com/olofson/kobodeluxe) for this updated and enhanced version of XKobo.
+
 ### Laser Kombat
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Wouter Wijsman](https://github.com/sharkwouter/laserkombat) for this game, Bamboozler for packaging for Portmaster and the Portmaster team for testing.
