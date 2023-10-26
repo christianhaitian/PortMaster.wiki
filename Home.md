@@ -131,6 +131,11 @@ R1 = Restart \
 START = Pause \
 Notes: Thanks to [Edgar Mendoza](https://edgarmendoza.itch.io/) for creating this game and for permission to bundle the game files.  Also thanks to tabreturn for the porting work for portmaster.
 
+### BZFlag
+Instructions: All games files are included.  To enter your name START+D-PAD DOWN to enter Input mode UP / Down to enter your name and START to exit the Input mode. \
+Notes:  Thanks to [Joshua Bodine](https://github.com/macsforme/bzflag-embedded) for the embedded version of this game.
+Aswell as the BZFlag Team [Github](https://github.com/BZFlag-Dev/bzflag).  Also thanks to Cebion for the packaging for portmaster.
+
 ### Cannonball (OutRun) 
 Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
 Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
