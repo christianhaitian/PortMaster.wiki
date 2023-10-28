@@ -55,13 +55,13 @@ Notes: Thanks to:
 Also, Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
-### Apoc Runner
-Instructions: Download game from https://omnitron-studios.itch.io/apoc-runner, place data.win in /ports/apocrunner/gamedata \
-Notes: Thanks to [omnitron-studios](https://omnitron-studios.itch.io/apoc-runner) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
-
 ### Anarch
 Instructions: Anarch files are already included and ready to go.  Just start Anarch from Ports in the emulationstation menu. \
 Notes: Thanks to [Miloslav Číž/drummyfish](https://drummyfish.itch.io/anarch) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
+
+### Apoc Runner
+Instructions: Download game from https://omnitron-studios.itch.io/apoc-runner, place data.win in /ports/apocrunner/gamedata \
+Notes: Thanks to [omnitron-studios](https://omnitron-studios.itch.io/apoc-runner) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Augustus (Caeser III)
 Instructions: You can buy a digital copy from GOG or Steam, or you can use an original CD-ROM version.  Install the game files into `ports/augustus/data`, here are some excellent instructions [from the Julius project](https://github.com/bvschaik/julius/wiki/Running-Julius) (which Augustus is a fork of). If installing from the CD's you'll need to get the [latest patches](https://github.com/bvschaik/julius/wiki/Patches). \
