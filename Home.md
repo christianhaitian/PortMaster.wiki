@@ -51,7 +51,7 @@ Notes: Thanks to:
 
 - [Analgesic Productions for Anodyne](https://www.anodynegame.com/)
 - [PixieCatSupreme for AnodyneSharp](https://github.com/PixieCatSupreme/AnodyneSharp)
-- [Ethan Lee for FNA and AnodyneFNA](https://github.com/flibitijibibo/AnodyneFNA)
+- [Ethan Lee for FNA and AnodyneFNA](https://github.com/flibitijibibo/AnodyneFNA) \
 Also, Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
