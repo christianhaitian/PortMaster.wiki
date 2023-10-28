@@ -45,6 +45,16 @@ Instructions: You'll need to source your own am2r android apk and place it into 
 Notes: Thanks to JohnnyonFlame for the [droidports](https://github.com/JohnnyonFlame/droidports) loader that makes this possible. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Anodyne
+Instructions: Copy all the files contained in the game's Remake folder to anodyne/gamedata. \
+Notes: Thanks to:
+
+- [Analgesic Productions for Anodyne](https://www.anodynegame.com/)
+- [PixieCatSupreme for AnodyneSharp](https://github.com/PixieCatSupreme/AnodyneSharp)
+- [Ethan Lee for FNA and AnodyneFNA](https://github.com/flibitijibibo/AnodyneFNA)
+Also, Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
 ### Apoc Runner
 Instructions: Download game from https://omnitron-studios.itch.io/apoc-runner, place data.win in /ports/apocrunner/gamedata \
 Notes: Thanks to [omnitron-studios](https://omnitron-studios.itch.io/apoc-runner) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
