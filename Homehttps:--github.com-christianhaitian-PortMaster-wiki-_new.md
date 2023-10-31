@@ -100,6 +100,10 @@ Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for
 Instructions: You'll need to add your own full version Blake Stone Planet Strike files to the ports/bstone-ps/gamedata/planet_strike folder.  Just start Blake Stone - Planet Strike from Ports in the emulationstation menu. \
 Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for creating this unofficial source port.  Also thanks to Cebion and romadu for the porting work for portmaster.
 
+### Blastius
+Instructions: Download game from https://stedl89.itch.io/blastius-gamejam2020, rename exe to zip, extract. Copy data.win and all .mp3 files to /ports/blastius/gamedata \
+Notes: Thanks to [SteDL89](https://stedl89.itch.io/blastius-gamejam2020) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Blob Wars: Metal Blob Solid
 Instructions: Blobwars files are already included and ready to go. Just start Blobwars from Ports in the Emulationstation menu. \
 Notes: Thanks to [Stephen Sweeney](https://github.com/perpendicular-dimensions/blobwars) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
@@ -123,6 +127,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood eng
 ### Blues Brothers 
 Instructions: Includes the demo files. You can add your own full game Amiga or Dos files to the ports/bluesbrothers/gamedata folder..  Then just start Blues Brothers from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
+
+### Brave Dog's Road
+Instructions: Download game from https://puppiesandanime.itch.io/brave-dogs-road , place data.win in /ports/bravedogsroad/gamedata \
+Notes: Thanks to [Shawn](https://puppiesandanime.itch.io/brave-dogs-road) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### BrogueCE
 Instructions: Brogue files are already included and ready to go. \
@@ -717,6 +725,10 @@ Thanks to [MeridianOXC](https://github.com/MeridianOXC/OpenXcom) and contributor
 ### OttoMatic (RG552 JelOS Only!)
 Instructions: Ottomatic files are already included and ready to go. Just start Ottomatic from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/ottomatic) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
+
+### Out of Ammo
+Instructions: All game files are included \
+Notes: Thanks to [hwilson](https://hwilson.itch.io/outofammo) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Owlboy
 Instructions: You must have a copy of Owlboy for Linux.  Copy data into the ports/owlboy/gamedata folder \
