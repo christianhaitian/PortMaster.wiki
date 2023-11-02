@@ -104,6 +104,22 @@ Notes: Thanks to [Boris I. Bendovsky](https://github.com/bibendovsky/bstone) for
 Instructions: Download game from https://stedl89.itch.io/blastius-gamejam2020, rename exe to zip, extract. Copy data.win and all .mp3 files to /ports/blastius/gamedata \
 Notes: Thanks to [SteDL89](https://stedl89.itch.io/blastius-gamejam2020) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
+### Bleed 1
+Instructions:  Copy the Linux build of the game to bleed/gamedata. \
+Notes: Thanks to
+
+- [Bootdisk Revolution](https://bootdiskrevolution.com/) for Bleed 1 \
+Also, Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Bleed 2
+Instructions:  Copy the Linux build of the game to bleed2/gamedata. \
+Notes: Thanks to:
+
+- [Bootdisk Revolution](https://bootdiskrevolution.com/) for Bleed 2 \
+Also, Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
+You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
 ### Blob Wars: Metal Blob Solid
 Instructions: Blobwars files are already included and ready to go. Just start Blobwars from Ports in the Emulationstation menu. \
 Notes: Thanks to [Stephen Sweeney](https://github.com/perpendicular-dimensions/blobwars) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
