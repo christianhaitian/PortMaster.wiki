@@ -312,6 +312,11 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the Rednukem e
 Instructions: Dungeon Rush files are already included and ready to go.  Just start DungeonRush from Ports in the emulationstation menu. \
 Notes: Thanks to [Yujia Qiao/rapiz1](https://github.com/Rapiz1/DungeonRush) for creating the open source game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
 
+### Dungeon Souls
+Instructions: Download game from https://store.steampowered.com/app/383230/Dungeon_Souls/ or Humble, GOG files do not work at this time. Rename DungeonSouls.exe to DungeonSouls.zip, extract. Copy data.win and all .ogg files to /ports/dungeonsouls/gamedata
+If controls are incorrectly mapped, from the title screen select options, enable gamepad, then select back and quit from the main menu. Controls should be good to go on subsequent launches. \
+Notes: Thanks to [Lamina Studios](https://store.steampowered.com/app/383230/Dungeon_Souls/) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Echo Chamber
 Instructions: Echo Chamber files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Jon Topielski](https://jontopielski.itch.io/echo-chamber) creating this game and making it available for free and allowing us to include it in PortMaster. Also thanks to Cebion for the packaging for portmaster.
@@ -581,6 +586,10 @@ Notes: Thanks to [Lancer-X/ASCEAI](https://github.com/zear/meritous) and other c
 ### Mighty Mike (RG552 JelOS Only!)
 Instructions: Mighty Mike files are already included and ready to go. Just start Mighty Mike from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/MightyMike) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
+
+### Minit
+Instructions: Download the game from https://store.steampowered.com/app/609490/Minit/ . Copy data.win, all .ogg and .csv files to /ports/minit/gamedata \
+Notes: Thanks to [JW, Kitty, Jukio and Dom](https://store.steampowered.com/app/609490/Minit/) for creating this game.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Mirror Magic
 Instructions: Mirror Magic files are already included and ready to go. Just start Mirror Magic from Ports in the emulationstation menu. \
@@ -925,6 +934,10 @@ Notes: Thanks to [Daniel Linssen](https://managore.itch.io/roguelight) for creat
 ### ROTA
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [Harmony Honey](https://github.com/HarmonyHoney/ROTA) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
+### Rotational Shift
+Instructions: Download game from https://gleeson.itch.io/rotational-shift , copy data.win to /ports/rotationalshift/gamedata \
+Notes: Thanks to [gleeson](https://gleeson.itch.io/rotational-shift) for creating this game and making it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Russian Subway Dogs
 Instructions: Download the game from https://store.steampowered.com/app/762610/Russian_Subway_Dogs/ copy data.win and all .ini files to /ports/russiansubwaydogs/gamedata \
