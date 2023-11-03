@@ -178,6 +178,10 @@ Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the eng
 Instructions: You need to copy the original game files to ports/carmageddon folder (works with demo version too). \
 Notes: Thanks to [Dethrace Labs](https://github.com/dethrace-labs/dethrace) for this reverse engineering the Carmageddon 1997 game.  Also thanks to orsonmmz for the porting work for portmaster.
 
+### Cataclysm
+Instructions: All game files are included. Controls and the game have a high learning curve. \
+Notes: Thanks to the [Cataclysm DDA Team](https://github.com/CleverRaven/Cataclysm-DDA) for creating such an awesome game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
 ### Cave Story 
 Instructions: Cave Story files are already included and ready to go.  Just start Cave Story from Ports in the emulationstation menu. \
 Notes: Thanks to [Libretro](https://github.com/libretro/nxengine-libretro) for porting this as a retroarch core.
