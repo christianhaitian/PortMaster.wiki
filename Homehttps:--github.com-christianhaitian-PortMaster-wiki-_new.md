@@ -156,6 +156,10 @@ Notes: Thanks to [Tom Mewett](https://github.com/tmewett/BrogueCE) and other con
 Instructions: Bugdom files are already included and ready to go. Just start Bugdom from Ports in the emulationstation menu. Use the touchscreen to navigate the UI. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/Bugdom) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Bumpers & Broadswords
+Instructions: All game files are included. \
+Notes: Thanks to [Harley Wilson](https://hwilson.itch.io/bbgaiden) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Burst
 Instructions: Your aura switches between red and blue every few seconds, hit balls the same color as your aura to gain points. The more balls there are on the screen, the more points you get. Game files are already included and ready to go.
 
@@ -545,6 +549,10 @@ Notes: Thanks to [deathkiller](https://github.com/deathkiller/jazz2-native) for 
 ### Journey to the Center of Hawkthorne
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### Klorets
+Instructions: Download game from https://nizakashii.itch.io/klorets , copy data.win to /ports/klorets/gamedata \
+Notes: Thanks to [nizakashii](https://nizakashii.itch.io/klorets) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Kobo Deluxe
 Instructions: All game files are included and game is ready to play, just start Kobo Deluxe from the Emulationstation menu.  
@@ -987,6 +995,10 @@ Notes: **For PortMaster version, copy your Shovel Knight Treasure Trove for Linu
 Thanks to ptitSeb for box86 (https://github.com/ptitSeb/box86) \
 Thanks to JohnnyonFlame for gl4es and the necessary packaging to allow this game to run on supported linux distros. (https://github.com/JohnnyonFlame/gl4es/tree/sk_hacks) \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
+
+### Siege of Osaka
+Instructions:  All game files are included. \
+Notes: Thanks to [Harley Wilson](https://hwilson.itch.io/siege-of-osaka) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### Simple Sokoban
 Instructions: Simple Sokoban files are already included and ready to go.  Just start Simple Sokoban from Ports in the emulationstation menu. \
