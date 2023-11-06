@@ -566,6 +566,10 @@ Notes: Thanks to [Wouter Wijsman](https://github.com/sharkwouter/laserkombat) fo
 Instructions: All files are included and ready to play. \
 Notes: Thanks to [Michael Speck](https://lgames.sourceforge.io/LBreakoutHD/) for creating LBreakout2 and LBreakoutHD, Bamboozler for packaging the game for PortMaster and to the PortMaster team for testing.
 
+### Little Runmo
+Instructions: All Files are included and ready to play. \
+Notes: Thanks to [JuhoSprint](https://juhosprite.itch.io/little-runmo) and other contributors for creating this game and making available for free. Also thanks to wesamdev for the packaging for portmaster.
+
 ### Magic Vigilante
 Instructions: Download game from https://nizakashii.itch.io/magicvigilante, copy data.win to /ports/magicviglante/gamedata \
 Notes: Thanks to [nizakashii](https://nizakashii.itch.io/magicvigilante) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
@@ -1239,6 +1243,10 @@ Notes: Thanks to [VCMI Team](https://github.com/vcmi/vcmi) for the open source H
 ### VVVVVV 
 Instructions: The free Make and Play Edition data.zip file is already included.  Just start VVVVVV from Ports in the emulationstation menu.  You can also add your own purchased copy of the data.zip from your VVVVVV into the /roms/ports/VVVVVV folder if you prefer that version instead. \
 Notes: Thanks to [Terry Cavanagh](https://github.com/TerryCavanagh/VVVVVV) and other authors and contributors for the creation and continued updates of this game.
+
+### Zelda Oni Link Begins
+Instructions: All Files are included and ready to play. \
+Notes: Thanks to [Vincent Jouillat](http://www.zeldaroth.fr/us/zolb.php) and other contributors for creating this game and making available for free. Thanks to [fabiopichler](https://github.com/fabiopichler/ZeldaOLB-SDL2) for his Zelda OLB SDL2 Version. Also thanks to Tekkenfede for the packaging for portmaster.
 
 ### Wetspot 2
 Instructions: Wetspot 2 files are already included and ready to go. Just start Wetspot 2 from Ports in the Emulationstation menu. \
