@@ -144,6 +144,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood eng
 Instructions: Includes the demo files. You can add your own full game Amiga or Dos files to the ports/bluesbrothers/gamedata folder..  Then just start Blues Brothers from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
+### Bowling Cross  
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Harley Wilson](https://hwilson.itch.io/bowling-cross-final-frame) for creating the game and allowing us to distribute.
+
 ### Brave Dog's Road
 Instructions: Download game from https://puppiesandanime.itch.io/brave-dogs-road , place data.win in /ports/bravedogsroad/gamedata \
 Notes: Thanks to [Shawn](https://puppiesandanime.itch.io/brave-dogs-road) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
@@ -488,6 +492,10 @@ Notes: Thanks to [John Gabriel](https://bitbucket.org/JohnGabrielUK/hijinx/) for
 Instructions: Hocoslamfy files are already included and ready to go. Just start Hocoslamfy from Ports in the emulationstation menu. \
 Notes: Thanks to [Nebuleon](https://github.com/Nebuleon/hocoslamfy) and other contributors for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Hotline Sanzu   
+Instructions: Download game from https://yaru.itch.io/touhou-hotline-sanzu , copy data.win and three folders (bgm jingle snd) to /ports/hotlinesanzu/gamedata. **This port requires two sticks and a minimum of 2gb ram to function**. \
+Notes: Thanks to [Yal](https://itch.io/profile/yaru) for making this game.
+
 ### Humming Out
 Instructions: You can purchase Humming Out at: https://mfproject.itch.io/hummin-out . Download the Linux version and extract it, and place the HumminOut.x86_64.pck file in the gamedata directory. This has been tested with the HumminOut_Linux.zip, Dec 04 2022 release. \
 Notes: Thanks to [MFauzan80](https://mfproject.itch.io/hummin-out) for creating this game.  Also thanks to tabreturn for the packaging for portmaster.
@@ -549,6 +557,10 @@ Notes: Thanks to [deathkiller](https://github.com/deathkiller/jazz2-native) for 
 ### Journey to the Center of Hawkthorne
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to the [Project Hawkthorne Team](https://github.com/hawkthorne/hawkthorne-journey) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
+
+### King of Machines   
+Instructions: All files are included and game is ready to play. \
+Notes: Thanks to [Harley Wilson](https://hwilson.itch.io/king-of-machines) for creating the game and allowing us to distribute.
 
 ### Klorets
 Instructions: Download game from https://nizakashii.itch.io/klorets , copy data.win to /ports/klorets/gamedata \
