@@ -144,6 +144,10 @@ Notes: Thanks to [Nukeykt](https://github.com/nukeykt/NBlood) for the NBlood eng
 Instructions: Includes the demo files. You can add your own full game Amiga or Dos files to the ports/bluesbrothers/gamedata folder..  Then just start Blues Brothers from Ports in the Emulationstation menu. \
 Notes: Thanks to [cyxx](https://github.com/cyxx/blues) for the Blues Brothers engine that makes this possible.  Also thanks to [Jetup13](https://github.com/Jetup13/blues-oga) for the porting work for portmaster.
 
+### Botbreak   
+Instructions: This game is ready to run. All files are included. \
+Notes: Special thanks to Harley Wilson at https://hwilson.itch.io/bot-break for creating the game and allowing us to distribute the files.
+
 ### Bowling Cross  
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Harley Wilson](https://hwilson.itch.io/bowling-cross-final-frame) for creating the game and allowing us to distribute.
@@ -227,6 +231,10 @@ Thanks to the [Bit Kid](https://bitkidgames.com/) folks for the amazing game and
 Thanks to JohnnyonFlame for the [FNA patches](https://github.com/JohnnyonFlame/FNAPatches) that makes this possible and the packaging for portmaster. \
 You can donate towards JohnnyonFlame's work [here](https://ko-fi.com/johnnyonflame)
 
+### Chess is Stupid   
+Instructions: This game is ready to run. All files are included. \
+Notes: Special thanks to Harley Wilson at https://hwilson.itch.io/chess-is-stupid for creating the game and allowing us to distribute the files
+
 ### Chip N Dale Rescue Rangers Remastered
 Instructions: Ready To run, Just launch CHIPNDALE.sh \
 Notes: Thanks to [Unknown Author(s)](https://forum.gamemaker.io/index.php?threads/chip-dale-remastered-open-source.1652/) for creating this port and its distribution. Also thanks to Tekkenfede for the packaging for portmaster.
@@ -271,6 +279,10 @@ Notes: Thanks to the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daik
 ### Dave Gnukem
 Instructions: Dave Gnukem files are already included and ready to go. Just start Dave Gnukem from Ports in the emulationstation menu. \
 Notes: Thanks to [David Joffe](https://github.com/davidjoffe) developers and contributors for the open source game.  Also thanks to Bamboozler for the porting work for portmaster.
+
+### Dead Ice Deluxe   
+Instructions: This game is ready to run. All files are included. \
+Notes: Thanks to Harley Wilson at https://hwilson.itch.io/dead-ice-deluxe for creating the game and allowing us to distribute.
 
 ### Deep Sleep
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
