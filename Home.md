@@ -272,6 +272,9 @@ Notes: Thanks to [Eric Fry](https://github.com/yuv422/cosmo-engine) and other co
 Instructions: Cro-MagRally files are already included and ready to go. Just start Cro-MagRally from Ports in the emulationstation menu. Currently only runs on the RG552 with Jelos installed. \
 Notes: Thanks to Pangea Software for creating the game and publicly releasing the game files. Thanks to [Jorio](https://github.com/jorio/CroMagRally) for porting the game engine to various platforms.  Also thanks to brooksytech for the porting work for portmaster.
 
+### Cybarian   
+Instructions: Download game from https://store.steampowered.com/app/928840/Cybarian_The_Time_Travelling_Warrior/ , rename Cybarian.exe to Cybarian.zip, extract, copy data.win and all .ogg files to /ports/cybarian/gamedata
+
 ### Daikatana
 Instructions: Copy all files on the retail game's data/ folder into the daikatana/gamedata folder. \
 Notes: Thanks to the [Daikatana 1.3 team](https://bitbucket.org/daikatana13/daikatana) for the guidance and trust.  Also thanks to JohnnyonFlame for the porting and packaging for PortMaster.
@@ -511,6 +514,10 @@ Notes: Thanks to [Yal](https://itch.io/profile/yaru) for making this game.
 ### Humming Out
 Instructions: You can purchase Humming Out at: https://mfproject.itch.io/hummin-out . Download the Linux version and extract it, and place the HumminOut.x86_64.pck file in the gamedata directory. This has been tested with the HumminOut_Linux.zip, Dec 04 2022 release. \
 Notes: Thanks to [MFauzan80](https://mfproject.itch.io/hummin-out) for creating this game.  Also thanks to tabreturn for the packaging for portmaster.
+
+### Hunters   
+Instructions: This game is ready to run. All files are included. \
+Notes: Special thanks to Harley Wilson at https://hwilson.itch.io/hunters for creating the game and allowing us to distribute the files.
 
 ### Hunt For the Shadow Rider
 Instructions: Ready To Run. \
@@ -827,6 +834,10 @@ Notes: A big thanks to [Escada Games](https://github.com/Keyband/dentaldefense) 
 ### Pocket Tactics
 Instructions: Pocket Tactics files are already included and ready to go. \
 Notes: Thanks to [Team Potato](https://gitlab.com/team-potato/pocket_tactics) for creating this game and making it available for free.  Also, thanks to Cebion for the porting work for portmaster.
+
+### Pocket Wonder Sport   
+Instructions: This game is ready to run. All files are included. \
+Notes: Special thanks to Harley Wilson at https://hwilson.itch.io/pocket-wonder-sport for creating the game and allowing us to distribute.
 
 ### Powder
 Instructions: Powder files are already included and ready to go. Just start Powder from Ports in the Emulationstation menu. \
