@@ -439,6 +439,10 @@ Instructions: Copy the data file(s) from the original game into the `ports/frees
 
 Notes: Thanks to the [freeserf Team](https://github.com/freeserf/freeserf) and contributors for creating this game. Also thanks to [kloptops](https://github.com/kloptops/Portmaster-misc/tree/main/FreeSerf) for the porting and packaging for portmaster.
 
+### Freesynd (Syndicate)
+Instructions: Copy all files from the original Syndicate "DATA" directory into the FreeSynd "data" directory.  Please, be sure to have files from the first version of Syndicate as FreeSynd does not support files from Syndicate Plus or Syndicate Wars. \
+Notes: Thanks to the Freesynd Team for creating such an awesome game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
+
 ### GemRB
 Instructions: To play various GemRB compatible games you need to copy over the game files into ports/gemrb/games into their own directory. For example you would install the Baldur's Gate game files into ports/gemrb/games/bg1 directory. Currently EE versions are not 100% compatible. \
 Notes: Thanks to the [GemRB](https://github.com/gemrb/gemrb) team for creating this open source engine.  Also thanks to [kloptops](https://github.com/kloptops/gemrb) for the porting and packaging for portmaster.
