@@ -689,6 +689,10 @@ Notes: Thanks to [Russell Reich](https://github.com/RustyReich/Multris) for deve
 Instructions: You can purchase Murtop at: https://hiulit.itch.io/murtop. Download and extract it, and place the Murtop.pck file in the gamedata directory. This has been tested with Murtop ARM 64, version 1.2.0. \
 Notes: Thanks to [hiulit](https://hiulit.itch.io/murtop) for creating this game.  Also thanks to tabreturn for the porting work for portmaster.
 
+### Nebulus
+Instructions: All files are included and game is ready to play.  \
+Notes: Thanks to [Andreas Röver](https://gitlab.com/roever) for this remake of a classic game.  Also thanks to christopher-roelofs for the porting and packaging for portmaster.
+
 ### Neverball and Neverputt
 Instructions: Neverball and Neverputt files are already included and ready to go.  Just start Neverball or Neverputt from Ports in the emulationstation menu. \
 Notes: Thanks to [Neverball](https://github.com/Neverball/neverball) for creating both of these open source games.  Thanks to Bamboozler for the packaging work for portmaster.
