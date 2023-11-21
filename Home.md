@@ -609,6 +609,10 @@ Notes: Thanks to [Michael Speck](https://lgames.sourceforge.io/LBreakoutHD/) for
 Instructions: All Files are included and ready to play. \
 Notes: Thanks to [JuhoSprint](https://juhosprite.itch.io/little-runmo) and other contributors for creating this game and making available for free. Also thanks to wesamdev for the packaging for portmaster.
 
+### Lode
+Instructions: Download game from https://fabledforgegames.itch.io/lode , place data.win in /ports/lode/gamedata \
+Notes: Thanks to [Fabled Forge Games](https://fabledforgegames.itch.io/lode) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Magic Vigilante
 Instructions: Download game from https://nizakashii.itch.io/magicvigilante, copy data.win to /ports/magicviglante/gamedata \
 Notes: Thanks to [nizakashii](https://nizakashii.itch.io/magicvigilante) for creating this game and make it available for free.  Also thanks to booYah187 for the packaging for portmaster.
@@ -1059,6 +1063,10 @@ Notes: Thanks to [Mateusz Viste](http://simplesok.osdn.io/) for creating the ope
 Instructions: Ski Jump 3 files are already included and ready to go.  Just start Skijump3 from Ports in the emulationstation menu. \
 Notes: Thanks to [suomipelit](https://github.com/suomipelit/skijump3-sdl) for creating this SDL2 ports.  Also thanks to cebion for the porting work for portmaster.
 
+### Snaklipse
+Instructions: This game is ready to run. All files are included. \
+Notes:  Thanks to Kultisti at https://kultisti.itch.io/snaklipse for creating the game and allowing us to distribute the files.  Also thanks to booYah187 for the packaging for portmaster.
+
 ### Sonic 1 
 Instructions: You must have a copy of the Sonic The Hedgehog Classic Android APK then do the following:
 1. Using 7Zip, open the apk and extract /assets/Data.rsdk.xmf.
@@ -1188,6 +1196,10 @@ Instructions: Super Mario War files are already included and ready to go.  Just 
 1. Once connected, a room must be created with a name.  With the PortMaster setup, the x and y button can be used to just name the room x or y so the room can be setup and all players can enter the room and start playing.
 
 Notes: Thanks to [Mátyás Mustoha](https://github.com/mmatyas/supermariowar) for continuing the work originally started by Samuele Poletto and then Florian Hufsky to make this game what it is today.
+
+### Super Robot Ninja Girl
+Instructions: Download game from https://yaru.itch.io/super-robot-ninja-girl , copy data.win to /ports/superrobotninjagirl/gamedata \
+Notes:  Thanks to [Yal](https://yaru.itch.io/super-robot-ninja-girl) for creating the game and allowing us to distribute the files.  Also thanks to booYah187 for the packaging for portmaster.
 
 ### SuperTux 
 Instructions: SuperTux files are already included and ready to go.  Just start SuperTux from Ports in the emulationstation menu. \
