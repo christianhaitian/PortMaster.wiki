@@ -184,6 +184,10 @@ Aswell as the BZFlag Team [Github](https://github.com/BZFlag-Dev/bzflag).  Also 
 
 ### Cannonball (OutRun) 
 Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
+Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game.
+
+### Cannonball-lr (OutRun) 
+Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball/gamedata folder then start Cannonball from Ports in the emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) \
 Notes: Thanks to [djyt](https://github.com/djyt/cannonball) for creating the engine for this OutRun arcade game and thanks to [Libretro](https://github.com/libretro/cannonball) for adding this as a retroarch core.
 
 ### Carmageddon
