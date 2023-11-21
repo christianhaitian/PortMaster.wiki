@@ -1026,6 +1026,13 @@ Notes: Thanks to [NagyD](https://github.com/NagyD/SDLPoP) for the open-source po
 Instructions: All files are included and game is ready to play. \
 Notes: Thanks to [Simon Howard](https://github.com/fragglet/sdl-sopwith) for the SDL port and Dave L. Clark for releasing the source code for the original game. Thanks to Bamboozler for packing for Portmaster and the Portmaster team for testing.
 
+### Serious Sam Classic
+Instructions: Copy all contents except the 'Bin' folder from your Serious Sam Classic install(s) and DO NOT overwrite existing files.
+Use your GOG, Steam, or CD versions. Serious Sam Classics: Revolution copies of TFE & TSE should work, too. \
+Copy The First Encounter's contents to /sstfe/ \
+Copy The Second Encounter's contents to /sstse/ \
+Notes: Thanks to [ptitSeb](https://pyra-handheld.com/repo/packages/serioussam_tfe) for the development of this.  Also thanks to Slayer366 for the packaging for portmaster.
+
 ### Shadow Warrior 
 Instructions: You must add your own full version SW.GRP and SW.RTS Shadow Warrior files to the ports/shadow-warrior folder.  More information about the installation along with how to include music is available [here](https://www.jonof.id.au/jfsw/readme.html#install) \
 Notes: Thanks to [Jonathon Fowler](https://github.com/jonof/jfsw) for the source port of Ken Silverman's build engine.  Also thanks to romadu for the porting work for portmaster.
