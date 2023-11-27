@@ -291,6 +291,10 @@ Notes: Thanks to [David Joffe](https://github.com/davidjoffe) developers and con
 Instructions: This game is ready to run. All files are included. \
 Notes: Thanks to Harley Wilson at https://hwilson.itch.io/dead-ice-deluxe for creating the game and allowing us to distribute.
 
+### Death Rally   
+Instructions: Download [Death Rally registered free windows version CHIP](https://www.chip.de/downloads/Death-Rally-Vollversion_38550689.html) and place DeathRallyWin_10.exe into the ports/drally/ directory and it will be automatically extracted. \
+Notes: Thanks to [urxp](https://github.com/urxp/dRally) for creating the open source version of Death Rally, Kloptops for porting it, and Snoopy Peter for figuring out the controls.
+
 ### Deep Sleep
 Instructions: Game files are already included and ready to go. Just start the game from Ports in the Emulationstation menu. \
 Notes: Thanks to [ItsGeppy](https://itsgeppy.itch.io/deep-sleep) for creating this game and making it available for free.  Also thanks to Cebion for the packaging for portmaster.
