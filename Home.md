@@ -310,6 +310,10 @@ Notes: Thanks to [securas](https://securas.itch.io/defshot) for creating this ga
 Instructions: Der Clou!'s files are already included and ready to go. Optionally you can replace them with other versions as well. Just start Der Clou! from Ports in the Emulationstation menu. \
 Notes: Thanks to the [neo Software Produktions team](https://www.mobygames.com/game/2568/the-clue/) for creating the game and [Vasco Alexandre da Silva Costa](https://github.com/vcosta/derclou) for this open source port.  Also thanks to Cebion for the packaging for portmaster.
 
+### Descent 1 / Descent 2   
+Instructions: Ready to play with shareware and demo files. To upgrade to full game, purchase on Steam/GOG and then add .hog and .pig files to ports/descent/data. \
+Notes: Thanks to the [DXX-Rebirth](https://www.dxx-rebirth.com/) team, Cebion, romadu, Tekkenfede, krishenriksen, Testers and Devs from the PortMaster Discord.
+
 ### DevilutionX (Diablo 1) 
 Instructions: Copy diabdat.mpq from your CD or GoG installation (or extract it from the GoG installer) into /roms/ports/devilution folder. **Do not delete the gamecontrollerdb.txt file in the /roms/ports/devilution folder or there will be no controller support in the game!**  For controls, see [here](https://github.com/diasurgical/devilutionX/wiki/Game-Controller-Scheme) \
 Important Note: It’s been reported that you must make sure you use the GOG version of diabdat.mpq with the newest patch_rt.mpq or you may experience a freeze of the game around level 20. If you experience issues after a version upgrade, backup your save file and uninstall/reinstall the port. If you make a config change that crashes the game, you can delete the ini file to get the game back to a good state\
