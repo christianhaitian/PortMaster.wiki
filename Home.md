@@ -1326,6 +1326,11 @@ Notes: Thanks to [Vincent Jouillat](http://www.zeldaroth.fr/us/zolb.php) and oth
 Instructions: Wetspot 2 files are already included and ready to go. Just start Wetspot 2 from Ports in the Emulationstation menu. \
 Notes: Thanks to [dmitrysmagin](https://github.com/dmitrysmagin/wetspot2) and [Angelo Mottola](https://geocities.restorativland.org/SiliconValley/Lakes/7303/) for creating this game and making available for free. Also thanks to Cebion for the packaging for portmaster.
 
+### Widelands
+
+Instructions: All Files are included and ready to play. \
+Notes: Thanks to the [Widelands](https://www.widelands.org/) team for creating this gem and thanks to the Cebion from the PortMaster Discord for packaging it.
+
 ### Wizardchase
 Instructions: Wizardchase files are already included and ready to go. \
 Notes: Thanks to [John Clarkr](https://github.com/clarkjohn/wizard-chase) for creating this game and making it available for free. Also thanks to Cebion for the packaging for portmaster.
