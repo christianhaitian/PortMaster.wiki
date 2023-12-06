@@ -998,6 +998,10 @@ Notes: Thanks to [Lethal Guitar](https://github.com/lethal-guitar/RigelEngine) f
 Instructions: Demo files are already included.  You can also add your full version files to the ports/rott folder.  Just start ROTT from Ports in emulationstation menu. \
 Notes: Thanks to [icculus](https://icculus.org/rott/) for the source port of this game.  Also thanks to romadu for the porting work for portmaster.
 
+### Road Invaders
+Instructions: An action game that's part vertical-scrolling racer, part match-2 game. Move your car and punch cubes, matching cubes to shift gear on your way to achieving the highest score! Game files are already included and ready to go. \
+Notes: Thanks to [Blasin](https://blasin.itch.io/road-invaders) (game creator) for permission to distribute the game files, tabreturn for packaging the port, and the portmaster crew for testing.
+
 ### Rocks 'N' Diamonds 
 Instructions: Rocks 'N' Diamonds files are already included and ready to go.  Just start Rocks N Diamonds from Ports in the emulationstation menu. \
 Notes: Thanks to [Artsoft Entertainment](https://git.artsoft.org/rocksndiamonds.git/) for creating this game and making it available for free.
